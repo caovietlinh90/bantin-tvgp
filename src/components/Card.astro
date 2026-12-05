@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Cover from './Cover.astro';
-import { CATEGORIES, fmtShort } from '../lib/index';
+import { CATEGORIES, fmtShort, catLabel } from '../lib/index';
 interface Props { a: CollectionEntry<'articles'>; variant?: 'default' | 'row' | 'plain' }
 const { a, variant = 'default' } = Astro.props;
 const d = a.data;
@@ -9,7 +9,7 @@ const d = a.data;
 <a class={`card card-${variant} c-${d.category}`} href={`/bai/${a.id}`}>
   {variant !== 'plain' && <Cover slug={a.id} category={d.category} ratio={variant === 'row' ? '4/3' : '16/9'} />}
   <div class="card-body">
-    <span class="kicker"><i class="dot"></i>{CATEGORIES[d.category]}</span>
+    <span class="kicker"><i class="dot"></i>{catLabel(d)}</span>
     <h3>{d.title}{d.en?.title && <span class="l-en">{d.en.title}</span>}</h3>
     {variant !== 'row' && <p>{d.dek}</p>}
     <div class="meta"><span>{fmtShort(d.publishedAt)}</span><span>{d.readMinutes} phút đọc</span></div>

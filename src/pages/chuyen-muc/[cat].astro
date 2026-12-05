@@ -3,21 +3,26 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import Search from '../../components/Search.astro';
 import { coverSvg } from '../../lib/viz.mjs';
-import { allArticles, CATEGORIES } from '../../lib/index';
+import { allArticles, CATEGORIES, FIELDS } from '../../lib/index';
+import FieldNav from '../../components/FieldNav.astro';
 export function getStaticPaths() {
   return Object.keys(CATEGORIES).map((cat) => ({ params: { cat } }));
 }
 const DESC: Record<string, string> = {
   'xu-huong': 'AI, dữ liệu, cloud, bảo mật và các dịch chuyển công nghệ đang định hình nhu cầu của doanh nghiệp.',
-  'giai-phap': 'ERP, CRM, quản lý hợp đồng, đầu tư – mua sắm, MES, kho vận, vận hành thông minh: bài toán và cách giải.',
+  'giai-phap': 'Bài toán và cách giải theo từng lĩnh vực: hàng không, ERP, hợp đồng – mua sắm, sản xuất, kho vận, đô thị thông minh, CRM, dữ liệu và AI.',
   'ky-nang': 'Khảo sát, phân tích nghiệp vụ, kiến trúc giải pháp, viết đề xuất và thuyết trình trước khách hàng.',
   'kien-thuc': 'Bài tri thức nền tảng, tổng hợp từ tài liệu gốc và nguồn học thuật: AI, dữ liệu, kiến trúc hệ thống, giải thích từ gốc đến ứng dụng.',
-  'hang-khong': 'Công nghệ cho hãng bay, sân bay, bảo dưỡng và điều hành khai thác: sản phẩm mới, dự án chuyển đổi số và xu hướng toàn ngành.',
   'thi-truong': 'Chính sách, dự án, gói thầu và động thái của các doanh nghiệp công nghệ tại Việt Nam.',
 };
 const { cat } = Astro.params as { cat: keyof typeof CATEGORIES };
 const items = (await allArticles()).filter((a) => a.data.category === cat);
 const top = items.slice(0, 6);
+const isSol = cat === 'giai-phap';
+const counts: Record<string, number> = {};
+for (const a of items) if (a.data.field) counts[a.data.field] = (counts[a.data.field] ?? 0) + 1;
+const groups = Object.entries(FIELDS).map(([k, v]) => ({ k, v, list: items.filter((a) => a.data.field === k) })).filter((g) => g.list.length);
+const other = items.filter((a) => !a.data.field);
 ---
 <Base title={CATEGORIES[cat]} active={cat} description={DESC[cat]}>
   <section class={`banner c-${cat}`}>
@@ -30,9 +35,22 @@ const top = items.slice(0, 6);
     </div>
   </section>
   <div class={`wrap c-${cat}`}>
+    {isSol && <FieldNav counts={counts} />}
     {items.length === 0 && <p class="empty">Chưa có bài trong chuyên mục này. Bài mới được đăng mỗi sáng.</p>}
-    {top.length > 0 && <div class="grid">{top.map((a) => <Card a={a} />)}</div>}
-    {items.length > 6 && (
+    {isSol && groups.map((g) => (
+      <section>
+        <div class="sec-head"><h2>{g.v}</h2><a href={`/chuyen-muc/giai-phap/${g.k}`}>Xem tất cả →</a></div>
+        <div class="grid g-tight">{g.list.slice(0, 3).map((a) => <Card a={a} />)}</div>
+      </section>
+    ))}
+    {isSol && other.length > 0 && (
+      <section>
+        <div class="sec-head"><h2>Lĩnh vực khác</h2><span></span></div>
+        <div class="grid g-tight">{other.slice(0, 6).map((a) => <Card a={a} />)}</div>
+      </section>
+    )}
+    {!isSol && top.length > 0 && <div class="grid">{top.map((a) => <Card a={a} />)}</div>}
+    {!isSol && items.length > 6 && (
       <section>
         <div class="sec-head"><h2>Lưu trữ</h2><span></span></div>
         <Search items={items.slice(6)} />
@@ -50,6 +68,7 @@ const top = items.slice(0, 6);
   h1{margin:0;font:700 clamp(28px,4vw,44px)/1.15 var(--serif)}
   p{margin:0;max-width:60ch;color:#dbe4ea;font-size:15px}
   .count{font-size:12px;color:#b6c3cc}
+  .g-tight{margin-top:0!important}
   .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:29px}
   @media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media (max-width:640px){.grid{grid-template-columns:1fr}}

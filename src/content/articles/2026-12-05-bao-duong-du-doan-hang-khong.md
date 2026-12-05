@@ -1,7 +1,8 @@
 ---
 title: "Bảo dưỡng dự đoán trong hàng không chuyển từ thử nghiệm sang vận hành hằng ngày"
 dek: "Boeing, Safran và Embraer cùng đẩy các nền tảng phân tích dữ liệu tàu bay vào quy trình kỹ thuật thường nhật. Bài toán giờ nằm ở dữ liệu liên thông và quy trình, mở ra nhu cầu tích hợp cho các đơn vị tư vấn giải pháp."
-category: hang-khong
+category: giai-phap
+field: hang-khong
 publishedAt: 2026-12-05T20:30:00+07:00
 readMinutes: 6
 tags: ["Bảo dưỡng dự đoán", "MRO", "Dữ liệu tàu bay", "Hãng hàng không", "Sân bay thông minh"]

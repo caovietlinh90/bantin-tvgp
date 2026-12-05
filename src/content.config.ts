@@ -7,9 +7,25 @@ export const CATEGORIES = {
   'giai-phap': 'Giải pháp theo lĩnh vực',
   'ky-nang': 'Kỹ năng tư vấn & presale',
   'thi-truong': 'Thị trường & đối thủ Việt Nam',
-  'hang-khong': 'Công nghệ hàng không',
   'kien-thuc': 'Kiến thức CNTT',
 } as const;
+
+// Lĩnh vực con của chuyên mục "Giải pháp theo lĩnh vực"
+export const FIELDS = {
+  'hang-khong': 'Hàng không',
+  'erp-tai-chinh': 'ERP & tài chính',
+  'hop-dong-mua-sam': 'Hợp đồng, đầu tư & mua sắm',
+  'san-xuat': 'Sản xuất (MES)',
+  'kho-van': 'Kho vận & logistics',
+  'do-thi-thong-minh': 'Đô thị thông minh & điều hành (IOC)',
+  'crm-ban-hang': 'CRM & bán hàng',
+  'du-lieu-ai': 'Nền tảng dữ liệu & AI',
+} as const;
+export const FIELDS_EN: Record<string, string> = {
+  'hang-khong': 'Aviation', 'erp-tai-chinh': 'ERP & finance', 'hop-dong-mua-sam': 'Contracts, investment & procurement',
+  'san-xuat': 'Manufacturing (MES)', 'kho-van': 'Warehousing & logistics', 'do-thi-thong-minh': 'Smart city & operations (IOC)',
+  'crm-ban-hang': 'CRM & sales', 'du-lieu-ai': 'Data & AI platforms',
+};
 
 const visual = z.discriminatedUnion('type', [
   // Thanh ngang, một chuỗi số liệu
@@ -54,7 +70,8 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     dek: z.string(),
-    category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong', 'hang-khong', 'kien-thuc']),
+    category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong', 'kien-thuc']),
+    field: z.enum(['hang-khong', 'erp-tai-chinh', 'hop-dong-mua-sam', 'san-xuat', 'kho-van', 'do-thi-thong-minh', 'crm-ban-hang', 'du-lieu-ai']).optional(),
     publishedAt: z.coerce.date(),
     readMinutes: z.number().int().positive(),
     tags: z.array(z.string()).default([]),

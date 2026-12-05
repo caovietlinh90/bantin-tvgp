@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Cover from '../components/Cover.astro';
 import Card from '../components/Card.astro';
 import Search from '../components/Search.astro';
-import { allArticles, allBriefs, CATEGORIES, BRIEF_SECTIONS, fmtDay } from '../lib/index';
+import { allArticles, allBriefs, CATEGORIES, BRIEF_SECTIONS, fmtDay, catLabel } from '../lib/index';
 
 const items = await allArticles();
 const brief = (await allBriefs())[0];
@@ -24,7 +24,7 @@ const sections = Object.entries(CATEGORIES)
       <a class={`lead c-${lead.data.category}`} href={`/bai/${lead.id}`}>
         <Cover slug={lead.id} category={lead.data.category} ratio="16/8" />
         <div class="lead-over">
-          <span class="lead-tag"><i class="dot"></i>{CATEGORIES[lead.data.category]} · Tiêu điểm</span>
+          <span class="lead-tag"><i class="dot"></i>{catLabel(lead.data)} · Tiêu điểm</span>
           <h1>{lead.data.title}{lead.data.en?.title && <span class="l-en">{lead.data.en.title}</span>}</h1>
           <p>{lead.data.dek}</p>
           <div class="lead-meta">{fmtDay(lead.data.publishedAt)} · {lead.data.readMinutes} phút đọc</div>
@@ -37,7 +37,7 @@ const sections = Object.entries(CATEGORIES)
             <li class={`c-${a.data.category}`}>
               <span class="num">{String(i + 1).padStart(2, '0')}</span>
               <a href={`/bai/${a.id}`}>
-                <span class="kicker"><i class="dot"></i>{CATEGORIES[a.data.category]}</span>
+                <span class="kicker"><i class="dot"></i>{catLabel(a.data)}</span>
                 <strong>{a.data.title}{a.data.en?.title && <span class="l-en">{a.data.en.title}</span>}</strong>
                 <span class="sm">{a.data.readMinutes} phút đọc</span>
               </a>

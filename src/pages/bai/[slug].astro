@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import { coverSvg, renderStats } from '../../lib/viz.mjs';
-import { allArticles, CATEGORIES, fmtDay } from '../../lib/index';
+import { allArticles, CATEGORIES, fmtDay, catLabel, catHref } from '../../lib/index';
 
 export async function getStaticPaths() {
   const items = await allArticles();
@@ -27,7 +27,7 @@ const statsInline = (article.body || '').includes('[[stats]]');
   <header class={`hero c-${d.category}`}>
     <div class="hero-bg" set:html={coverSvg(article.id, d.category)} />
     <div class="wrap hero-in">
-      <a class="pill" href={`/chuyen-muc/${d.category}`}><i class="dot"></i>{CATEGORIES[d.category]}</a>
+      <a class="pill" href={catHref(d)}><i class="dot"></i>{catLabel(d)}</a>
       <h1>{d.title}{en.title && <span class="l-en">{en.title}</span>}</h1>
       <p class="dek">{d.dek}{en.dek && <span class="l-en">{en.dek}</span>}</p>
       <div class="hero-meta">

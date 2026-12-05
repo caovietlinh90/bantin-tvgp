@@ -1,0 +1,26 @@
+---
+import { FIELDS, FIELDS_EN } from '../lib/index';
+interface Props { counts: Record<string, number>; active?: string }
+const { counts, active } = Astro.props;
+const total = Object.values(counts).reduce((a, b) => a + b, 0);
+---
+<nav class="fnav" aria-label="Lĩnh vực">
+  <a href="/chuyen-muc/giai-phap" class={!active ? 'on' : ''}>Tất cả lĩnh vực<span class="c">{total}</span></a>
+  {Object.entries(FIELDS).map(([k, v]) => (
+    <a href={`/chuyen-muc/giai-phap/${k}`} class={[active === k ? 'on' : '', counts[k] ? '' : 'empty'].join(' ')}>
+      {v}<span class="l-en">{FIELDS_EN[k]}</span><span class="c">{counts[k] ?? 0}</span>
+    </a>
+  ))}
+</nav>
+<style>
+  .fnav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+  .fnav a{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink-2);text-decoration:none;background:#fff}
+  .fnav a:hover{border-color:var(--brand);color:var(--brand)}
+  .fnav a.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .fnav a.empty{color:var(--muted)}
+  .fnav .c{font-size:11px;font-weight:700;background:#F0F1F2;color:var(--muted);border-radius:999px;padding:0 6px}
+  .fnav a.on .c{background:#ffffff33;color:#fff}
+  :global(html.bi) .fnav .l-en{display:inline!important;font-size:11px;color:var(--en-soft)}
+  :global(html.bi) .fnav a.on .l-en{color:#ffe0e7}
+  @media (max-width:640px){.fnav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:16px -12px 0;padding:0 12px 2px}.fnav a{flex:none;font-size:12.5px;padding:6px 10px}}
+</style>

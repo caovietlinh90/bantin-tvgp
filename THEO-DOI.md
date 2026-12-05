@@ -21,7 +21,11 @@ FPT (FPT IS, FPT Smart Cloud, FPT AI), CMC (CMC TS, CMC AIX), VNPT (VNPT AI, VNP
 ## 5. Từ khóa gợi ý
 ra mắt, công bố, giới thiệu, hợp tác chiến lược, ký kết, gọi vốn, mời thầu, triển khai thành công, launch, announces, raises, Series A/B/C, general availability
 
-## Công nghệ hàng không (chuyên mục hang-khong và mục Điểm tin hang-khong)
+## Giải pháp theo lĩnh vực (category giai-phap, bắt buộc có field)
+
+Các lĩnh vực (field): hang-khong (Hàng không), erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai. Mỗi lĩnh vực có trang riêng tại /chuyen-muc/giai-phap/<field>.
+
+## Công nghệ hàng không (giai-phap field hang-khong, và mục Điểm tin hang-khong)
 
 - Hãng chế tạo và thiết bị: Airbus (Skywise), Boeing (Boeing Global Services, Jeppesen, Dataliner), Embraer, Safran, GE Aerospace, Rolls-Royce, Pratt & Whitney, Honeywell, Thales, Collins Aerospace.
 - Phần mềm và dịch vụ cho hãng bay, sân bay: Amadeus, Sabre, SITA, Lufthansa Systems, Navblue, Swiss-AS (AMOS), IBS Software, Lufthansa Technik (AVIATAR).

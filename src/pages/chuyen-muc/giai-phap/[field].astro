@@ -1,0 +1,55 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Card from '../../../components/Card.astro';
+import FieldNav from '../../../components/FieldNav.astro';
+import { coverSvg } from '../../../lib/viz.mjs';
+import { allArticles, FIELDS } from '../../../lib/index';
+export function getStaticPaths() {
+  return Object.keys(FIELDS).map((field) => ({ params: { field } }));
+}
+const DESC: Record<string, string> = {
+  'hang-khong': 'Công nghệ cho hãng bay, sân bay, bảo dưỡng và điều hành khai thác: bài toán, giải pháp và xu hướng toàn ngành.',
+  'erp-tai-chinh': 'Hoạch định nguồn lực doanh nghiệp, quản trị tài chính – kế toán, quản trị chi phí và báo cáo hợp nhất.',
+  'hop-dong-mua-sam': 'Quản lý hợp đồng, quản lý dự án đầu tư, mua sắm và đấu thầu, quản lý nhà cung cấp.',
+  'san-xuat': 'Điều hành sản xuất (MES), chất lượng, bảo trì thiết bị và nhà máy thông minh.',
+  'kho-van': 'Quản lý kho (WMS), vận tải, chuỗi cung ứng và truy xuất nguồn gốc.',
+  'do-thi-thong-minh': 'Trung tâm điều hành thông minh (IOC/OCC), giao thông, an ninh, dịch vụ công số.',
+  'crm-ban-hang': 'Quản lý khách hàng, bán hàng, chăm sóc và trải nghiệm khách hàng.',
+  'du-lieu-ai': 'Kho dữ liệu, nền tảng dữ liệu, phân tích và ứng dụng AI cho doanh nghiệp.',
+};
+const { field } = Astro.params as { field: keyof typeof FIELDS };
+const all = (await allArticles()).filter((a) => a.data.category === 'giai-phap');
+const counts: Record<string, number> = {};
+for (const a of all) if (a.data.field) counts[a.data.field] = (counts[a.data.field] ?? 0) + 1;
+const items = all.filter((a) => a.data.field === field);
+---
+<Base title={`${FIELDS[field]} – Giải pháp theo lĩnh vực`} active="giai-phap" description={DESC[field]}>
+  <section class="banner c-giai-phap">
+    <div class="bg" set:html={coverSvg('banner-f-' + field, 'giai-phap')} />
+    <div class="wrap banner-in">
+      <a class="kicker light" href="/chuyen-muc/giai-phap"><i class="dot"></i>Giải pháp theo lĩnh vực</a>
+      <h1>{FIELDS[field]}</h1>
+      <p>{DESC[field]}</p>
+      <span class="count">{items.length} bài viết</span>
+    </div>
+  </section>
+  <div class="wrap c-giai-phap">
+    <FieldNav counts={counts} active={field} />
+    {items.length === 0 && <p class="empty">Lĩnh vực này chưa có bài. Bài mới được đăng mỗi sáng.</p>}
+    {items.length > 0 && <div class="grid">{items.map((a) => <Card a={a} />)}</div>}
+  </div>
+</Base>
+<style>
+  .banner{position:relative;color:#fff;overflow:hidden;background:var(--night)}
+  .bg{position:absolute;inset:0;opacity:.9}
+  .bg :global(svg){width:100%;height:100%}
+  .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,12,18,.92) 30%,rgba(5,12,18,.35))}
+  .banner-in{position:relative;z-index:1;padding-top:36px;padding-bottom:36px;display:flex;flex-direction:column;gap:7.2px}
+  .kicker.light,.kicker.light .dot{color:#fff;text-decoration:none}.kicker.light .dot{background:#fff}
+  h1{margin:0;font:700 clamp(26px,4vw,40px)/1.15 var(--serif)}
+  p{margin:0;max-width:60ch;color:#dbe4ea;font-size:15px}
+  .count{font-size:12px;color:#b6c3cc}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+  @media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}.banner-in{padding-top:26px;padding-bottom:26px}}
+</style>

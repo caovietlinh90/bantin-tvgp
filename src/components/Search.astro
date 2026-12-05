@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { CATEGORIES, fmtShort } from '../lib/index';
+import { CATEGORIES, fmtShort, catLabel } from '../lib/index';
 interface Props { items: CollectionEntry<'articles'>[] }
 const { items } = Astro.props;
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
@@ -12,7 +12,7 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/
       <li class={`c-${a.data.category}`} data-s={norm([a.data.title, a.data.dek, a.data.tags.join(' '), a.data.glossary.map((g) => g.term).join(' ')].join(' '))}>
         <span class="d">{fmtShort(a.data.publishedAt)}</span>
         <a href={`/bai/${a.id}`}>
-          <span class="kicker"><i class="dot"></i>{CATEGORIES[a.data.category]}</span>
+          <span class="kicker"><i class="dot"></i>{catLabel(a.data)}</span>
           <strong>{a.data.title}</strong>
         </a>
         <span class="t">{a.data.readMinutes} phút</span>
