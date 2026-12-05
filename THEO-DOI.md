@@ -23,7 +23,7 @@ ra mắt, công bố, giới thiệu, hợp tác chiến lược, ký kết, g�
 
 ## Giải pháp theo lĩnh vực (category giai-phap, bắt buộc có field)
 
-Các lĩnh vực (field): hang-khong (Hàng không), ngan-hang (Ngân hàng), bao-hiem (Bảo hiểm), erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai. Mỗi lĩnh vực có trang riêng tại /chuyen-muc/giai-phap/<field>.
+Các lĩnh vực (field): hang-khong (Hàng không), ngan-hang (Ngân hàng), bao-hiem (Bảo hiểm), erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai. Mỗi lĩnh vực có trang riêng tại /chuyen-muc/giai-phap/<field>. Điểm tin cũng có mục `giai-phap` (Giải pháp theo lĩnh vực); mỗi tin trong mục này bắt buộc có `field`.
 
 ## Ngân hàng (giai-phap field ngan-hang)
 
@@ -39,7 +39,7 @@ Các lĩnh vực (field): hang-khong (Hàng không), ngan-hang (Ngân hàng), ba
 - Việt Nam: các doanh nghiệp bảo hiểm (Bảo Việt, PVI, Bảo Minh, PTI, Prudential, Manulife, AIA, Dai-ichi...), các nền tảng insurtech trong nước (Saladin, Papaya, Global Care...).
 - Nguồn: Cục Quản lý, giám sát bảo hiểm (Bộ Tài chính), Hiệp hội Bảo hiểm Việt Nam, Insurance Journal, Digital Insurance, báo cáo của McKinsey, Swiss Re.
 
-## Công nghệ hàng không (giai-phap field hang-khong, và mục Điểm tin hang-khong)
+## Công nghệ hàng không (giai-phap field hang-khong, cả bài phân tích và mục Điểm tin giai-phap)
 
 - Hãng chế tạo và thiết bị: Airbus (Skywise), Boeing (Boeing Global Services, Jeppesen, Dataliner), Embraer, Safran, GE Aerospace, Rolls-Royce, Pratt & Whitney, Honeywell, Thales, Collins Aerospace.
 - Phần mềm và dịch vụ cho hãng bay, sân bay: Amadeus, Sabre, SITA, Lufthansa Systems, Navblue, Swiss-AS (AMOS), IBS Software, Lufthansa Technik (AVIATAR).

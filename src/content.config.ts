@@ -97,13 +97,13 @@ const articles = defineCollection({
   }),
 });
 
-// Điểm tin hằng ngày: tin ngắn về ông lớn, sản phẩm mới, startup, Việt Nam, nhu cầu khách hàng
+// Điểm tin hằng ngày: tin ngắn về ông lớn, sản phẩm mới, startup, Việt Nam, giải pháp theo lĩnh vực, nhu cầu khách hàng
 export const BRIEF_SECTIONS = {
   'the-gioi': 'Ông lớn công nghệ thế giới',
   'san-pham': 'Sản phẩm mới đáng chú ý',
   'startup': 'Startup & dòng vốn',
   'viet-nam': 'Thị trường & đối thủ Việt Nam',
-  'hang-khong': 'Công nghệ hàng không',
+  'giai-phap': 'Giải pháp theo lĩnh vực',
   'nhu-cau': 'Tín hiệu nhu cầu khách hàng',
 } as const;
 
@@ -116,7 +116,7 @@ const briefs = defineCollection({
     intro: z.string(),
     intro_en: z.string().optional(),
     sections: z.array(z.object({
-      key: z.enum(['the-gioi', 'san-pham', 'startup', 'viet-nam', 'hang-khong', 'nhu-cau']),
+      key: z.enum(['the-gioi', 'san-pham', 'startup', 'viet-nam', 'giai-phap', 'nhu-cau']),
       items: z.array(z.object({
         headline: z.string(),
         headline_en: z.string().optional(),
@@ -129,6 +129,7 @@ const briefs = defineCollection({
         date: z.string().optional(),         // ngày sự kiện/đăng tin, dạng dd/mm/yyyy
         source: z.string(),
         url: z.string().url(),
+        field: z.enum(['hang-khong', 'ngan-hang', 'bao-hiem', 'erp-tai-chinh', 'hop-dong-mua-sam', 'san-xuat', 'kho-van', 'do-thi-thong-minh', 'crm-ban-hang', 'du-lieu-ai']).optional(), // bắt buộc với mục giai-phap
         channel: z.enum(['web', 'bao', 'facebook', 'linkedin', 'tiktok', 'youtube', 'khac']).default('web'),
       })).min(1),
     })).min(1),

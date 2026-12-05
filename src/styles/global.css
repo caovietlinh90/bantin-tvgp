@@ -203,3 +203,7 @@ html.bi .hero h1 .l-en,html.bi .lead h1 .l-en{font-size:.52em;line-height:1.35;m
   table{font-size:13px}
 }
 @media (max-width:640px){.bnav{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.bnav a{flex:none}}
+
+.bcard .fchip{display:inline-flex;gap:5px;align-items:center;font-size:11px;font-weight:700;color:#fff;background:var(--brand);border-radius:999px;padding:2px 9px;text-decoration:none}
+.bcard .fchip .l-en{color:#ffe0e7;font-weight:600}
+html.bi .bcard .fchip .l-en{display:inline}

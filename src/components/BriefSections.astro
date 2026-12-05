@@ -1,7 +1,7 @@
 ---
-import { BRIEF_SECTIONS, CHANNEL_LABEL } from '../lib/index';
-const SEC_EN: Record<string,string> = { 'the-gioi': 'Global tech giants', 'san-pham': 'Notable new products', 'startup': 'Startups & funding', 'viet-nam': 'Vietnam market & competitors', 'hang-khong': 'Aviation technology', 'nhu-cau': 'Customer demand signals' };
-const SEC_ICON: Record<string,string> = { 'the-gioi': '🌐', 'san-pham': '🚀', 'startup': '💡', 'viet-nam': '🇻🇳', 'hang-khong': '✈️', 'nhu-cau': '📈' };
+import { BRIEF_SECTIONS, CHANNEL_LABEL, FIELDS, FIELDS_EN } from '../lib/index';
+const SEC_EN: Record<string,string> = { 'the-gioi': 'Global tech giants', 'san-pham': 'Notable new products', 'startup': 'Startups & funding', 'viet-nam': 'Vietnam market & competitors', 'giai-phap': 'Solutions by industry', 'nhu-cau': 'Customer demand signals' };
+const SEC_ICON: Record<string,string> = { 'the-gioi': '🌐', 'san-pham': '🚀', 'startup': '💡', 'viet-nam': '🇻🇳', 'giai-phap': '🧩', 'nhu-cau': '📈' };
 interface Props { sections: any[]; compact?: boolean; limit?: number }
 const { sections, compact = false, limit } = Astro.props;
 const order = Object.keys(BRIEF_SECTIONS);
@@ -24,6 +24,7 @@ let n = 0;
             <div class="btop">
               <span class="no">{String(n).padStart(2, '0')}</span>
               {it.date && <span class="dt">{it.date}</span>}
+              {it.field && <a class="fchip" href={`/chuyen-muc/giai-phap/${it.field}`}>{(FIELDS as any)[it.field]}<span class="l-en">{FIELDS_EN[it.field]}</span></a>}
               <span class="chip">{CHANNEL_LABEL[it.channel] ?? 'Website'}</span>
             </div>
             <h3>{it.headline}{it.headline_en && <span class="l-en">{it.headline_en}</span>}</h3>
