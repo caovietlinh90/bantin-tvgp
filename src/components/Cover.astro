@@ -1,0 +1,6 @@
+---
+import { coverSvg } from '../lib/viz.mjs';
+interface Props { slug: string; category: string; class?: string; ratio?: string }
+const { slug, category, class: cls = '', ratio = '16/9' } = Astro.props;
+---
+<div class={`cover ${cls}`} style={`aspect-ratio:${ratio}`} set:html={coverSvg(slug, category)} />

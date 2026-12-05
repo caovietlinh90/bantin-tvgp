@@ -1,13 +1,54 @@
 ---
 import Base from '../../layouts/Base.astro';
-import ArticleList from '../../components/ArticleList.astro';
-import { allArticles, CATEGORIES } from '../../lib';
+import Card from '../../components/Card.astro';
+import Search from '../../components/Search.astro';
+import { coverSvg } from '../../lib/viz.mjs';
+import { allArticles, CATEGORIES } from '../../lib/index';
 export function getStaticPaths() {
   return Object.keys(CATEGORIES).map((cat) => ({ params: { cat } }));
 }
+const DESC: Record<string, string> = {
+  'xu-huong': 'AI, dữ liệu, cloud, bảo mật và các dịch chuyển công nghệ đang định hình nhu cầu của doanh nghiệp.',
+  'giai-phap': 'ERP, CRM, quản lý hợp đồng, đầu tư – mua sắm, MES, kho vận, vận hành thông minh: bài toán và cách giải.',
+  'ky-nang': 'Khảo sát, phân tích nghiệp vụ, kiến trúc giải pháp, viết đề xuất và thuyết trình trước khách hàng.',
+  'thi-truong': 'Chính sách, dự án, gói thầu và động thái của các doanh nghiệp công nghệ tại Việt Nam.',
+};
 const { cat } = Astro.params as { cat: keyof typeof CATEGORIES };
 const items = (await allArticles()).filter((a) => a.data.category === cat);
+const top = items.slice(0, 6);
 ---
-<Base title={CATEGORIES[cat]} active={cat}>
-  <ArticleList items={items} showLead={false} heading={CATEGORIES[cat]} />
+<Base title={CATEGORIES[cat]} active={cat} description={DESC[cat]}>
+  <section class={`banner c-${cat}`}>
+    <div class="bg" set:html={coverSvg('banner-' + cat, cat)} />
+    <div class="wrap banner-in">
+      <span class="kicker light"><i class="dot"></i>Chuyên mục</span>
+      <h1>{CATEGORIES[cat]}</h1>
+      <p>{DESC[cat]}</p>
+      <span class="count">{items.length} bài viết</span>
+    </div>
+  </section>
+  <div class={`wrap c-${cat}`}>
+    {items.length === 0 && <p class="empty">Chưa có bài trong chuyên mục này. Bài mới được đăng mỗi sáng.</p>}
+    {top.length > 0 && <div class="grid">{top.map((a) => <Card a={a} />)}</div>}
+    {items.length > 6 && (
+      <section>
+        <div class="sec-head"><h2>Lưu trữ</h2><span></span></div>
+        <Search items={items.slice(6)} />
+      </section>
+    )}
+  </div>
 </Base>
+<style>
+  .banner{position:relative;color:#fff;overflow:hidden;background:var(--night)}
+  .bg{position:absolute;inset:0;opacity:.9}
+  .bg :global(svg){width:100%;height:100%}
+  .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,12,18,.92) 30%,rgba(5,12,18,.35))}
+  .banner-in{position:relative;z-index:1;padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:10px}
+  .kicker.light,.kicker.light .dot{color:#fff}.kicker.light .dot{background:#fff}
+  h1{margin:0;font:700 clamp(30px,4vw,48px)/1.15 var(--serif)}
+  p{margin:0;max-width:60ch;color:#dbe4ea;font-size:16.5px}
+  .count{font-size:13px;color:#b6c3cc}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:40px}
+  @media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}}
+</style>

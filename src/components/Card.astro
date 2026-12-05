@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Cover from './Cover.astro';
+import { CATEGORIES, fmtShort } from '../lib/index';
+interface Props { a: CollectionEntry<'articles'>; variant?: 'default' | 'row' | 'plain' }
+const { a, variant = 'default' } = Astro.props;
+const d = a.data;
+---
+<a class={`card card-${variant} c-${d.category}`} href={`/bai/${a.id}`}>
+  {variant !== 'plain' && <Cover slug={a.id} category={d.category} ratio={variant === 'row' ? '4/3' : '16/9'} />}
+  <div class="card-body">
+    <span class="kicker"><i class="dot"></i>{CATEGORIES[d.category]}</span>
+    <h3>{d.title}</h3>
+    {variant !== 'row' && <p>{d.dek}</p>}
+    <div class="meta"><span>{fmtShort(d.publishedAt)}</span><span>{d.readMinutes} phút đọc</span></div>
+  </div>
+</a>
+<style>
+  .card{display:flex;flex-direction:column;gap:14px;text-decoration:none;color:inherit}
+  .card :global(.cover){border-radius:12px;transition:transform .3s}
+  .card:hover :global(.cover){transform:scale(1.015)}
+  .card-body{display:flex;flex-direction:column;gap:7px}
+  h3{margin:0;font:700 19px/1.35 var(--serif);letter-spacing:-.005em}
+  .card:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  p{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .card-row{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start}
+  .card-row h3{font-size:16px}
+  .card-plain{padding:18px 0;border-bottom:1px solid var(--line)}
+</style>

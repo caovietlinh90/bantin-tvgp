@@ -1,69 +1,198 @@
 ---
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { allArticles, CATEGORIES, fmtDay } from '../../lib';
+import Card from '../../components/Card.astro';
+import { coverSvg, renderStats } from '../../lib/viz.mjs';
+import { allArticles, CATEGORIES, fmtDay } from '../../lib/index';
 
 export async function getStaticPaths() {
   const items = await allArticles();
-  return items.map((a, i) => ({ params: { slug: a.id }, props: { article: a, related: items.filter((x) => x.id !== a.id && x.data.category === a.data.category).slice(0, 3) } }));
+  return items.map((a) => {
+    const same = items.filter((x) => x.id !== a.id && x.data.category === a.data.category);
+    const other = items.filter((x) => x.id !== a.id && x.data.category !== a.data.category);
+    return { params: { slug: a.id }, props: { article: a, related: [...same, ...other].slice(0, 3) } };
+  });
 }
 const { article, related } = Astro.props;
-const { Content } = await render(article);
+const { Content, headings } = await render(article);
 const d = article.data;
+const toc = headings.filter((h) => h.depth === 2);
+const statsInline = (article.body || '').includes('[[stats]]');
 ---
 <Base title={d.title} description={d.dek} active={d.category}>
-  <article class="wrap">
-    <div class="meta">
-      <a class="cat" href={`/chuyen-muc/${d.category}`}>{CATEGORIES[d.category]}</a>
-      <span>{fmtDay(d.publishedAt)}</span>
-      <span>{d.readMinutes} phút đọc</span>
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+  <header class={`hero c-${d.category}`}>
+    <div class="hero-bg" set:html={coverSvg(article.id, d.category)} />
+    <div class="wrap hero-in">
+      <a class="pill" href={`/chuyen-muc/${d.category}`}><i class="dot"></i>{CATEGORIES[d.category]}</a>
+      <h1>{d.title}</h1>
+      <p class="dek">{d.dek}</p>
+      <div class="hero-meta">
+        <span>{fmtDay(d.publishedAt)}</span><span>·</span><span>{d.readMinutes} phút đọc</span><span>·</span><span>{d.sources.length} nguồn tham khảo</span>
+      </div>
     </div>
-    <h1 class="serif">{d.title}</h1>
-    <p class="dek">{d.dek}</p>
+  </header>
 
-    <div class="body"><Content /></div>
+  <div class={`wrap layout c-${d.category}`}>
+    <article class="main">
+      {d.keyPoints.length > 0 && (
+        <section class="keypoints">
+          <h2>Điểm chính</h2>
+          <ul>{d.keyPoints.map((k) => <li>{k}</li>)}</ul>
+        </section>
+      )}
+      {!statsInline && d.stats.length > 0 && <Fragment set:html={renderStats(d.stats)} />}
 
-    {d.implications.length > 0 && (
-      <aside class="box">
-        <h2 class="serif">Ý nghĩa với Kinh doanh – Tư vấn giải pháp</h2>
-        <ul>{d.implications.map((x) => <li>{x}</li>)}</ul>
-      </aside>
-    )}
+      <div class="prose"><Content /></div>
 
-    {d.tags.length > 0 && <div class="tags">{d.tags.map((t) => <span>{t}</span>)}</div>}
+      {d.implications.length > 0 && (
+        <section class="implications" id="y-nghia">
+          <div class="imp-head"><span class="imp-icon" aria-hidden="true">→</span><h2>Ý nghĩa với Kinh doanh – Tư vấn giải pháp</h2></div>
+          <ol>{d.implications.map((x) => <li>{x}</li>)}</ol>
+        </section>
+      )}
 
-    <section class="src">
-      <h2>Nguồn tham khảo</h2>
-      <ol>
-        {d.sources.map((s) => (
-          <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>{s.publisher && ` — ${s.publisher}`}</li>
-        ))}
-      </ol>
-    </section>
+      {d.glossary.length > 0 && (
+        <section class="glossary" id="thuat-ngu">
+          <h2><span class="en">EN</span>Thuật ngữ tiếng Anh cần nhớ</h2>
+          <dl>
+            {d.glossary.map((g) => (
+              <div class="term"><dt>{g.term}</dt><dd>{g.meaning}</dd></div>
+            ))}
+          </dl>
+        </section>
+      )}
 
-    {related.length > 0 && (
-      <section class="related">
-        <h2>Cùng chuyên mục</h2>
-        <ul>{related.map((r) => <li><a href={`/bai/${r.id}`}>{r.data.title}</a></li>)}</ul>
+      <section class="sources">
+        <h2>Nguồn tham khảo</h2>
+        <ol>
+          {d.sources.map((s) => (
+            <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>{s.publisher && <span> — {s.publisher}</span>}</li>
+          ))}
+        </ol>
+        <p class="note">Bài viết được AI tổng hợp và phân tích từ các nguồn trên. Hãy kiểm tra lại nguồn gốc trước khi sử dụng số liệu.</p>
       </section>
-    )}
-  </article>
+    </article>
+
+    <aside class="side">
+      <div class="sticky">
+        {toc.length > 0 && (
+          <nav class="toc" aria-label="Mục lục">
+            <h3>Trong bài này</h3>
+            <ol>
+              {toc.map((h) => <li><a href={`#${h.slug}`} data-id={h.slug}>{h.text}</a></li>)}
+              {d.implications.length > 0 && <li><a href="#y-nghia" data-id="y-nghia">Ý nghĩa với Kinh doanh – Tư vấn</a></li>}
+              {d.glossary.length > 0 && <li><a href="#thuat-ngu" data-id="thuat-ngu">Thuật ngữ cần nhớ</a></li>}
+            </ol>
+          </nav>
+        )}
+        {d.tags.length > 0 && (
+          <div class="tags"><h3>Từ khóa</h3><div>{d.tags.map((t) => <span>{t}</span>)}</div></div>
+        )}
+      </div>
+    </aside>
+  </div>
+
+  {related.length > 0 && (
+    <section class="wrap related">
+      <div class="sec-head"><h2>Đọc tiếp</h2><a href="/">Về trang chủ →</a></div>
+      <div class="grid3">{related.map((a) => <Card a={a} />)}</div>
+    </section>
+  )}
 </Base>
 
+<script>
+  const bar = document.getElementById('bar');
+  const main = document.querySelector('.main') as HTMLElement | null;
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.toc a[data-id]'));
+  const onScroll = () => {
+    if (bar && main) {
+      const r = main.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+      bar.style.transform = `scaleX(${p})`;
+    }
+    let cur = '';
+    for (const a of links) { const t = document.getElementById(a.dataset.id || ''); if (t && t.getBoundingClientRect().top < 140) cur = a.dataset.id || ''; }
+    links.forEach((a) => a.classList.toggle('on', a.dataset.id === cur));
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+</script>
+
 <style>
-  article{max-width:740px;padding-top:30px}
-  h1{font-size:32px;line-height:1.3;margin:10px 0 12px}
-  .dek{font-size:18.5px;color:var(--muted);margin:0 0 10px}
-  .body :global(h2){font-family:"Noto Serif",Georgia,serif;font-size:22px;line-height:1.35;margin:32px 0 10px}
-  .body :global(p),.body :global(li){font-size:17px}
-  .body :global(ul),.body :global(ol){padding-left:22px}
-  .box{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:16px 22px;margin:30px 0}
-  .box h2{margin:0 0 8px;font-size:18px}
-  .box ul{margin:0;padding-left:20px}
-  .box li{margin-bottom:6px}
-  .tags{display:flex;gap:6px;flex-wrap:wrap}
-  .tags span{background:var(--chip);border-radius:6px;padding:2px 9px;font-size:12.5px;color:var(--muted)}
-  .src,.related{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-size:14.5px}
-  .src h2,.related h2{font-size:16px;margin:0 0 8px}
-  .src li,.related li{margin-bottom:5px}
+  .progress{position:sticky;top:0;height:3px;z-index:30}
+  .progress span{display:block;height:100%;background:var(--accent);transform-origin:left;transform:scaleX(0)}
+  .hero{position:relative;color:#fff;background:var(--night);overflow:hidden}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg :global(svg){width:100%;height:100%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,12,18,.35),rgba(5,12,18,.9))}
+  .hero-in{position:relative;z-index:1;padding-top:70px;padding-bottom:46px;display:flex;flex-direction:column;gap:16px;max-width:980px}
+  .pill{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:6px 13px;border-radius:999px}
+  .pill .dot{background:#fff}
+  h1{margin:0;font:700 clamp(28px,4.2vw,50px)/1.18 var(--serif);letter-spacing:-.012em;max-width:26ch}
+  .dek{margin:0;font-size:clamp(16px,1.6vw,19.5px);line-height:1.6;color:#dbe4ea;max-width:62ch}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px;color:#b6c3cc}
+
+  .layout{display:grid;grid-template-columns:minmax(0,740px) 260px;justify-content:space-between;gap:56px;padding-top:40px}
+  .sticky{position:sticky;top:24px;display:flex;flex-direction:column;gap:28px}
+  .toc h3,.tags h3{margin:0 0 10px;font:800 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+  .toc a{display:block;padding:6px 0 6px 14px;margin-left:-2px;border-left:2px solid transparent;font-size:14px;line-height:1.4;color:var(--ink-2);text-decoration:none}
+  .toc a:hover{color:var(--ink)}
+  .toc a.on{border-left-color:var(--cc);color:var(--ink);font-weight:600}
+  .tags div{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font-size:12.5px;border:1px solid var(--line);background:var(--card);padding:3px 10px;border-radius:999px;color:var(--ink-2)}
+
+  .keypoints{background:var(--night);color:#e2e8f0;border-radius:14px;padding:22px 26px;margin-bottom:8px}
+  .keypoints h2{margin:0 0 12px;font:800 12.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#fff}
+  .keypoints ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .keypoints li{position:relative;padding-left:22px;font-size:15.5px;line-height:1.55}
+  .keypoints li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:2px;background:var(--cc);transform:rotate(45deg);filter:brightness(1.4)}
+
+  .prose{font-size:18px;line-height:1.78}
+  .prose :global(p){margin:0 0 1.15em}
+  .prose :global(h2){font:700 27px/1.3 var(--serif);margin:1.8em 0 .6em;scroll-margin-top:24px;letter-spacing:-.01em}
+  .prose :global(h2)::before{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--cc);margin-bottom:14px}
+  .prose :global(h3){font:700 20px/1.4 var(--sans);margin:1.5em 0 .5em}
+  .prose :global(ul),.prose :global(ol){padding-left:1.3em;margin:0 0 1.2em}
+  .prose :global(li){margin-bottom:.45em}
+  .prose :global(li::marker){color:var(--cc)}
+  .prose :global(strong){font-weight:700;color:var(--mark-ink);background:linear-gradient(transparent 55%,var(--mark) 55%);padding:0 2px;border-radius:2px}
+  .prose :global(a){color:var(--cc);text-underline-offset:3px}
+  .prose :global(blockquote){margin:1.8em 0;padding:18px 22px;border-left:4px solid var(--cc);background:color-mix(in srgb,var(--cc) 7%,var(--card));border-radius:0 12px 12px 0;font-size:16.5px}
+  .prose :global(blockquote p:last-child){margin:0}
+  .prose :global(blockquote strong){background:none;color:inherit;padding:0}
+  .prose :global(table){width:100%;border-collapse:collapse;margin:1.8em 0;font-size:14.5px;line-height:1.5;background:var(--card);border:1px solid var(--line);border-radius:12px;display:block;overflow-x:auto}
+  .prose :global(thead th){background:var(--night);color:#fff;font-weight:600;text-align:left}
+  .prose :global(th),.prose :global(td){padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  .prose :global(tbody tr:nth-child(even)){background:color-mix(in srgb,var(--line) 30%,transparent)}
+  .prose :global(td:first-child){font-weight:600}
+  .prose :global(td strong){background:none;color:inherit;padding:0}
+  .prose :global(.viz strong),.prose :global(.stats strong){background:none;color:inherit;padding:0}
+
+  .implications{margin:44px 0;border:2px solid var(--ink);border-radius:16px;padding:24px 26px;background:var(--card);scroll-margin-top:24px}
+  .imp-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .imp-icon{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;flex:none}
+  .implications h2{margin:0;font:800 19px/1.3 var(--sans)}
+  .implications ol{margin:0;padding:0;list-style:none;counter-reset:i;display:grid;gap:12px}
+  .implications li{counter-increment:i;display:grid;grid-template-columns:30px 1fr;gap:8px;font-size:16px;line-height:1.6}
+  .implications li::before{content:counter(i,decimal-leading-zero);font:800 14px/1.8 var(--sans);color:var(--cc)}
+
+  .glossary{margin:44px 0;padding:26px;border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--cc) 10%,var(--card)),var(--card));border:1px solid color-mix(in srgb,var(--cc) 30%,var(--line));scroll-margin-top:24px}
+  .glossary h2{margin:0 0 16px;font:800 19px/1.3 var(--sans);display:flex;align-items:center;gap:10px}
+  .en{font:800 11px var(--sans);letter-spacing:.06em;background:var(--cc);color:#fff;padding:4px 8px;border-radius:6px}
+  .glossary dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .term{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  dt{font:700 16px/1.35 var(--sans);color:var(--cc);margin-bottom:4px}
+  dd{margin:0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+
+  .sources{border-top:1px solid var(--line);padding-top:18px;font-size:14.5px}
+  .sources h2{margin:0 0 10px;font:800 12.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .sources ol{margin:0;padding-left:20px}
+  .sources li{margin-bottom:6px}
+  .sources a{color:var(--cc);text-underline-offset:3px}
+  .note{font-size:12.5px;color:var(--muted);margin-top:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+
+  @media (max-width:1020px){.layout{grid-template-columns:1fr;gap:0}.side{display:none}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.prose{font-size:17px}.prose :global(h2){font-size:23px}.hero-in{padding-top:44px}.grid3{grid-template-columns:1fr}.keypoints,.implications,.glossary{padding:18px}}
 </style>

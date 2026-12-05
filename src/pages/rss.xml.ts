@@ -1,6 +1,6 @@
 import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
-import { allArticles } from '../lib';
+import { allArticles } from '../lib/index';
 
 export async function GET(context: APIContext) {
   const items = await allArticles();

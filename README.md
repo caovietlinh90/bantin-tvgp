@@ -4,7 +4,7 @@ Trang tin tĩnh (Astro) đăng bài tổng hợp về xu hướng công nghệ, 
 
 ## Thêm một bài viết
 
-Tạo file `src/content/articles/<YYYY-MM-DD>-<slug-khong-dau>.md`. Tên file (bỏ `.md`) là đường dẫn bài: `/bai/<tên-file>`.
+Tạo file `src/content/articles/<YYYY-MM-DD>-<slug-khong-dau>.md`. Tên file (bỏ `.md`) là đường dẫn bài: `/bai/<tên-file>`. Ảnh bìa được sinh tự động theo chuyên mục, không cần ảnh.
 
 ```md
 ---
@@ -12,10 +12,34 @@ title: "Tiêu đề khẳng định, không đặt dạng câu hỏi"
 dek: "Sapo 1–2 câu."
 category: xu-huong        # xu-huong | giai-phap | ky-nang | thi-truong
 publishedAt: 2026-12-06T06:30:00+07:00
-readMinutes: 5
+readMinutes: 6
 tags: ["Thẻ 1", "Thẻ 2", "Thẻ 3"]
-implications:
+keyPoints:                # 2–4 ý, hiện trong khung "Điểm chính"
+  - "Ý chính 1"
+stats:                    # 1–4 con số nổi bật, lấy đúng từ nguồn
+  - { value: "71%", label: "mô tả ngắn con số (nguồn, năm)" }
+visuals:                  # đặt trong thân bài bằng [[visual:0]], [[visual:1]]...
+  - type: bar             # biểu đồ cột ngang
+    title: "Tên biểu đồ"
+    unit: "%"
+    data: [{ label: "Nhóm A", value: 59 }, { label: "Nhóm B", value: 41 }]
+    source: "Nguồn"
+  - type: compare         # so sánh 2 chuỗi số
+    title: "..."
+    unit: "%"
+    series: ["2025", "2026"]
+    data: [{ label: "Vận hành", values: [47, 59] }]
+    source: "Nguồn"
+  - type: flow            # quy trình 2–7 bước
+    title: "..."
+    steps: [{ title: "Bước 1", text: "Mô tả ngắn" }]
+  - type: cards           # 2–6 thẻ (công cụ, đối thủ, phương án...)
+    title: "..."
+    items: [{ tag: "Nhóm", title: "Tên", text: "Mô tả" }]
+implications:             # khung "Ý nghĩa với Kinh doanh – Tư vấn giải pháp" (văn bản thường, không **)
   - "Gợi ý cụ thể cho AM và tư vấn giải pháp."
+glossary:                 # 5–8 thuật ngữ tiếng Anh cần nhớ, hiện cuối bài
+  - { term: "Pilot", meaning: "Triển khai thí điểm ở phạm vi nhỏ." }
 sources:
   - title: "Tên bài nguồn"
     url: "https://..."
@@ -24,10 +48,20 @@ sources:
 
 ## Tiêu đề mục
 
-Nội dung bài viết bằng Markdown.
+Nội dung Markdown. Dùng **in đậm** cho từ khóa quan trọng (hiện như bút dạ quang).
+
+[[visual:0]]
+
+| Cột 1 | Cột 2 |
+|---|---|
+| Bảng Markdown | hiển thị dạng bảng có tiêu đề tối |
+
+> **Lưu ý:** blockquote hiển thị thành khung chú thích.
 ```
 
-Kiểm tra trước khi đẩy: `npm install && npm run build` phải chạy không lỗi.
+Có thể đặt `[[stats]]` trong thân bài để hiện dãy con số ở vị trí mong muốn; nếu không, dãy con số hiện ngay sau "Điểm chính". Chỉ số `[[visual:N]]` không tồn tại sẽ làm build lỗi.
+
+Kiểm tra trước khi đẩy: `npm ci && npm run build` phải chạy không lỗi.
 
 ## Chạy thử trên máy
 
