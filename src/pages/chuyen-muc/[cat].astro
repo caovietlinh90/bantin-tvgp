@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { allArticles, CATEGORIES } from '../../lib';
+export function getStaticPaths() {
+  return Object.keys(CATEGORIES).map((cat) => ({ params: { cat } }));
+}
+const { cat } = Astro.params as { cat: keyof typeof CATEGORIES };
+const items = (await allArticles()).filter((a) => a.data.category === cat);
+---
+<Base title={CATEGORIES[cat]} active={cat}>
+  <ArticleList items={items} showLead={false} heading={CATEGORIES[cat]} />
+</Base>

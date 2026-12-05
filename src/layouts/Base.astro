@@ -1,0 +1,81 @@
+---
+import { CATEGORIES } from '../lib';
+interface Props { title?: string; description?: string; active?: string }
+const { title, description = 'Xu hướng công nghệ, giải pháp, kỹ năng tư vấn và thị trường CNTT Việt Nam — cập nhật mỗi sáng.', active = 'all' } = Astro.props;
+const siteName = 'Bản tin Tư vấn Giải pháp';
+const fullTitle = title ? `${title} | ${siteName}` : siteName;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet" />
+  <style is:global>
+    :root{--accent:#0f5e6b;--accent-soft:#e3f0f1;--ink:#1b1f24;--muted:#5d6670;--line:#e3e6e9;--bg:#f6f7f8;--card:#fff;--chip:#eef0f2}
+    @media (prefers-color-scheme:dark){:root{--accent:#5fbcc9;--accent-soft:#16303a;--ink:#e8eaed;--muted:#a0a8b1;--line:#2b3036;--bg:#121417;--card:#1a1d21;--chip:#23272c}}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent)}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+    .serif{font-family:"Noto Serif",Georgia,serif}
+    .cat{color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:11.5px;text-decoration:none}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted)}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="mast">
+    <div class="bar"></div>
+    <div class="wrap top">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong class="serif">{siteName}</strong>
+          <small>Kiến thức cho người làm tư vấn giải pháp CNTT</small>
+        </span>
+      </a>
+      <a class="rss" href="/rss.xml">RSS</a>
+    </div>
+    <nav class="wrap tabs" aria-label="Chuyên mục">
+      <a href="/" aria-current={active === 'all' ? 'page' : undefined}>Tất cả</a>
+      {Object.entries(CATEGORIES).map(([k, v]) => (
+        <a href={`/chuyen-muc/${k}`} aria-current={active === k ? 'page' : undefined}>{v}</a>
+      ))}
+    </nav>
+  </header>
+  <main><slot /></main>
+  <footer>
+    <div class="wrap">
+      <p><strong>{siteName}</strong> — bài viết được tổng hợp và phân tích tự động bằng AI từ các nguồn công khai, mỗi bài đều dẫn nguồn gốc. Hãy kiểm tra lại nguồn trước khi sử dụng số liệu.</p>
+    </div>
+  </footer>
+</body>
+</html>
+<style>
+  .mast{background:var(--card);border-bottom:1px solid var(--line)}
+  .bar{height:4px;background:var(--accent)}
+  .top{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:12px}
+  .brand{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none}
+  .brand-mark{width:38px;height:38px;border-radius:9px;background:var(--accent);flex:none;background-image:linear-gradient(#fff,#fff),linear-gradient(#fff,#fff),linear-gradient(#fff,#fff);background-size:20px 3px,20px 3px,13px 3px;background-position:9px 11px,9px 18px,9px 25px;background-repeat:no-repeat}
+  .brand strong{display:block;font-size:22px;line-height:1.2}
+  .brand small{display:block;color:var(--muted);font-size:13px}
+  .rss{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:6px}
+  .tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+  .tabs a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+  .tabs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  main{min-height:60vh}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;padding:18px 0 36px;margin-top:40px}
+</style>

@@ -1,0 +1,69 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { allArticles, CATEGORIES, fmtDay } from '../../lib';
+
+export async function getStaticPaths() {
+  const items = await allArticles();
+  return items.map((a, i) => ({ params: { slug: a.id }, props: { article: a, related: items.filter((x) => x.id !== a.id && x.data.category === a.data.category).slice(0, 3) } }));
+}
+const { article, related } = Astro.props;
+const { Content } = await render(article);
+const d = article.data;
+---
+<Base title={d.title} description={d.dek} active={d.category}>
+  <article class="wrap">
+    <div class="meta">
+      <a class="cat" href={`/chuyen-muc/${d.category}`}>{CATEGORIES[d.category]}</a>
+      <span>{fmtDay(d.publishedAt)}</span>
+      <span>{d.readMinutes} phút đọc</span>
+    </div>
+    <h1 class="serif">{d.title}</h1>
+    <p class="dek">{d.dek}</p>
+
+    <div class="body"><Content /></div>
+
+    {d.implications.length > 0 && (
+      <aside class="box">
+        <h2 class="serif">Ý nghĩa với Kinh doanh – Tư vấn giải pháp</h2>
+        <ul>{d.implications.map((x) => <li>{x}</li>)}</ul>
+      </aside>
+    )}
+
+    {d.tags.length > 0 && <div class="tags">{d.tags.map((t) => <span>{t}</span>)}</div>}
+
+    <section class="src">
+      <h2>Nguồn tham khảo</h2>
+      <ol>
+        {d.sources.map((s) => (
+          <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>{s.publisher && ` — ${s.publisher}`}</li>
+        ))}
+      </ol>
+    </section>
+
+    {related.length > 0 && (
+      <section class="related">
+        <h2>Cùng chuyên mục</h2>
+        <ul>{related.map((r) => <li><a href={`/bai/${r.id}`}>{r.data.title}</a></li>)}</ul>
+      </section>
+    )}
+  </article>
+</Base>
+
+<style>
+  article{max-width:740px;padding-top:30px}
+  h1{font-size:32px;line-height:1.3;margin:10px 0 12px}
+  .dek{font-size:18.5px;color:var(--muted);margin:0 0 10px}
+  .body :global(h2){font-family:"Noto Serif",Georgia,serif;font-size:22px;line-height:1.35;margin:32px 0 10px}
+  .body :global(p),.body :global(li){font-size:17px}
+  .body :global(ul),.body :global(ol){padding-left:22px}
+  .box{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:16px 22px;margin:30px 0}
+  .box h2{margin:0 0 8px;font-size:18px}
+  .box ul{margin:0;padding-left:20px}
+  .box li{margin-bottom:6px}
+  .tags{display:flex;gap:6px;flex-wrap:wrap}
+  .tags span{background:var(--chip);border-radius:6px;padding:2px 9px;font-size:12.5px;color:var(--muted)}
+  .src,.related{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-size:14.5px}
+  .src h2,.related h2{font-size:16px;margin:0 0 8px}
+  .src li,.related li{margin-bottom:5px}
+</style>
