@@ -15,8 +15,8 @@ const total = d.sections.reduce((n: number, s: any) => n + s.items.length, 0);
   <div class="wrap brief-page">
     <header class="bh">
       <span class="pill">Điểm tin · {fmtDay(d.date)}</span>
-      <h1>{d.title}</h1>
-      <p class="intro">{d.intro}</p>
+      <h1>{d.title}{d.title_en && <span class="l-en">{d.title_en}</span>}</h1>
+      <p class="intro">{d.intro}{d.intro_en && <span class="l-en">{d.intro_en}</span>}</p>
       <div class="bmeta">{total} tin · mỗi tin đều dẫn nguồn gốc</div>
     </header>
     <BriefSections sections={d.sections} />

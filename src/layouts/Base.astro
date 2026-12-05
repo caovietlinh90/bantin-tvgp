@@ -24,6 +24,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta name="theme-color" content="#EE0033" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script is:inline>try{if(localStorage.getItem('bi')==='1')document.documentElement.classList.add('bi')}catch(e){}</script>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 </head>
 <body>
@@ -42,7 +43,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <small>Kiến thức cho người làm tư vấn giải pháp CNTT</small>
         </span>
       </a>
-      <a class="rss" href="/rss.xml" title="Đăng ký RSS">RSS</a>
+      <div class="mast-tools">
+        <button type="button" class="bi-toggle" id="biToggle" aria-pressed="false" title="Hiện song song tiếng Việt và tiếng Anh; bấm vào một từ để tra nghĩa">
+          <span class="sw" aria-hidden="true"><i></i></span><span>Song ngữ <b>VI · EN</b></span>
+        </button>
+        <a class="rss" href="/rss.xml" title="Đăng ký RSS">RSS</a>
+      </div>
     </div>
     <nav class="wrap nav" aria-label="Chuyên mục">
       <a href="/" aria-current={active === 'all' ? 'page' : undefined}>Trang chủ</a>
@@ -66,6 +72,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </nav>
     </div>
   </footer>
+  <div class="bi-hint" id="biHint" hidden>Chế độ song ngữ: bấm vào một từ để xem nghĩa, hoặc bôi đen cả cụm từ để dịch chính xác hơn.</div>
+  <div class="lookup" id="lookup" role="dialog" aria-live="polite" hidden></div>
+  <script src="/bilingual.js" defer></script>
   <script>
     const el = document.getElementById('today');
     if (el) { const s = new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date()); el.textContent = s.charAt(0).toUpperCase() + s.slice(1); }

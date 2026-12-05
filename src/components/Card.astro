@@ -10,7 +10,7 @@ const d = a.data;
   {variant !== 'plain' && <Cover slug={a.id} category={d.category} ratio={variant === 'row' ? '4/3' : '16/9'} />}
   <div class="card-body">
     <span class="kicker"><i class="dot"></i>{CATEGORIES[d.category]}</span>
-    <h3>{d.title}</h3>
+    <h3>{d.title}{d.en?.title && <span class="l-en">{d.en.title}</span>}</h3>
     {variant !== 'row' && <p>{d.dek}</p>}
     <div class="meta"><span>{fmtShort(d.publishedAt)}</span><span>{d.readMinutes} phút đọc</span></div>
   </div>

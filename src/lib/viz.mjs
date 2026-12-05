@@ -5,8 +5,11 @@ export const esc = (s) =>
 
 const fmt = (n) => (Number.isInteger(n) ? n.toLocaleString('vi-VN') : n.toLocaleString('vi-VN', { maximumFractionDigits: 2 }));
 
-function figure(title, inner, source, kind) {
-  return `<figure class="viz viz-${kind}"><figcaption class="viz-title">${esc(title)}</figcaption>${inner}${
+// Song ngữ: trả về span tiếng Việt + span tiếng Anh (ẩn khi tắt chế độ song ngữ)
+export const bi = (vi, en) => (en ? `<span class="l-vi">${esc(vi)}</span><span class="l-en">${esc(en)}</span>` : esc(vi));
+
+function figure(title, inner, source, kind, title_en) {
+  return `<figure class="viz viz-${kind}"><figcaption class="viz-title"><span>${bi(title, title_en)}</span></figcaption>${inner}${
     source ? `<p class="viz-src">Nguồn: ${esc(source)}</p>` : ''
   }</figure>`;
 }
@@ -18,10 +21,10 @@ export function renderVisual(v) {
     const rows = v.data
       .map(
         (d) =>
-          `<div class="bar-row"><span class="bar-label">${esc(d.label)}</span><span class="bar-track"><span class="bar-fill" style="width:${((d.value / max) * 100).toFixed(1)}%"></span></span><span class="bar-val">${fmt(d.value)}${esc(v.unit)}</span></div>`
+          `<div class="bar-row"><span class="bar-label">${bi(d.label, d.label_en)}</span><span class="bar-track"><span class="bar-fill" style="width:${((d.value / max) * 100).toFixed(1)}%"></span></span><span class="bar-val">${fmt(d.value)}${esc(v.unit)}</span></div>`
       )
       .join('');
-    return figure(v.title, `<div class="bars">${rows}</div>`, v.source, 'bar');
+    return figure(v.title, `<div class="bars">${rows}</div>`, v.source, 'bar', v.title_en);
   }
   if (v.type === 'compare') {
     const max = Math.max(...v.data.flatMap((d) => d.values), 1);
@@ -29,7 +32,7 @@ export function renderVisual(v) {
     const rows = v.data
       .map(
         (d) =>
-          `<div class="cmp-row"><span class="bar-label">${esc(d.label)}</span><span class="cmp-bars">${d.values
+          `<div class="cmp-row"><span class="bar-label">${bi(d.label, d.label_en)}</span><span class="cmp-bars">${d.values
             .map(
               (x, i) =>
                 `<span class="cmp-line"><span class="bar-track"><span class="bar-fill s${i}" style="width:${((x / max) * 100).toFixed(1)}%"></span></span><span class="bar-val">${fmt(x)}${esc(v.unit)}</span></span>`
@@ -37,19 +40,19 @@ export function renderVisual(v) {
             .join('')}</span></div>`
       )
       .join('');
-    return figure(v.title, legend + `<div class="bars">${rows}</div>`, v.source, 'compare');
+    return figure(v.title, legend + `<div class="bars">${rows}</div>`, v.source, 'compare', v.title_en);
   }
   if (v.type === 'flow') {
     const steps = v.steps
-      .map((s, i) => `<li><span class="step-n">${i + 1}</span><strong>${esc(s.title)}</strong>${s.text ? `<span>${esc(s.text)}</span>` : ''}</li>`)
+      .map((s, i) => `<li><span class="step-n">${i + 1}</span><strong>${bi(s.title, s.title_en)}</strong>${s.text ? `<span>${bi(s.text, s.text_en)}</span>` : ''}</li>`)
       .join('');
-    return figure(v.title, `<ol class="flow">${steps}</ol>`, v.source, 'flow');
+    return figure(v.title, `<ol class="flow">${steps}</ol>`, v.source, 'flow', v.title_en);
   }
   if (v.type === 'cards') {
     const items = v.items
-      .map((s) => `<div class="vcard">${s.tag ? `<span class="vtag">${esc(s.tag)}</span>` : ''}<strong>${esc(s.title)}</strong><p>${esc(s.text)}</p></div>`)
+      .map((s) => `<div class="vcard">${s.tag ? `<span class="vtag">${bi(s.tag, s.tag_en)}</span>` : ''}<strong>${esc(s.title)}</strong><p>${bi(s.text, s.text_en)}</p></div>`)
       .join('');
-    return figure(v.title, `<div class="vcards">${items}</div>`, v.source, 'cards');
+    return figure(v.title, `<div class="vcards">${items}</div>`, v.source, 'cards', v.title_en);
   }
   return '';
 }
@@ -57,7 +60,7 @@ export function renderVisual(v) {
 export function renderStats(stats) {
   if (!stats?.length) return '';
   return `<div class="stats">${stats
-    .map((s) => `<div class="stat"><span class="stat-v">${esc(s.value)}</span><span class="stat-l">${esc(s.label)}</span></div>`)
+    .map((s) => `<div class="stat"><span class="stat-v">${esc(s.value)}</span><span class="stat-l">${bi(s.label, s.label_en)}</span></div>`)
     .join('')}</div>`;
 }
 

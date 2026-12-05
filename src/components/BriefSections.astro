@@ -1,5 +1,6 @@
 ---
 import { BRIEF_SECTIONS, CHANNEL_LABEL } from '../lib/index';
+const SEC_EN: Record<string,string> = { 'the-gioi': 'Global tech giants', 'san-pham': 'Notable new products', 'startup': 'Startups & funding', 'viet-nam': 'Vietnam market & competitors', 'nhu-cau': 'Customer demand signals' };
 interface Props { sections: any[]; compact?: boolean; limit?: number }
 const { sections, compact = false, limit } = Astro.props;
 const order = Object.keys(BRIEF_SECTIONS);
@@ -7,13 +8,14 @@ const sorted = [...sections].sort((a, b) => order.indexOf(a.key) - order.indexOf
 ---
 {sorted.map((s) => (
   <section class="brief-sec">
-    <h2>{BRIEF_SECTIONS[s.key as keyof typeof BRIEF_SECTIONS]} <span class="n">· {s.items.length}</span></h2>
+    <h2><span>{BRIEF_SECTIONS[s.key as keyof typeof BRIEF_SECTIONS]}<span class="l-en">{SEC_EN[s.key]}</span></span> <span class="n">· {s.items.length}</span></h2>
     {(limit ? s.items.slice(0, limit) : s.items).map((it: any) => (
       <article class="bitem">
-        <h3><a href={it.url} target="_blank" rel="noopener">{it.headline}</a></h3>
-        {!compact && it.who && <div class="who">{it.who}</div>}
+        <h3><a href={it.url} target="_blank" rel="noopener">{it.headline}</a>{it.headline_en && <span class="l-en">{it.headline_en}</span>}</h3>
+        {!compact && it.who && <div class="who">{it.who}{it.who_en && <span class="l-en">{it.who_en}</span>}</div>}
         {!compact && <p>{it.summary}</p>}
-        {!compact && it.why && <div class="why"><b>Ý nghĩa:</b> {it.why}</div>}
+        {!compact && it.summary_en && <p class="l-en">{it.summary_en}</p>}
+        {!compact && it.why && <div class="why"><b>Ý nghĩa:</b> {it.why}{it.why_en && <span class="l-en"><b>Why it matters:</b> {it.why_en}</span>}</div>}
         <div class="meta">
           {it.date && <span>{it.date}</span>}
           <span>Nguồn: <a href={it.url} target="_blank" rel="noopener">{it.source}</a></span>

@@ -25,7 +25,7 @@ const sections = Object.entries(CATEGORIES)
         <Cover slug={lead.id} category={lead.data.category} ratio="16/8" />
         <div class="lead-over">
           <span class="lead-tag"><i class="dot"></i>{CATEGORIES[lead.data.category]} · Tiêu điểm</span>
-          <h1>{lead.data.title}</h1>
+          <h1>{lead.data.title}{lead.data.en?.title && <span class="l-en">{lead.data.en.title}</span>}</h1>
           <p>{lead.data.dek}</p>
           <div class="lead-meta">{fmtDay(lead.data.publishedAt)} · {lead.data.readMinutes} phút đọc</div>
         </div>
@@ -38,7 +38,7 @@ const sections = Object.entries(CATEGORIES)
               <span class="num">{String(i + 1).padStart(2, '0')}</span>
               <a href={`/bai/${a.id}`}>
                 <span class="kicker"><i class="dot"></i>{CATEGORIES[a.data.category]}</span>
-                <strong>{a.data.title}</strong>
+                <strong>{a.data.title}{a.data.en?.title && <span class="l-en">{a.data.en.title}</span>}</strong>
                 <span class="sm">{a.data.readMinutes} phút đọc</span>
               </a>
             </li>
@@ -60,7 +60,7 @@ const sections = Object.entries(CATEGORIES)
         {brief.data.sections.map((s) => (
           <div class="bh-col">
             <h3>{BRIEF_SECTIONS[s.key]}</h3>
-            <ul>{s.items.slice(0, 3).map((it) => <li><a href={`/diem-tin/${brief.id}`}>{it.headline}</a></li>)}</ul>
+            <ul>{s.items.slice(0, 3).map((it) => <li><a href={`/diem-tin/${brief.id}`}>{it.headline}{it.headline_en && <span class="l-en">{it.headline_en}</span>}</a></li>)}</ul>
           </div>
         ))}
       </div>

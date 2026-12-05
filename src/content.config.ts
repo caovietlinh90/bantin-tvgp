@@ -14,31 +14,35 @@ const visual = z.discriminatedUnion('type', [
   z.object({
     type: z.literal('bar'),
     title: z.string(),
+    title_en: z.string().optional(),
     unit: z.string().default(''),
-    data: z.array(z.object({ label: z.string(), value: z.number() })).min(2),
+    data: z.array(z.object({ label: z.string(), label_en: z.string().optional(), value: z.number() })).min(2),
     source: z.string(),
   }),
   // So sánh hai mốc / hai nhóm (ví dụ 2025 vs 2026)
   z.object({
     type: z.literal('compare'),
     title: z.string(),
+    title_en: z.string().optional(),
     unit: z.string().default(''),
     series: z.tuple([z.string(), z.string()]),
-    data: z.array(z.object({ label: z.string(), values: z.tuple([z.number(), z.number()]) })).min(2),
+    data: z.array(z.object({ label: z.string(), label_en: z.string().optional(), values: z.tuple([z.number(), z.number()]) })).min(2),
     source: z.string(),
   }),
   // Sơ đồ quy trình / các bước
   z.object({
     type: z.literal('flow'),
     title: z.string(),
-    steps: z.array(z.object({ title: z.string(), text: z.string().default('') })).min(2).max(7),
+    title_en: z.string().optional(),
+    steps: z.array(z.object({ title: z.string(), title_en: z.string().optional(), text: z.string().default(''), text_en: z.string().optional() })).min(2).max(7),
     source: z.string().optional(),
   }),
   // Ma trận / so sánh dạng thẻ (2–4 cột)
   z.object({
     type: z.literal('cards'),
     title: z.string(),
-    items: z.array(z.object({ title: z.string(), text: z.string(), tag: z.string().optional() })).min(2).max(6),
+    title_en: z.string().optional(),
+    items: z.array(z.object({ title: z.string(), text: z.string(), text_en: z.string().optional(), tag: z.string().optional(), tag_en: z.string().optional() })).min(2).max(6),
     source: z.string().optional(),
   }),
 ]);
@@ -53,10 +57,17 @@ const articles = defineCollection({
     readMinutes: z.number().int().positive(),
     tags: z.array(z.string()).default([]),
     keyPoints: z.array(z.string()).max(4).default([]),
-    stats: z.array(z.object({ value: z.string(), label: z.string() })).max(4).default([]),
+    stats: z.array(z.object({ value: z.string(), label: z.string(), label_en: z.string().optional() })).max(4).default([]),
     visuals: z.array(visual).default([]),
     implications: z.array(z.string()).default([]),
     glossary: z.array(z.object({ term: z.string(), meaning: z.string() })).default([]),
+    // Bản tiếng Anh cho chế độ song ngữ
+    en: z.object({
+      title: z.string().optional(),
+      dek: z.string().optional(),
+      keyPoints: z.array(z.string()).default([]),
+      implications: z.array(z.string()).default([]),
+    }).optional(),
     sources: z.array(z.object({
       title: z.string(),
       url: z.string().url(),
@@ -78,15 +89,21 @@ const briefs = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/briefs' }),
   schema: z.object({
     title: z.string(),
+    title_en: z.string().optional(),
     date: z.coerce.date(),
     intro: z.string(),
+    intro_en: z.string().optional(),
     sections: z.array(z.object({
       key: z.enum(['the-gioi', 'san-pham', 'startup', 'viet-nam', 'nhu-cau']),
       items: z.array(z.object({
         headline: z.string(),
+        headline_en: z.string().optional(),
         who: z.string().optional(),          // công ty / tổ chức, kèm giải thích ngắn
+        who_en: z.string().optional(),
         summary: z.string(),
+        summary_en: z.string().optional(),
         why: z.string().optional(),          // ý nghĩa với tư vấn giải pháp
+        why_en: z.string().optional(),
         date: z.string().optional(),         // ngày sự kiện/đăng tin, dạng dd/mm/yyyy
         source: z.string(),
         url: z.string().url(),

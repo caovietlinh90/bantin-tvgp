@@ -75,3 +75,15 @@ npm run dev
 Mỗi số là một file `src/content/briefs/<YYYY-MM-DD>.md`, chỉ có frontmatter. Các mục (`key`) gồm: `the-gioi`, `san-pham`, `startup`, `viet-nam`, `nhu-cau`. Mỗi tin có `headline`, `who` (giải thích công ty), `summary`, `why` (ý nghĩa với tư vấn giải pháp), `date`, `source`, `url`, `channel` (web | bao | facebook | linkedin | tiktok | youtube | khac). Xem mẫu ở `src/content/briefs/2026-12-05.md`.
 
 Danh sách công ty, lĩnh vực và nguồn cần theo dõi nằm trong `THEO-DOI.md`. Sửa file đó để thay đổi phạm vi quét.
+
+## Chế độ song ngữ (VI · EN)
+
+Nút "Song ngữ VI · EN" ở đầu trang bật/tắt tiếng Anh. Khi bật, bấm vào một từ để xem từ tương ứng (từ điển chuyên ngành `public/dict.json`, thuật ngữ của bài, rồi dịch máy). Bôi đen một cụm để dịch cả cụm.
+
+Cách viết nội dung song ngữ:
+
+- Frontmatter bài viết: khối `en:` gồm `title`, `dek`, `keyPoints`, `implications`; `stats[].label_en`; visual có `title_en`, `label_en`, `steps[].title_en/text_en`, `items[].tag_en/text_en`.
+- Tiêu đề mục: `## Tiêu đề tiếng Việt [en] English heading`
+- Đoạn văn: viết đoạn tiếng Việt, sau đó một đoạn bắt đầu bằng `[en] ` chứa bản tiếng Anh.
+- Ô bảng: `Tiếng Việt [en] English`
+- Điểm tin: `title_en`, `intro_en`; mỗi tin có `headline_en`, `who_en`, `summary_en`, `why_en`.

@@ -16,7 +16,7 @@ const older = items.slice(1);
     {!latest && <p>Chưa có số điểm tin nào.</p>}
     {latest && (
       <>
-        <h2 class="today"><a href={`/diem-tin/${latest.id}`}>{latest.data.title}</a></h2>
+        <h2 class="today"><a href={`/diem-tin/${latest.id}`}>{latest.data.title}</a>{latest.data.title_en && <span class="l-en">{latest.data.title_en}</span>}</h2>
         <p class="tday">{fmtDay(latest.data.date)}</p>
         <BriefSections sections={latest.data.sections} />
       </>
