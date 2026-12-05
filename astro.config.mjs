@@ -2,9 +2,9 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// Đổi SITE_URL khi có tên miền riêng (đặt biến môi trường SITE_URL trên Cloudflare Pages).
+// Đổi SITE_URL khi có tên miền riêng (đặt biến môi trường SITE_URL trên Vercel).
 export default defineConfig({
-  site: process.env.SITE_URL || 'https://bantin-tvgp.pages.dev',
+  site: process.env.SITE_URL || 'https://bantin-tvgp.vercel.app',
   integrations: [sitemap()],
   trailingSlash: 'ignore',
 });
