@@ -1,6 +1,6 @@
 # Bản tin Tư vấn Giải pháp
 
-Trang tin tĩnh (Astro) đăng bài tổng hợp về xu hướng công nghệ, giải pháp theo lĩnh vực, kỹ năng tư vấn & presale, và thị trường CNTT Việt Nam. Mỗi lần có commit mới lên nhánh `main`, Vercel tự build và cập nhật website.
+Trang tin tĩnh (Astro) đăng bài tổng hợp về xu hướng công nghệ, giải pháp theo lĩnh vực, kỹ năng tư vấn & presale, và thị trường CNTT Việt Nam. Mỗi lần có commit mới lên nhánh `main`, Cloudflare Pages tự build và cập nhật website.
 
 ## Thêm một bài viết
 
