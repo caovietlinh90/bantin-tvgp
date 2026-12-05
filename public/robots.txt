@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bantin-tvgp.vercel.app/sitemap-index.xml
