@@ -23,7 +23,21 @@ ra mắt, công bố, giới thiệu, hợp tác chiến lược, ký kết, g�
 
 ## Giải pháp theo lĩnh vực (category giai-phap, bắt buộc có field)
 
-Các lĩnh vực (field): hang-khong (Hàng không), erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai. Mỗi lĩnh vực có trang riêng tại /chuyen-muc/giai-phap/<field>.
+Các lĩnh vực (field): hang-khong (Hàng không), ngan-hang (Ngân hàng), bao-hiem (Bảo hiểm), erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai. Mỗi lĩnh vực có trang riêng tại /chuyen-muc/giai-phap/<field>.
+
+## Ngân hàng (giai-phap field ngan-hang)
+
+- Bài toán: ngân hàng lõi (core banking) và hiện đại hóa hệ thống lõi, ngân hàng số và mở (open banking/API), thanh toán và QR, cho vay số và chấm điểm tín dụng, chống gian lận, chống rửa tiền (AML), định danh điện tử (eKYC), quản trị rủi ro, báo cáo tuân thủ, AI trong chăm sóc khách hàng và vận hành.
+- Nhà cung cấp quốc tế: Temenos, Finastra, FIS, Fiserv, Oracle (FLEXCUBE), Infosys Finacle, TCS BaNCS, Thought Machine, Mambu, nCino, SAS, NICE Actimize.
+- Việt Nam: các ngân hàng (Vietcombank, BIDV, VietinBank, Agribank, Techcombank, MB, TPBank, VPBank, ACB...), NAPAS, các công ty CNTT và fintech trong nước (FPT IS, CMC, MISA, MoMo, VNPAY, ZaloPay...).
+- Nguồn: Ngân hàng Nhà nước (sbv.gov.vn), thời báo Ngân hàng, The Banker, Finextra, The Financial Brand, báo cáo của McKinsey, BCG về ngân hàng.
+
+## Bảo hiểm (giai-phap field bao-hiem)
+
+- Bài toán: hệ thống lõi bảo hiểm (policy admin), khai thác và phát hành hợp đồng, bồi thường (claims) và giám định số, kênh phân phối số và bancassurance, định phí, chống trục lợi bảo hiểm, chăm sóc khách hàng, báo cáo theo quy định mới (IFRS 17).
+- Nhà cung cấp quốc tế: Guidewire, Duck Creek, Sapiens, Majesco, EIS, Shift Technology (chống trục lợi), Tractable (giám định bằng AI).
+- Việt Nam: các doanh nghiệp bảo hiểm (Bảo Việt, PVI, Bảo Minh, PTI, Prudential, Manulife, AIA, Dai-ichi...), các nền tảng insurtech trong nước (Saladin, Papaya, Global Care...).
+- Nguồn: Cục Quản lý, giám sát bảo hiểm (Bộ Tài chính), Hiệp hội Bảo hiểm Việt Nam, Insurance Journal, Digital Insurance, báo cáo của McKinsey, Swiss Re.
 
 ## Công nghệ hàng không (giai-phap field hang-khong, và mục Điểm tin hang-khong)
 
