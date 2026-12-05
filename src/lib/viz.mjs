@@ -63,10 +63,10 @@ export function renderStats(stats) {
 
 // ---- Ảnh bìa sinh tự động theo chuyên mục + mã bài ----
 export const PALETTE = {
-  'xu-huong': ['#1e1b4b', '#4f46e5', '#a5b4fc'],
-  'giai-phap': ['#042f2e', '#0f766e', '#5eead4'],
-  'ky-nang': ['#2b1605', '#b45309', '#fcd34d'],
-  'thi-truong': ['#3b0712', '#be123c', '#fda4af'],
+  'xu-huong': ['#7A0019', '#EE0033', '#FF8FA6'],
+  'giai-phap': ['#4A0012', '#A3002A', '#FF6680'],
+  'ky-nang': ['#2B3036', '#5B6670', '#FF4D70'],
+  'thi-truong': ['#15181B', '#3D4247', '#EE0033'],
 };
 
 function rng(seed) {
