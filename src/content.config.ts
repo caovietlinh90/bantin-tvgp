@@ -65,4 +65,35 @@ const articles = defineCollection({
   }),
 });
 
-export const collections = { articles };
+// Điểm tin hằng ngày: tin ngắn về ông lớn, sản phẩm mới, startup, Việt Nam, nhu cầu khách hàng
+export const BRIEF_SECTIONS = {
+  'the-gioi': 'Ông lớn công nghệ thế giới',
+  'san-pham': 'Sản phẩm mới đáng chú ý',
+  'startup': 'Startup & dòng vốn',
+  'viet-nam': 'Thị trường & đối thủ Việt Nam',
+  'nhu-cau': 'Tín hiệu nhu cầu khách hàng',
+} as const;
+
+const briefs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/briefs' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    intro: z.string(),
+    sections: z.array(z.object({
+      key: z.enum(['the-gioi', 'san-pham', 'startup', 'viet-nam', 'nhu-cau']),
+      items: z.array(z.object({
+        headline: z.string(),
+        who: z.string().optional(),          // công ty / tổ chức, kèm giải thích ngắn
+        summary: z.string(),
+        why: z.string().optional(),          // ý nghĩa với tư vấn giải pháp
+        date: z.string().optional(),         // ngày sự kiện/đăng tin, dạng dd/mm/yyyy
+        source: z.string(),
+        url: z.string().url(),
+        channel: z.enum(['web', 'bao', 'facebook', 'linkedin', 'tiktok', 'youtube', 'khac']).default('web'),
+      })).min(1),
+    })).min(1),
+  }),
+});
+
+export const collections = { articles, briefs };

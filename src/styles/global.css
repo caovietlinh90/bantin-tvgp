@@ -100,3 +100,19 @@ img,svg{max-width:100%}
 .foot nav a{color:#e2e8f0;text-decoration:none;font-size:13px}
 .foot nav a:hover{color:#fff;text-decoration:underline}
 @media (max-width:760px){.foot-in{grid-template-columns:1fr}.foot nav{justify-content:flex-start}}
+
+/* Điểm tin */
+.nav-brief{--cc:var(--brand)}
+.brief-sec{margin:0 0 22px}
+.brief-sec h2{display:flex;align-items:center;gap:8px;font:800 12.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.brief-sec h2 .n{color:var(--muted);font-weight:600}
+.bitem{display:grid;grid-template-columns:1fr;gap:4px;padding:12px 0;border-bottom:1px solid var(--line)}
+.bitem h3{margin:0;font:700 17px/1.4 var(--serif)}
+.bitem h3 a{text-decoration:none}.bitem h3 a:hover{color:var(--brand);text-decoration:underline}
+.bitem .who{font-size:13px;color:var(--muted);font-style:italic}
+.bitem p{margin:2px 0 0;font-size:14.5px;line-height:1.6;color:var(--ink-2)}
+.bitem .why{margin-top:4px;padding:6px 10px;border-left:3px solid var(--brand);background:var(--brand-l);font-size:13.5px;line-height:1.55;color:var(--ink)}
+.bitem .why b{color:var(--brand-d)}
+.bitem .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--muted);margin-top:4px}
+.bitem .meta a{color:var(--muted)}
+.chip{display:inline-block;padding:1px 7px;border:1px solid var(--line);border-radius:999px;font-size:11px;font-weight:600}

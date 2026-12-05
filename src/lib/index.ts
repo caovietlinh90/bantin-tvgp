@@ -1,10 +1,19 @@
 import { getCollection } from 'astro:content';
-export { CATEGORIES } from '../content.config';
+export { CATEGORIES, BRIEF_SECTIONS } from '../content.config';
 
 export async function allArticles() {
   const items = await getCollection('articles');
   return items.sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
 }
+
+export async function allBriefs() {
+  const items = await getCollection('briefs');
+  return items.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+}
+
+export const CHANNEL_LABEL: Record<string, string> = {
+  web: 'Website', bao: 'Báo chí', facebook: 'Facebook', linkedin: 'LinkedIn', tiktok: 'TikTok', youtube: 'YouTube', khac: 'Khác',
+};
 
 const TZ = 'Asia/Ho_Chi_Minh';
 export function dayKey(d: Date) {

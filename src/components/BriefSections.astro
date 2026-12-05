@@ -1,0 +1,25 @@
+---
+import { BRIEF_SECTIONS, CHANNEL_LABEL } from '../lib/index';
+interface Props { sections: any[]; compact?: boolean; limit?: number }
+const { sections, compact = false, limit } = Astro.props;
+const order = Object.keys(BRIEF_SECTIONS);
+const sorted = [...sections].sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key));
+---
+{sorted.map((s) => (
+  <section class="brief-sec">
+    <h2>{BRIEF_SECTIONS[s.key as keyof typeof BRIEF_SECTIONS]} <span class="n">· {s.items.length}</span></h2>
+    {(limit ? s.items.slice(0, limit) : s.items).map((it: any) => (
+      <article class="bitem">
+        <h3><a href={it.url} target="_blank" rel="noopener">{it.headline}</a></h3>
+        {!compact && it.who && <div class="who">{it.who}</div>}
+        {!compact && <p>{it.summary}</p>}
+        {!compact && it.why && <div class="why"><b>Ý nghĩa:</b> {it.why}</div>}
+        <div class="meta">
+          {it.date && <span>{it.date}</span>}
+          <span>Nguồn: <a href={it.url} target="_blank" rel="noopener">{it.source}</a></span>
+          <span class="chip">{CHANNEL_LABEL[it.channel] ?? 'Website'}</span>
+        </div>
+      </article>
+    ))}
+  </section>
+))}

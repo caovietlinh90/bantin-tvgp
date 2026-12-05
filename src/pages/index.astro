@@ -3,9 +3,10 @@ import Base from '../layouts/Base.astro';
 import Cover from '../components/Cover.astro';
 import Card from '../components/Card.astro';
 import Search from '../components/Search.astro';
-import { allArticles, CATEGORIES, fmtDay } from '../lib/index';
+import { allArticles, allBriefs, CATEGORIES, BRIEF_SECTIONS, fmtDay } from '../lib/index';
 
 const items = await allArticles();
+const brief = (await allBriefs())[0];
 const lead = items[0];
 const latest = items.slice(1, 6);
 const numbers = items
@@ -48,6 +49,23 @@ const sections = Object.entries(CATEGORIES)
     </section>
   )}
 
+  {brief && (
+    <section class="wrap brief-home">
+      <div class="bh-head">
+        <h2><a href={`/diem-tin/${brief.id}`}>Điểm tin hôm nay</a></h2>
+        <span>{fmtDay(brief.data.date)}</span>
+        <a class="more" href={`/diem-tin/${brief.id}`}>Đọc đầy đủ →</a>
+      </div>
+      <div class="bh-grid">
+        {brief.data.sections.map((s) => (
+          <div class="bh-col">
+            <h3>{BRIEF_SECTIONS[s.key]}</h3>
+            <ul>{s.items.slice(0, 3).map((it) => <li><a href={`/diem-tin/${brief.id}`}>{it.headline}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
   {numbers.length > 0 && (
     <section class="numbers">
       <div class="wrap">
@@ -112,4 +130,14 @@ const sections = Object.entries(CATEGORIES)
   .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
   @media (max-width:960px){.hero{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media (max-width:640px){.grid3{grid-template-columns:1fr}.lead :global(.cover){min-height:460px}.lead-over{padding:16px}.lead p{font-size:14px}}
+  .brief-home{margin-top:26px}
+  .bh-head{display:flex;align-items:baseline;gap:12px;border-top:3px solid var(--brand);padding-top:10px;margin-bottom:12px}
+  .bh-head h2{margin:0;font:800 18px var(--sans)}.bh-head h2 a{text-decoration:none;color:var(--brand)}
+  .bh-head span{font-size:12.5px;color:var(--muted)}
+  .bh-head .more{margin-left:auto;font-size:13px;font-weight:600;color:var(--ink-2);text-decoration:none}
+  .bh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px 22px}
+  .bh-col h3{margin:0 0 6px;font:800 11.5px var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .bh-col ul{margin:0;padding:0;list-style:none}
+  .bh-col li{padding:6px 0;border-top:1px solid var(--line);font:600 14px/1.45 var(--serif)}
+  .bh-col li a{text-decoration:none}.bh-col li a:hover{color:var(--brand)}
 </style>

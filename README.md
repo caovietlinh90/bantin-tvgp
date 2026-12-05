@@ -69,3 +69,9 @@ Kiểm tra trước khi đẩy: `npm ci && npm run build` phải chạy không l
 npm install
 npm run dev
 ```
+
+## Điểm tin hằng ngày
+
+Mỗi số là một file `src/content/briefs/<YYYY-MM-DD>.md`, chỉ có frontmatter. Các mục (`key`) gồm: `the-gioi`, `san-pham`, `startup`, `viet-nam`, `nhu-cau`. Mỗi tin có `headline`, `who` (giải thích công ty), `summary`, `why` (ý nghĩa với tư vấn giải pháp), `date`, `source`, `url`, `channel` (web | bao | facebook | linkedin | tiktok | youtube | khac). Xem mẫu ở `src/content/briefs/2026-12-05.md`.
+
+Danh sách công ty, lĩnh vực và nguồn cần theo dõi nằm trong `THEO-DOI.md`. Sửa file đó để thay đổi phạm vi quét.
