@@ -8,6 +8,7 @@ export const CATEGORIES = {
   'ky-nang': 'Kỹ năng tư vấn & presale',
   'thi-truong': 'Thị trường & đối thủ Việt Nam',
   'hang-khong': 'Công nghệ hàng không',
+  'kien-thuc': 'Kiến thức CNTT',
 } as const;
 
 const visual = z.discriminatedUnion('type', [
@@ -53,7 +54,7 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     dek: z.string(),
-    category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong', 'hang-khong']),
+    category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong', 'hang-khong', 'kien-thuc']),
     publishedAt: z.coerce.date(),
     readMinutes: z.number().int().positive(),
     tags: z.array(z.string()).default([]),

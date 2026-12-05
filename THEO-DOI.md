@@ -29,3 +29,14 @@ ra mắt, công bố, giới thiệu, hợp tác chiến lược, ký kết, g�
 - Việt Nam: Vietnam Airlines, VAECO, Vietjet, Bamboo Airways, Sun PhuQuoc Airways, Vietravel Airlines, ACV, VATM, Cục Hàng không Việt Nam, Cảng HKQT Long Thành.
 - Chủ đề ưu tiên: bảo dưỡng dự đoán và MRO số, EFB, điều hành khai thác (OCC), tối ưu nhiên liệu, sân bay thông minh và sinh trắc học, quản lý phi hành đoàn, doanh thu và bán vé (NDC), dữ liệu và AI trong hàng không.
 - Nguồn: FlightGlobal, Aviation Week, Aviation Business News, AeroTime, Simple Flying, Asian Aviation, Aviation News Online, caa.gov.vn, acv.vn, spirit.vietnamairlines.com.
+
+## Kiến thức CNTT (chuyên mục kien-thuc)
+
+Bài tri thức nền tảng, không chạy theo tin tức. Mỗi bài giải thích một khái niệm từ gốc đến ứng dụng, đủ sâu để người đọc hiểu bản chất, không chỉ biết tên gọi.
+
+- Ưu tiên chủ đề AI theo lộ trình từ nền tảng đến nâng cao:
+  - Đã có: cách mô hình ngôn ngữ lớn hoạt động (token, embedding, self-attention, sinh văn bản).
+  - Gợi ý tiếp theo: RAG và tìm kiếm ngữ nghĩa; vector database; fine-tuning, so với prompt engineering và RAG; AI agent và tool use, MCP; đánh giá chất lượng mô hình (benchmark, eval); ảo giác và cách kiểm soát; suy luận (reasoning models); mô hình đa phương thức; mô hình mã nguồn mở và triển khai on-premise; chi phí suy luận và tối ưu; an toàn và quản trị AI; học máy cơ bản (supervised, unsupervised, reinforcement learning); MLOps/LLMOps.
+  - Ngoài AI, xen kẽ: kiến trúc dữ liệu (data warehouse, data lake, lakehouse), kiến trúc doanh nghiệp (TOGAF), microservices và API, cloud và container, bảo mật (zero trust), tích hợp hệ thống.
+- Nguồn bắt buộc ưu tiên: bài báo gốc (arXiv, NeurIPS, ICML, ACL), tài liệu chính thức của nhà phát triển (Google, OpenAI, Anthropic, Microsoft, AWS, Meta, Hugging Face), khóa học uy tín (Stanford, DeepLearning.AI, Google ML Crash Course). Mỗi bài tổng hợp từ ít nhất 3 nguồn.
+- Không lặp lại chủ đề đã có; có thể viết thành loạt bài nối tiếp, bài sau dẫn lại bài trước.

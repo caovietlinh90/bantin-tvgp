@@ -71,6 +71,7 @@ export const PALETTE = {
   'ky-nang': ['#2B3036', '#5B6670', '#FF4D70'],
   'thi-truong': ['#15181B', '#3D4247', '#EE0033'],
   'hang-khong': ['#0B2A4A', '#1F5A96', '#EE0033'],
+  'kien-thuc': ['#2A1F4A', '#5B4A9E', '#EE0033'],
 };
 
 function rng(seed) {
