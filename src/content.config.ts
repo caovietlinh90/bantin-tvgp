@@ -7,6 +7,7 @@ export const CATEGORIES = {
   'giai-phap': 'Giải pháp theo lĩnh vực',
   'ky-nang': 'Kỹ năng tư vấn & presale',
   'thi-truong': 'Thị trường & đối thủ Việt Nam',
+  'hang-khong': 'Công nghệ hàng không',
 } as const;
 
 const visual = z.discriminatedUnion('type', [
@@ -52,7 +53,7 @@ const articles = defineCollection({
   schema: z.object({
     title: z.string(),
     dek: z.string(),
-    category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong']),
+    category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong', 'hang-khong']),
     publishedAt: z.coerce.date(),
     readMinutes: z.number().int().positive(),
     tags: z.array(z.string()).default([]),
@@ -82,6 +83,7 @@ export const BRIEF_SECTIONS = {
   'san-pham': 'Sản phẩm mới đáng chú ý',
   'startup': 'Startup & dòng vốn',
   'viet-nam': 'Thị trường & đối thủ Việt Nam',
+  'hang-khong': 'Công nghệ hàng không',
   'nhu-cau': 'Tín hiệu nhu cầu khách hàng',
 } as const;
 
@@ -94,7 +96,7 @@ const briefs = defineCollection({
     intro: z.string(),
     intro_en: z.string().optional(),
     sections: z.array(z.object({
-      key: z.enum(['the-gioi', 'san-pham', 'startup', 'viet-nam', 'nhu-cau']),
+      key: z.enum(['the-gioi', 'san-pham', 'startup', 'viet-nam', 'hang-khong', 'nhu-cau']),
       items: z.array(z.object({
         headline: z.string(),
         headline_en: z.string().optional(),

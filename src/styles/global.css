@@ -3,7 +3,7 @@
   --brand:#EE0033;--brand-d:#B8002A;--brand-l:#FFE5EB;
   --ink:#1A1A1A;--ink-2:#3D4247;--muted:#6B7278;--line:#E6E8EA;--bg:#FFFFFF;--paper:#FFFFFF;--card:#FFFFFF;
   --night:#1F2328;--night-2:#2B3036;--accent:#EE0033;--mark:#FFD3DD;--mark-ink:#7A0019;
-  --c-xu-huong:#EE0033;--c-giai-phap:#A3002A;--c-ky-nang:#5B6670;--c-thi-truong:#2B3036;
+  --c-xu-huong:#EE0033;--c-giai-phap:#A3002A;--c-ky-nang:#5B6670;--c-thi-truong:#2B3036;--c-hang-khong:#1F5A96;
   --serif:"Noto Serif","Times New Roman",Georgia,serif;--sans:"Be Vietnam Pro",system-ui,sans-serif;
   color-scheme:light;
 }
@@ -38,7 +38,7 @@ img,svg{max-width:100%}
 .nav a:hover{color:var(--ink)}
 .nav a[aria-current="page"]{color:var(--ink);font-weight:700;border-bottom-color:var(--brand)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--cc,var(--accent));display:inline-block;flex:none}
-.c-xu-huong{--cc:var(--c-xu-huong)}.c-giai-phap{--cc:var(--c-giai-phap)}.c-ky-nang{--cc:var(--c-ky-nang)}.c-thi-truong{--cc:var(--c-thi-truong)}
+.c-xu-huong{--cc:var(--c-xu-huong)}.c-giai-phap{--cc:var(--c-giai-phap)}.c-ky-nang{--cc:var(--c-ky-nang)}.c-thi-truong{--cc:var(--c-thi-truong)}.c-hang-khong{--cc:var(--c-hang-khong)}
 @media (max-width:640px){.logo-text strong,.logo-text em{font-size:18px}.logo-text small{display:none}.logo-mark{height:34px}}
 
 /* ===== Thành phần dùng chung ===== */

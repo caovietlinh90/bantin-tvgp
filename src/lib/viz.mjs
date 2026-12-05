@@ -70,6 +70,7 @@ export const PALETTE = {
   'giai-phap': ['#4A0012', '#A3002A', '#FF6680'],
   'ky-nang': ['#2B3036', '#5B6670', '#FF4D70'],
   'thi-truong': ['#15181B', '#3D4247', '#EE0033'],
+  'hang-khong': ['#0B2A4A', '#1F5A96', '#EE0033'],
 };
 
 function rng(seed) {

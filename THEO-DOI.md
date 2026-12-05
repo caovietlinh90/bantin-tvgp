@@ -20,3 +20,12 @@ FPT (FPT IS, FPT Smart Cloud, FPT AI), CMC (CMC TS, CMC AIX), VNPT (VNPT AI, VNP
 
 ## 5. Từ khóa gợi ý
 ra mắt, công bố, giới thiệu, hợp tác chiến lược, ký kết, gọi vốn, mời thầu, triển khai thành công, launch, announces, raises, Series A/B/C, general availability
+
+## Công nghệ hàng không (chuyên mục hang-khong và mục Điểm tin hang-khong)
+
+- Hãng chế tạo và thiết bị: Airbus (Skywise), Boeing (Boeing Global Services, Jeppesen, Dataliner), Embraer, Safran, GE Aerospace, Rolls-Royce, Pratt & Whitney, Honeywell, Thales, Collins Aerospace.
+- Phần mềm và dịch vụ cho hãng bay, sân bay: Amadeus, Sabre, SITA, Lufthansa Systems, Navblue, Swiss-AS (AMOS), IBS Software, Lufthansa Technik (AVIATAR).
+- Kết nối trên tàu bay: Starlink, Amazon Leo, Viasat, Panasonic Avionics.
+- Việt Nam: Vietnam Airlines, VAECO, Vietjet, Bamboo Airways, Sun PhuQuoc Airways, Vietravel Airlines, ACV, VATM, Cục Hàng không Việt Nam, Cảng HKQT Long Thành.
+- Chủ đề ưu tiên: bảo dưỡng dự đoán và MRO số, EFB, điều hành khai thác (OCC), tối ưu nhiên liệu, sân bay thông minh và sinh trắc học, quản lý phi hành đoàn, doanh thu và bán vé (NDC), dữ liệu và AI trong hàng không.
+- Nguồn: FlightGlobal, Aviation Week, Aviation Business News, AeroTime, Simple Flying, Asian Aviation, Aviation News Online, caa.gov.vn, acv.vn, spirit.vietnamairlines.com.
