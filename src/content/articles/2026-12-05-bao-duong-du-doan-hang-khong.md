@@ -95,13 +95,13 @@ sources:
 
 ## Từ chứng minh hiệu quả sang vận hành thường nhật [en] From proving value to everyday operations
 
-Tại hội nghị **PAM Europe 2026** (Predictive Aircraft Maintenance) ở Dublin, ông Doug Goldfinch, chuyên gia tư vấn giải pháp của **Boeing Digital Services** (mảng dịch vụ số của Boeing, hãng chế tạo tàu bay Mỹ), nhận định ngành đã qua giai đoạn chứng minh bảo dưỡng dự đoán có hiệu quả. Thách thức bây giờ là **đưa nó vào quy trình kỹ thuật và bảo dưỡng hằng ngày**, và điều đó phụ thuộc vào sự phối hợp giữa hãng bay, nhà cung cấp và hãng chế tạo, chứ không chỉ vào thuật toán tốt hơn.
+Tại hội nghị **PAM Europe 2026** (Predictive Aircraft Maintenance) diễn ra ngày 9–10/11/2026 ở Dublin, ông Doug Goldfinch, chuyên gia tư vấn giải pháp của **Boeing Digital Services** (mảng dịch vụ số của Boeing, hãng chế tạo tàu bay Mỹ), nhận định ngành đã qua giai đoạn chứng minh bảo dưỡng dự đoán có hiệu quả. Thách thức bây giờ là **đưa nó vào quy trình kỹ thuật và bảo dưỡng hằng ngày**, và điều đó phụ thuộc vào sự phối hợp giữa hãng bay, nhà cung cấp và hãng chế tạo, chứ không chỉ vào thuật toán tốt hơn.
 
-[en] At the **PAM Europe 2026** conference (Predictive Aircraft Maintenance) in Dublin, Doug Goldfinch, a senior solution consultant at **Boeing Digital Services** (the digital services arm of the US aircraft maker), said the industry has moved past proving that predictive maintenance works. The challenge now is **embedding it into everyday engineering and maintenance workflows**, which depends on collaboration among airlines, suppliers and manufacturers, not just better algorithms.
+[en] At the **PAM Europe 2026** conference (Predictive Aircraft Maintenance), held in Dublin on 9–10 November 2026, Doug Goldfinch, a senior solution consultant at **Boeing Digital Services** (the digital services arm of the US aircraft maker), said the industry has moved past proving that predictive maintenance works. The challenge now is **embedding it into everyday engineering and maintenance workflows**, which depends on collaboration among airlines, suppliers and manufacturers, not just better algorithms.
 
-Boeing giới thiệu **Dataliner**, nền tảng dữ liệu dùng AI được xây với công nghệ của Microsoft, Databricks và các đối tác khác, nhằm gom dữ liệu hàng không phân mảnh về một môi trường chung. Dịch vụ cảnh báo dự đoán AHM Predictive Alerts đã chạy trên Dataliner, hệ thống Airplane Health Management sẽ chuyển sang sau.
+Ngày 20/10/2026, Boeing giới thiệu **Dataliner**, nền tảng dữ liệu dùng AI được xây với công nghệ của Microsoft, Databricks và các đối tác khác, nhằm gom dữ liệu hàng không phân mảnh về một môi trường chung. Dịch vụ cảnh báo dự đoán AHM Predictive Alerts đã chạy trên Dataliner, hệ thống Airplane Health Management sẽ chuyển sang sau.
 
-[en] Boeing presented **Dataliner**, an AI-powered data platform built with technology from Microsoft, Databricks and others, designed to bring fragmented aviation data into one common environment. AHM Predictive Alerts already runs on Dataliner, and Airplane Health Management is scheduled to migrate to it.
+[en] On 20 October 2026, Boeing presented **Dataliner**, an AI-powered data platform built with technology from Microsoft, Databricks and others, designed to bring fragmented aviation data into one common environment. AHM Predictive Alerts already runs on Dataliner, and Airplane Health Management is scheduled to migrate to it.
 
 ## Hãng chế tạo bán bảo dưỡng dự đoán như một dịch vụ [en] Manufacturers sell predictive maintenance as a service
 
@@ -111,9 +111,9 @@ Boeing giới thiệu **Dataliner**, nền tảng dữ liệu dùng AI được 
 
 [[visual:0]]
 
-**Embraer**, hãng chế tạo tàu bay Brazil, ký hợp đồng dài hạn đưa nền tảng **AHEAD** vào đội 10 tàu E2 của Mexicana. AHEAD phân tích dữ liệu trên không và dưới đất để phát hiện sớm hỏng hóc ở APU, hệ thống nhiên liệu, thủy lực, động cơ, điện tử và điều khiển bay.
+**Embraer**, hãng chế tạo tàu bay Brazil, ngày 12/11/2026 công bố hợp đồng dài hạn đưa nền tảng **AHEAD** vào đội 10 tàu E2 của Mexicana. AHEAD phân tích dữ liệu trên không và dưới đất để phát hiện sớm hỏng hóc ở APU, hệ thống nhiên liệu, thủy lực, động cơ, điện tử và điều khiển bay.
 
-[en] **Embraer**, the Brazilian aircraft maker, signed a long-term deal to deploy its **AHEAD** platform on Mexicana's fleet of 10 E2 aircraft. AHEAD analyzes data in flight and on the ground to flag faults early in the APU, fuel, hydraulic, engine, avionics and flight control systems.
+[en] **Embraer**, the Brazilian aircraft maker, announced on 12 November 2026 a long-term deal to deploy its **AHEAD** platform on Mexicana's fleet of 10 E2 aircraft. AHEAD analyzes data in flight and on the ground to flag faults early in the APU, fuel, hydraulic, engine, avionics and flight control systems.
 
 [[visual:1]]
 

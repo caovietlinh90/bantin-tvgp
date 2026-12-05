@@ -87,3 +87,11 @@ Cách viết nội dung song ngữ:
 - Đoạn văn: viết đoạn tiếng Việt, sau đó một đoạn bắt đầu bằng `[en] ` chứa bản tiếng Anh.
 - Ô bảng: `Tiếng Việt [en] English`
 - Điểm tin: `title_en`, `intro_en`; mỗi tin có `headline_en`, `who_en`, `summary_en`, `why_en`.
+
+## Quy tắc ghi ngày tháng
+
+- Mọi sự kiện, sản phẩm, thương vụ đều ghi ngày cụ thể (ngày/tháng/năm) theo nguồn. Ví dụ: "Tại re:Invent 2026 (30/11–4/12/2026, Las Vegas), trong bài phát biểu của CEO Matt Garman ngày 1/12, AWS công bố…"; "Ngày 17/11/2026, tại phiên khai mạc Ignite 2026, Microsoft giới thiệu Autopilot".
+- Với hội nghị: ghi khoảng ngày diễn ra, địa điểm, và ngày của phiên công bố.
+- Phân biệt ngày công bố với ngày phát hành chính thức (GA) hoặc ngày bài báo đăng. Nếu chỉ biết ngày bài báo, viết "theo tin ngày …".
+- Không dùng các cụm mơ hồ như "gần đây", "mới đây", "năm nay", "tuần trước", "tại hội nghị thường niên" mà không kèm ngày.
+- Trường `date` trong Điểm tin là ngày sự kiện dạng dd/mm/yyyy, không ghi chỉ tháng.
