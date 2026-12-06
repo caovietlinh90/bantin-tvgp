@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPodcasts, fmtDay } from '../../lib/index';
+export async function getStaticPaths() {
+  return (await allPodcasts()).map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const mmss = (t: number) => `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+---
+<Base title={p.data.title} active="podcast">
+  <div class="wrap pod">
+    <p><a href="/podcast">← Podcast</a></p>
+    <h1>{p.data.title}</h1>
+    <p class="d">{fmtDay(p.data.date)} · {mmss(p.data.duration)}</p>
+    <audio controls preload="none" src={`/podcast/${p.id}.mp3`}></audio>
+    <ol class="tr">
+      {p.data.lines.map((l) => (
+        <li><span class="ts">{mmss(l.start)}</span><div><b>{l.speaker}</b><p class="en">{l.en}</p><p class="vi">{l.vi}</p></div></li>
+      ))}
+    </ol>
+  </div>
+</Base>
+<style>
+  .pod{max-width:860px;padding-top:26px;padding-bottom:30px}
+  h1{font:700 24px var(--serif);margin:6px 0}.d{font-size:13px;color:var(--muted)}
+  audio{width:100%;margin:10px 0}
+  .tr{list-style:none;margin:0;padding:0}
+  .tr li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .ts{flex:none;font:600 12px var(--sans);color:var(--brand)}
+  .tr b{font:700 12px var(--sans);text-transform:uppercase;color:var(--muted)}
+  .tr p{margin:3px 0 0}.vi{color:var(--muted);font-style:italic;font-size:14.5px}
+</style>

@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 06/12/2026",
+ "date": "2026-12-06",
+ "duration": 133,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Welcome to the Solution Consulting Briefing, your daily news podcast. Today is Sunday, 6 December 2026. I'm Anna.",
+   "vi": "Chào mừng bạn đến với Bản tin Tư vấn Giải pháp, podcast điểm tin hằng ngày. Hôm nay là Chủ nhật, ngày 6 tháng 12 năm 2026. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 8.9,
+   "en": "And I'm David. Today's theme: AI governance is becoming a hard requirement in banking, while money keeps flowing into AI coding.",
+   "vi": "Còn tôi là David. Chủ đề hôm nay: quản trị AI đang trở thành yêu cầu bắt buộc trong ngân hàng, trong khi vốn tiếp tục đổ vào AI viết mã."
+  },
+  {
+   "speaker": "Anna",
+   "start": 18.6,
+   "en": "Let's start at home. Circular 53 of the State Bank of Vietnam took effect on 15 November. It classes AI that automatically moves more than ten million dong per transaction as high risk.",
+   "vi": "Bắt đầu từ trong nước. Thông tư 53 của Ngân hàng Nhà nước có hiệu lực từ ngày 15 tháng 11. Thông tư xếp AI tự động chuyển tiền trên mười triệu đồng mỗi giao dịch vào nhóm rủi ro cao."
+  },
+  {
+   "speaker": "David",
+   "start": 31.9,
+   "en": "High-risk systems need a human oversight unit that can override, pause or trigger an emergency stop, and every intervention must be logged. Customers also need a tool to pause or cancel the AI's authorization.",
+   "vi": "Hệ thống rủi ro cao phải có bộ phận giám sát có thể ghi đè, tạm dừng hoặc ngắt khẩn cấp, và mọi can thiệp đều phải được ghi nhận. Khách hàng cũng cần công cụ để tạm dừng hoặc hủy quyền của AI."
+  },
+  {
+   "speaker": "Anna",
+   "start": 47.6,
+   "en": "And the deadline matters: systems already running before 15 November must comply by 1 March 2027. For consultants, that is a concrete demand signal from banks.",
+   "vi": "Và thời hạn rất quan trọng: các hệ thống đang chạy trước ngày 15 tháng 11 phải tuân thủ trước ngày 1 tháng 3 năm 2027. Với người làm tư vấn, đây là tín hiệu nhu cầu cụ thể từ các ngân hàng."
+  },
+  {
+   "speaker": "David",
+   "start": 59.8,
+   "en": "Also in banking, Sacombank signed a cooperation agreement with SCEX, a crypto-asset exchange, on 4 December. They aim to study integrating each other's mini apps, but no go-live date has been given.",
+   "vi": "Cũng trong ngân hàng, ngày 4 tháng 12, Sacombank ký thỏa thuận hợp tác với SCEX, một sàn tài sản mã hóa. Hai bên định hướng nghiên cứu tích hợp ứng dụng nhỏ của nhau, nhưng chưa nêu thời điểm triển khai."
+  },
+  {
+   "speaker": "Anna",
+   "start": 74.6,
+   "en": "In insurance, Manulife Vietnam says over ninety-nine percent of claims in the first nine months of 2026 were submitted digitally. Note that this figure comes from the company itself.",
+   "vi": "Trong bảo hiểm, Manulife Việt Nam cho biết hơn chín mươi chín phần trăm yêu cầu bồi thường trong chín tháng đầu năm 2026 được nộp qua kênh số. Lưu ý đây là số liệu do chính công ty công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 87.8,
+   "en": "Now the world stage. Cognition, the maker of the Devin coding agent, announced more than three billion dollars in new funding on 3 December, at a seventy-eight billion dollar valuation.",
+   "vi": "Sang bức tranh thế giới. Ngày 3 tháng 12, Cognition, hãng làm tác tử lập trình Devin, công bố huy động hơn ba tỷ đô la, với định giá bảy mươi tám tỷ đô la."
+  },
+  {
+   "speaker": "Anna",
+   "start": 101.2,
+   "en": "Its annualized revenue is reported above 1.4 billion dollars, up from 900 million in September. AI coding is now generating real revenue at scale.",
+   "vi": "Doanh thu quy năm được cho là vượt một phẩy bốn tỷ đô la, tăng từ chín trăm triệu hồi tháng 9. AI viết mã đã tạo ra doanh thu thật ở quy mô lớn."
+  },
+  {
+   "speaker": "David",
+   "start": 112.9,
+   "en": "And in aviation, Vietnam Airlines is working with FPT and Airbus Skywise on AI for maintenance and operations. The operating data stays owned by Vietnam Airlines.",
+   "vi": "Còn trong hàng không, Vietnam Airlines hợp tác với FPT và Airbus Skywise về AI cho bảo dưỡng và khai thác. Dữ liệu khai thác vẫn thuộc quyền sở hữu của Vietnam Airlines."
+  },
+  {
+   "speaker": "Anna",
+   "start": 126.0,
+   "en": "That's all for today. Full details and sources are on the website. Thanks for listening.",
+   "vi": "Hết bản tin hôm nay. Chi tiết và nguồn tin có trên trang web. Cảm ơn bạn đã nghe."
+  },
+  {
+   "speaker": "David",
+   "start": 131.3,
+   "en": "See you tomorrow.",
+   "vi": "Hẹn gặp lại ngày mai."
+  }
+ ]
+}

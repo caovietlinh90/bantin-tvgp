@@ -53,6 +53,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <nav class="wrap nav" aria-label="Chuyên mục">
       <a href="/" aria-current={active === 'all' ? 'page' : undefined}>Trang chủ</a>
       <a href="/diem-tin" class="nav-brief" aria-current={active === 'diem-tin' ? 'page' : undefined}><i class="dot"></i>Điểm tin</a>
+      <a href="/podcast" aria-current={active === 'podcast' ? 'page' : undefined}><i class="dot"></i>Podcast</a>
       {Object.entries(CATEGORIES).map(([k, v]) => (
         <a href={`/chuyen-muc/${k}`} class={`c-${k}`} aria-current={active === k ? 'page' : undefined}><i class="dot"></i>{v}</a>
       ))}
@@ -67,6 +68,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </div>
       <nav aria-label="Chuyên mục ở chân trang">
         <a href="/diem-tin">Điểm tin</a>
+        <a href="/podcast">Podcast</a>
         {Object.entries(CATEGORIES).map(([k, v]) => <a href={`/chuyen-muc/${k}`}>{v}</a>)}
         <a href="/rss.xml">RSS</a>
       </nav>

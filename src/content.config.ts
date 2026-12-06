@@ -136,4 +136,14 @@ const briefs = defineCollection({
   }),
 });
 
-export const collections = { articles, briefs };
+const podcasts = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/podcasts' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    duration: z.number(),
+    lines: z.array(z.object({ speaker: z.string(), start: z.number(), en: z.string(), vi: z.string() })).min(1),
+  }),
+});
+
+export const collections = { articles, briefs, podcasts };

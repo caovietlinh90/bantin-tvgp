@@ -20,6 +20,11 @@ export async function allBriefs() {
   return items.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
+export async function allPodcasts() {
+  const items = await getCollection('podcasts');
+  return items.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+}
+
 export const CHANNEL_LABEL: Record<string, string> = {
   web: 'Website', bao: 'Báo chí', facebook: 'Facebook', linkedin: 'LinkedIn', tiktok: 'TikTok', youtube: 'YouTube', khac: 'Khác',
 };

@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPodcasts, fmtDay } from '../../lib/index';
+const items = await allPodcasts();
+const latest = items[0];
+const older = items.slice(1);
+const mmss = (t: number) => `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+---
+<Base title="Podcast" description="Podcast điểm tin hằng ngày bằng tiếng Anh, có transcript tiếng Anh và bản dịch tiếng Việt." active="podcast">
+  <div class="wrap pod">
+    <header class="ph">
+      <span class="pill">Podcast mỗi sáng</span>
+      <h1>Điểm tin bằng giọng đọc tiếng Anh, kèm transcript và bản dịch tiếng Việt</h1>
+      <p>Giọng đọc do AI tạo từ bản Điểm tin trong ngày. Bấm vào một dòng để nghe từ đoạn đó.</p>
+    </header>
+    {!latest && <p>Chưa có số podcast nào.</p>}
+    {latest && (
+      <>
+        <h2 class="t">{latest.data.title}</h2>
+        <p class="d">{fmtDay(latest.data.date)} · {mmss(latest.data.duration)}</p>
+        <audio id="player" controls preload="none" src={`/podcast/${latest.id}.mp3`}></audio>
+        <ol class="tr">
+          {latest.data.lines.map((l) => (
+            <li data-t={l.start}>
+              <button type="button" class="ts">{mmss(l.start)}</button>
+              <div><b>{l.speaker}</b><p class="en">{l.en}</p><p class="vi">{l.vi}</p></div>
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+    {older.length > 0 && (
+      <section class="arch"><h2>Các số trước</h2>
+        <ul>{older.map((p) => <li><a href={`/podcast/${p.id}`}><span>{fmtDay(p.data.date)}</span>{p.data.title}</a></li>)}</ul>
+      </section>
+    )}
+  </div>
+</Base>
+<script>
+  const a = document.getElementById('player') as HTMLAudioElement | null;
+  document.querySelectorAll('.tr li').forEach((li) => {
+    li.querySelector('.ts')?.addEventListener('click', () => {
+      if (!a) return; a.currentTime = Number((li as HTMLElement).dataset.t); a.play();
+    });
+  });
+</script>
+<style>
+  .pod{max-width:860px;padding-top:26px;padding-bottom:30px}
+  .ph{margin-bottom:20px;padding:22px 26px;background:linear-gradient(135deg,#FFF5F7,#F7F8F9);border:1px solid var(--line);border-radius:14px}
+  .pill{display:inline-block;background:var(--brand);color:#fff;font:700 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+  .ph h1{margin:10px 0 8px;font:700 clamp(21px,2.6vw,28px)/1.3 var(--serif)}
+  .ph p{margin:0;color:var(--ink-2);font-size:15px}
+  .t{margin:0;font:700 21px var(--serif)} .d{margin:4px 0 12px;font-size:13px;color:var(--muted)}
+  audio{width:100%;margin-bottom:14px}
+  .tr{list-style:none;margin:0;padding:0}
+  .tr li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .ts{flex:none;align-self:flex-start;border:1px solid var(--line);background:#fff;border-radius:6px;font:600 12px var(--sans);padding:3px 7px;cursor:pointer;color:var(--brand)}
+  .tr b{font:700 12px var(--sans);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+  .tr p{margin:3px 0 0}.en{font-size:15.5px}.vi{font-size:14.5px;color:var(--muted);font-style:italic}
+  .arch h2{font:800 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:26px 0 8px}
+  .arch ul{list-style:none;margin:0;padding:0}
+  .arch li a{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px}
+  .arch li span{flex:none;width:180px;color:var(--muted);font-size:13px}
+  @media (max-width:640px){.ph{padding:14px}.arch li span{width:110px}}
+</style>
