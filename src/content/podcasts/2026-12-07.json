@@ -1,0 +1,73 @@
+{
+ "title": "Podcast điểm tin 07/12/2026",
+ "date": "2026-12-07",
+ "duration": 127,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Welcome to the Solution Consulting Briefing, your daily news podcast. Today is Monday, the seventh of December, 2026. I'm Anna.",
+   "vi": "Chào mừng bạn đến với Bản tin Tư vấn Giải pháp, podcast điểm tin hằng ngày. Hôm nay là thứ Hai, ngày 7 tháng 12 năm 2026. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 9.5,
+   "en": "And I'm David. Today's issue is shorter than usual, because we kept only the items whose sources and dates we could verify.",
+   "vi": "Còn tôi là David. Số hôm nay ngắn hơn thường lệ vì chúng tôi chỉ giữ các tin đã kiểm chứng được nguồn và ngày."
+  },
+  {
+   "speaker": "Anna",
+   "start": 18.3,
+   "en": "Top story: on the second of December, AWS and Anthropic expanded their partnership. Claude Managed Agents for Amazon Bedrock is now in preview, with tools and code staying in the customer's own AWS account.",
+   "vi": "Tin đầu tiên: ngày 2 tháng 12, AWS và Anthropic mở rộng hợp tác. Claude Managed Agents for Amazon Bedrock đang ở bản xem trước, công cụ và mã vẫn nằm trong tài khoản AWS của khách hàng."
+  },
+  {
+   "speaker": "David",
+   "start": 33.3,
+   "en": "AWS also says customers can run Claude inside their own data centers through AWS AI Factories. The customer provides the space and power, and AWS deploys and operates the system. That matters for banks and government clients with strict data rules.",
+   "vi": "AWS cũng cho biết khách hàng có thể chạy Claude ngay trong trung tâm dữ liệu của mình qua AWS AI Factories. Khách cung cấp mặt bằng và điện, AWS triển khai và vận hành. Điều này quan trọng với ngân hàng và cơ quan nhà nước có quy định chặt về dữ liệu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 52.8,
+   "en": "On funding: Baseten, which sells AI inference, raised three billion dollars in a Series G, at valuations of twenty-six and thirty billion dollars. Sands Capital and Altimeter Capital led the round.",
+   "vi": "Về vốn: Baseten, hãng bán dịch vụ suy luận AI, gọi ba tỷ đô la vòng Series G, với định giá hai mươi sáu và ba mươi tỷ đô la. Sands Capital và Altimeter Capital dẫn dắt vòng này."
+  },
+  {
+   "speaker": "David",
+   "start": 66.4,
+   "en": "Also on the funding side, Augment, a logistics AI startup, raised one hundred million dollars in a Series B, and says its revenue grew twenty times this year. That figure comes from the company itself.",
+   "vi": "Cũng về vốn, Augment, startup AI cho logistics, gọi một trăm triệu đô la vòng Series B và cho biết doanh thu năm nay tăng hai mươi lần. Con số này do chính công ty nêu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 81.2,
+   "en": "Now to Vietnam. On the first of December, CafeF reported that FPT and Cohere plan to develop specialized AI models for banking, manufacturing, automotive and aviation.",
+   "vi": "Sang Việt Nam. Ngày 1 tháng 12, CafeF đưa tin FPT và Cohere dự kiến phát triển các mô hình AI chuyên ngành cho ngân hàng, sản xuất, ô tô và hàng không."
+  },
+  {
+   "speaker": "David",
+   "start": 94.1,
+   "en": "In aviation, Long Thanh airport phase one will not finish in 2026. On the twenty-fifth of November, the government met on problems such as equipment that differs from the contract, and the Ministry of Construction must report by the tenth of December.",
+   "vi": "Trong hàng không, giai đoạn 1 sân bay Long Thành sẽ không hoàn thành trong năm 2026. Ngày 25 tháng 11, Chính phủ họp về các vướng mắc như thiết bị khác hợp đồng, và Bộ Xây dựng phải báo cáo trước ngày 10 tháng 12."
+  },
+  {
+   "speaker": "Anna",
+   "start": 111.5,
+   "en": "For consultants, that points to demand for contract management, procurement tracking and change control in large infrastructure projects.",
+   "vi": "Với người làm tư vấn, điều này cho thấy nhu cầu về quản lý hợp đồng, theo dõi mua sắm và kiểm soát thay đổi trong các dự án hạ tầng lớn."
+  },
+  {
+   "speaker": "David",
+   "start": 119.9,
+   "en": "That's all for today. Full details and sources are on the website. Thanks for listening.",
+   "vi": "Hết bản tin hôm nay. Chi tiết và nguồn tin có trên trang web. Cảm ơn bạn đã nghe."
+  },
+  {
+   "speaker": "Anna",
+   "start": 125.7,
+   "en": "See you tomorrow.",
+   "vi": "Hẹn gặp lại ngày mai."
+  }
+ ]
+}
