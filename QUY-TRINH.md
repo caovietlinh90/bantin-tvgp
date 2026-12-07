@@ -1,0 +1,25 @@
+# Quy trình biên tập hằng ngày
+
+Mỗi sáng làm BA việc: (A) số Điểm tin, (B) tối đa 3 bài phân tích, (C) podcast. Mọi nội dung song ngữ Việt–Anh, viết tiếng Việt tự nhiên, văn phong tư vấn. KHÔNG nhắc Viettel. Đọc README.md (định dạng, cú pháp song ngữ, quy tắc ghi ngày), THEO-DOI.md (công ty, lĩnh vực, nguồn), src/content.config.ts (schema), bài mẫu trong src/content/articles và briefs (số mới nhất). Xem các số đã có để không lặp tin.
+
+## Nguyên tắc chung
+- Số liệu đúng như nguồn, không tự tính, không bịa. Tin không kiểm chứng được thì BỎ. Thà đăng số ngắn (5–8 tin) còn hơn thêm tin chưa kiểm chứng; ghi rõ trong báo cáo.
+- Mọi tin, sự kiện ghi ngày cụ thể dd/mm/yyyy ngay trong câu đầu summary. Phân biệt ngày công bố, ngày phát hành, ngày bài báo. Không dùng "gần đây, mới đây, vừa, năm nay". Bản tiếng Anh ghi "1 December 2026".
+- Lần đầu nhắc công ty phải giải thích ngắn (who). Nêu người chơi Việt Nam khi có nguồn xác nhận.
+- Mở nguồn bằng WebFetch để xác minh ngày và nội dung. Nếu WebFetch lỗi, dùng WebSearch kiểm tra chéo; nếu vẫn không xác minh được thì bỏ tin hoặc ghi rõ "theo bản tổng hợp".
+
+## (A) Điểm tin: src/content/briefs/<YYYY-MM-DD>.md
+Quét 1–3 ngày gần nhất (tối đa 7). Mục (key): the-gioi, san-pham, startup, viet-nam, giai-phap (mỗi tin BẮT BUỘC có `field` trong 10 lĩnh vực: hang-khong, ngan-hang, bao-hiem, erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai), nhu-cau. Mỗi mục 1–4 tin (giai-phap 3–5 nếu có), cố gắng có tin hàng không, ngân hàng, bảo hiểm. Mỗi tin: headline(+_en), who(+_en), summary(+_en), why(+_en), date, field (giai-phap), source, url, channel. Tiêu đề số bắt đầu "Điểm tin dd/mm:" kèm title_en, intro, intro_en. Mạng xã hội chỉ dùng bài công khai đọc được.
+
+## (B) Bài phân tích: src/content/articles/<YYYY-MM-DD>-<slug>.md
+Bài 1 là kien-thuc (≥3 nguồn uy tín, chủ đề theo THEO-DOI.md, không lặp bài đã có). Bài 2–3 chọn 2 chuyên mục khác (xu-huong, giai-phap, ky-nang, thi-truong), ưu tiên chuyên mục lâu chưa có bài; bài giai-phap có `field` (hang-khong ít nhất 2 ngày một lần; bảo hiểm cần có bài). Nếu không đủ nguồn xác thực cho một bài, bỏ bài đó thay vì viết mỏng. Mỗi bài: tiêu đề khẳng định, dek, tags 3–5, readMinutes, keyPoints 2–4, stats 1–4, ≥2 visuals (bar/compare/flow/cards) đặt bằng [[visual:N]], ≥1 bảng, 5–10 từ khóa in đậm, implications 3–4, glossary 5–8, sources, 600–1000 từ (kien-thuc tới 1400), khối `en:`. Song ngữ: tiêu đề mục `## VI [en] EN`, mỗi đoạn VI theo sau bởi đoạn `[en] ...`, ô bảng `VI [en] EN`, blockquote thêm `> [en] ...`. publishedAt = hôm nay 06:30+07:00. Theo đúng bài mẫu 2026-12-05-ai-agent-van-hanh.md.
+
+## (C) Podcast
+Từ chính Điểm tin hôm nay, viết kịch bản 10–14 lượt thoại (2–3 phút), A = Anna, B = David; không thêm tin hay số ngoài Điểm tin; số và ngày viết thành chữ để đọc đúng. Lưu /tmp/podcast.json dạng [{"speaker":"A","en":"...","vi":"..."}], chạy `python3 scripts/podcast.py <YYYY-MM-DD> /tmp/podcast.json`. Lỗi thì thử lại một lần, vẫn lỗi thì bỏ podcast và báo rõ.
+
+## Kiểm tra và đăng
+1. `npm ci && npm run build` phải thành công.
+2. Kiểm tra dist: diem-tin/<ngày>/index.html có "l-en" (và "fchip" nếu có mục giai-phap); bài mới không lộ "[[visual" hay "[en]", có <table, "viz"; podcast/<ngày>.mp3 tồn tại.
+3. Commit (user.name "Claude", user.email "noreply@anthropic.com"), thông điệp "Điểm tin và bài mới <ngày>", cuối thêm: Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>. Push main: `git -c push.negotiate=true push`.
+4. Đợi ~2 phút, WebFetch /diem-tin, /podcast và các bài mới để xác nhận.
+5. Báo cáo ngắn bằng tiếng Việt: link Điểm tin và số tin từng mục, bài mới, link podcast, trạng thái deploy, và nói rõ chỗ thiếu (mục thiếu tin, nguồn không đọc được, tin chỉ biết ngày bài báo).
