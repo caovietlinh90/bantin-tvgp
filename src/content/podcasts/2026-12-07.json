@@ -1,7 +1,7 @@
 {
  "title": "Podcast điểm tin 07/12/2026",
  "date": "2026-12-07",
- "duration": 127,
+ "duration": 157,
  "lines": [
   {
    "speaker": "Anna",
@@ -48,24 +48,30 @@
   {
    "speaker": "David",
    "start": 94.1,
+   "en": "Also in Vietnam, on the third of December, Viettel AI and NVIDIA published a technical paper on VAI one point three, a Vietnamese language model with one hundred twenty billion parameters. On the Vietnamese knowledge benchmark VMLU, the paper reports eighty-five point four seven, up from seventy-six point five six for the NVIDIA base model. These are the authors' own results, and the paper does not say whether the model weights will be released.",
+   "vi": "Cũng ở Việt Nam, ngày 3 tháng 12, Viettel AI và NVIDIA công bố bài báo kỹ thuật về VAI-1.3, mô hình ngôn ngữ tiếng Việt 120 tỷ tham số. Ở bài kiểm tra kiến thức tiếng Việt VMLU, bài báo ghi 85,47 điểm, tăng từ 76,56 điểm của mô hình nền NVIDIA. Đây là kết quả do chính nhóm tác giả công bố, và bài báo không nói mô hình có được phát hành công khai hay không."
+  },
+  {
+   "speaker": "Anna",
+   "start": 123.9,
    "en": "In aviation, Long Thanh airport phase one will not finish in 2026. On the twenty-fifth of November, the government met on problems such as equipment that differs from the contract, and the Ministry of Construction must report by the tenth of December.",
    "vi": "Trong hàng không, giai đoạn 1 sân bay Long Thành sẽ không hoàn thành trong năm 2026. Ngày 25 tháng 11, Chính phủ họp về các vướng mắc như thiết bị khác hợp đồng, và Bộ Xây dựng phải báo cáo trước ngày 10 tháng 12."
   },
   {
-   "speaker": "Anna",
-   "start": 111.5,
+   "speaker": "David",
+   "start": 140.3,
    "en": "For consultants, that points to demand for contract management, procurement tracking and change control in large infrastructure projects.",
    "vi": "Với người làm tư vấn, điều này cho thấy nhu cầu về quản lý hợp đồng, theo dõi mua sắm và kiểm soát thay đổi trong các dự án hạ tầng lớn."
   },
   {
    "speaker": "David",
-   "start": 119.9,
+   "start": 149.5,
    "en": "That's all for today. Full details and sources are on the website. Thanks for listening.",
    "vi": "Hết bản tin hôm nay. Chi tiết và nguồn tin có trên trang web. Cảm ơn bạn đã nghe."
   },
   {
    "speaker": "Anna",
-   "start": 125.7,
+   "start": 155.3,
    "en": "See you tomorrow.",
    "vi": "Hẹn gặp lại ngày mai."
   }

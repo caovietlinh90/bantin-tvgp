@@ -1,6 +1,6 @@
 # Quy trình biên tập hằng ngày
 
-Mỗi sáng làm BA việc: (A) số Điểm tin, (B) tối đa 3 bài phân tích, (C) podcast. Mọi nội dung song ngữ Việt–Anh, viết tiếng Việt tự nhiên, văn phong tư vấn. KHÔNG nhắc Viettel. Đọc README.md (định dạng, cú pháp song ngữ, quy tắc ghi ngày), THEO-DOI.md (công ty, lĩnh vực, nguồn), src/content.config.ts (schema), bài mẫu trong src/content/articles và briefs (số mới nhất). Xem các số đã có để không lặp tin.
+Mỗi sáng làm BA việc: (A) số Điểm tin, (B) tối đa 3 bài phân tích, (C) podcast. Mọi nội dung song ngữ Việt–Anh, viết tiếng Việt tự nhiên, văn phong tư vấn. Tin về Viettel (kể cả Viettel AI, Viettel Cloud) được đưa vào như mọi tin khác, theo cùng chuẩn nguồn và ngày; chỉ không đặt logo, tên hay lời giới thiệu Viettel làm đơn vị phát hành của trang. Viết trung lập, nêu rõ số liệu do công ty tự công bố. Đọc README.md (định dạng, cú pháp song ngữ, quy tắc ghi ngày), THEO-DOI.md (công ty, lĩnh vực, nguồn), src/content.config.ts (schema), bài mẫu trong src/content/articles và briefs (số mới nhất). Xem các số đã có để không lặp tin.
 
 ## Nguyên tắc chung
 - Số liệu đúng như nguồn, không tự tính, không bịa. Tin không kiểm chứng được thì BỎ. Thà đăng số ngắn (5–8 tin) còn hơn thêm tin chưa kiểm chứng; ghi rõ trong báo cáo.
