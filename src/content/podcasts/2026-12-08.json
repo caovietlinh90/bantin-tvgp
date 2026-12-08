@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 08/12/2026",
+ "date": "2026-12-08",
+ "duration": 104,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, I'm Anna, and this is the news digest for the eighth of December, twenty twenty-six.",
+   "vi": "Chào buổi sáng, tôi là Anna, đây là bản điểm tin ngày 8/12/2026."
+  },
+  {
+   "speaker": "David",
+   "start": 6.2,
+   "en": "I'm David. We start in Vietnam. On the fifth of December, the Ministry of Public Security launched the National Data Exchange and a national blockchain platform.",
+   "vi": "Tôi là David. Bắt đầu từ Việt Nam. Ngày 5/12, Bộ Công an công bố vận hành Sàn dữ liệu quốc gia và nền tảng chuỗi khối quốc gia."
+  },
+  {
+   "speaker": "Anna",
+   "start": 17.6,
+   "en": "A product traceability platform also began a pilot. And an approved anti-counterfeit plan will require electronic identification for online sellers.",
+   "vi": "Nền tảng truy xuất nguồn gốc hàng hóa cũng bắt đầu thử nghiệm. Đề án chống hàng giả đã duyệt sẽ yêu cầu định danh điện tử với người bán trực tuyến."
+  },
+  {
+   "speaker": "David",
+   "start": 27.9,
+   "en": "In funding news, Vietnam's AI Hay says its total funding is now above twenty-six million dollars, and it has opened an API platform.",
+   "vi": "Về vốn, AI Hay của Việt Nam cho biết tổng vốn đã vượt 26 triệu USD và mở nền tảng API."
+  },
+  {
+   "speaker": "Anna",
+   "start": 38.3,
+   "en": "In the United States, DatologyAI raised one hundred million dollars to help enterprises train their own models.",
+   "vi": "Tại Mỹ, DatologyAI gọi 100 triệu USD để giúp doanh nghiệp tự huấn luyện mô hình."
+  },
+  {
+   "speaker": "David",
+   "start": 45.9,
+   "en": "Salesforce and OpenAI announced ChatGPTforce, so sales teams can work with their customer data inside ChatGPT.",
+   "vi": "Salesforce và OpenAI công bố ChatGPTforce, để đội bán hàng làm việc với dữ liệu khách hàng ngay trong ChatGPT."
+  },
+  {
+   "speaker": "Anna",
+   "start": 55.9,
+   "en": "Control is another theme. Google added a detector for wasteful token use, and Airia added tools to govern how agents connect to company apps.",
+   "vi": "Kiểm soát là một chủ đề nữa. Google thêm công cụ phát hiện lãng phí token, Airia bổ sung công cụ quản trị kết nối giữa agent và ứng dụng doanh nghiệp."
+  },
+  {
+   "speaker": "David",
+   "start": 65.4,
+   "en": "Airbus is planning ahead too. Its business cases for AI agents must still work even if model prices rise five times.",
+   "vi": "Airbus cũng tính trước. Bài toán kinh doanh cho AI agent phải đứng vững kể cả khi giá mô hình tăng gấp năm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 74.2,
+   "en": "In insurance, the Dutch company ASR will invest two hundred and fifty million euros in AI and technology, and cut about one thousand positions over three years.",
+   "vi": "Về bảo hiểm, công ty ASR của Hà Lan sẽ đầu tư 250 triệu EUR vào AI và công nghệ, giảm khoảng 1.000 vị trí trong ba năm."
+  },
+  {
+   "speaker": "David",
+   "start": 84.8,
+   "en": "And a Gartner survey found that ninety-two percent of organizations expect to increase AI budgets in twenty twenty-seven.",
+   "vi": "Khảo sát của Gartner cho thấy 92% tổ chức dự kiến tăng ngân sách AI trong năm 2027."
+  },
+  {
+   "speaker": "Anna",
+   "start": 93.4,
+   "en": "For solution teams, the message is simple: show measurable savings, and plan for cost and control from the start.",
+   "vi": "Với đội giải pháp, thông điệp rất rõ: chứng minh tiết kiệm đo được, và tính chi phí cùng kiểm soát ngay từ đầu."
+  },
+  {
+   "speaker": "David",
+   "start": 100.7,
+   "en": "That's all for today. Thanks for listening.",
+   "vi": "Bản tin hôm nay đến đây. Cảm ơn bạn đã lắng nghe."
+  }
+ ]
+}
