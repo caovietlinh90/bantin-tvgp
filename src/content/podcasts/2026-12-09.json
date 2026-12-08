@@ -1,0 +1,67 @@
+{
+ "title": "Podcast điểm tin 09/12/2026",
+ "date": "2026-12-09",
+ "duration": 121,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Welcome to the Solution Consulting Briefing, your daily news podcast. Today is Wednesday, the ninth of December.",
+   "vi": "Chào mừng đến với Bản tin Tư vấn Giải pháp, podcast tin tức hằng ngày. Hôm nay là thứ Tư, ngày 9 tháng 12."
+  },
+  {
+   "speaker": "David",
+   "start": 7.1,
+   "en": "And I'm David. Today's issue is short, because we kept only the items whose sources and dates we could verify.",
+   "vi": "Còn tôi là David. Số hôm nay ngắn vì chúng tôi chỉ giữ các tin đã kiểm chứng được nguồn và ngày."
+  },
+  {
+   "speaker": "Anna",
+   "start": 14.9,
+   "en": "First, products. According to a news roundup of the eighth of December, UiPath released Automation Suite two point two six one zero. Its release notes say customers can run agentic automation inside their own infrastructure to meet data sovereignty requirements, and build conversational agents in Agent Builder.",
+   "vi": "Trước hết là sản phẩm. Theo bản tổng hợp tin ngày 8 tháng 12, UiPath phát hành Automation Suite 2.2610. Ghi chú phát hành nêu khách hàng có thể chạy tự động hóa bằng agent ngay trong hạ tầng của mình để đáp ứng yêu cầu chủ quyền dữ liệu, và xây agent hội thoại trong Agent Builder."
+  },
+  {
+   "speaker": "David",
+   "start": 36.0,
+   "en": "On funding: on the second of December, Discovery Loop, an AI research startup co-founded by Jeff Dean, announced the close of a one point two billion dollar seed round. The source notes that this is the total at close, not all new money.",
+   "vi": "Về vốn: ngày 2 tháng 12, Discovery Loop, startup nghiên cứu AI do Jeff Dean đồng sáng lập, công bố đóng vòng seed 1,2 tỷ đô la. Nguồn tin lưu ý đây là tổng số khi đóng vòng, không phải toàn bộ là tiền mới."
+  },
+  {
+   "speaker": "Anna",
+   "start": 53.3,
+   "en": "In solutions: on the third of December, Salesforce announced Agent Identity and Agent Memory. Each agent gets its own identity, and the memory works with agents from other vendors, including Claude, ChatGPT, Copilot and Gemini. Computerworld notes that the announcement does not explain how the controls are enforced.",
+   "vi": "Về giải pháp: ngày 3 tháng 12, Salesforce công bố Agent Identity và Agent Memory. Mỗi agent có danh tính riêng, và bộ nhớ dùng được với agent của hãng khác, gồm Claude, ChatGPT, Copilot và Gemini. Computerworld lưu ý thông báo chưa giải thích cách thực thi các kiểm soát."
+  },
+  {
+   "speaker": "David",
+   "start": 73.9,
+   "en": "For consultants, that points to a question clients will ask: which agent did what, and with which permissions. CRM proposals should cover agent identity and action logs.",
+   "vi": "Với người làm tư vấn, đây là câu hỏi khách hàng sẽ hỏi: agent nào đã làm gì, với quyền nào. Hồ sơ giải pháp CRM nên có phần định danh agent và nhật ký thao tác."
+  },
+  {
+   "speaker": "Anna",
+   "start": 86.3,
+   "en": "Finally, customer demand. On the fifth of December, VCCI published a report from VinUni. Among more than seventy-five organizations surveyed, forty-eight point six percent have no formal AI governance framework, and about forty percent have no way to measure return on investment.",
+   "vi": "Cuối cùng là nhu cầu khách hàng. Ngày 5 tháng 12, VCCI đăng một báo cáo của Đại học VinUni. Trong hơn 75 tổ chức được khảo sát, 48,6 phần trăm chưa có khung quản trị AI chính thức, và khoảng 40 phần trăm chưa có cách đo tỷ suất hoàn vốn."
+  },
+  {
+   "speaker": "David",
+   "start": 105.2,
+   "en": "The sample is small, so treat it as a signal, not a market-wide figure. Still, it shows where advisory work can help.",
+   "vi": "Mẫu khảo sát nhỏ, nên hãy coi đây là tín hiệu, không phải số liệu toàn thị trường. Dù vậy, nó cho thấy tư vấn có thể giúp ở đâu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 113.5,
+   "en": "That's all for today. Full details and sources are on the website. Thanks for listening.",
+   "vi": "Hết bản tin hôm nay. Chi tiết và nguồn có trên website. Cảm ơn bạn đã nghe."
+  },
+  {
+   "speaker": "David",
+   "start": 118.9,
+   "en": "See you tomorrow.",
+   "vi": "Hẹn gặp lại ngày mai."
+  }
+ ]
+}
