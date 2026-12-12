@@ -1,0 +1,91 @@
+{
+ "title": "Podcast điểm tin 12/12/2026",
+ "date": "2026-12-12",
+ "duration": 130,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Hello, I'm Anna, with David. This is the news digest for the twelfth of December, twenty twenty-six. David, what is the big theme today?",
+   "vi": "Xin chào, tôi là Anna, cùng với David. Đây là bản tin ngày mười hai tháng mười hai năm hai nghìn không trăm hai mươi sáu. David, chủ đề lớn hôm nay là gì?"
+  },
+  {
+   "speaker": "David",
+   "start": 9.1,
+   "en": "Agents that do work for people. Google began rolling out Gemini agent worldwide, including in Workspace, and Anthropic took Claude Duet out of research preview.",
+   "vi": "Đó là các tác tử AI làm việc thay người. Google bắt đầu triển khai Gemini agent trên toàn cầu, gồm cả Workspace, và Anthropic đưa Claude Duet ra khỏi giai đoạn xem trước nghiên cứu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 20.8,
+   "en": "And OpenAI launched GPT six point three Astra, with a persistent mode that can work on one request for hours.",
+   "vi": "Còn OpenAI ra mắt GPT sáu chấm ba Astra, có chế độ bền bỉ, theo một yêu cầu trong nhiều giờ."
+  },
+  {
+   "speaker": "David",
+   "start": 28.9,
+   "en": "So control matters more. iProov now asks a verified employee to approve high-risk agent actions with a face check.",
+   "vi": "Vì vậy kiểm soát càng quan trọng. iProov cho phép yêu cầu nhân viên đã xác thực duyệt các thao tác rủi ro cao của tác tử bằng khuôn mặt."
+  },
+  {
+   "speaker": "Anna",
+   "start": 37.3,
+   "en": "In banking, the European Central Bank is reviewing cyber defence plans it requested from one hundred and ten banks.",
+   "vi": "Trong ngân hàng, Ngân hàng Trung ương châu Âu đang rà soát kế hoạch phòng vệ mạng mà họ yêu cầu một trăm mười ngân hàng nộp."
+  },
+  {
+   "speaker": "David",
+   "start": 44.8,
+   "en": "In aviation, Emirates has its own electronic technical log on seventy-nine aircraft, replacing paper logs.",
+   "vi": "Về hàng không, Emirates đã dùng sổ nhật ký kỹ thuật điện tử tự phát triển trên bảy mươi chín máy bay, thay sổ giấy."
+  },
+  {
+   "speaker": "Anna",
+   "start": 53.3,
+   "en": "In insurance, a draft open protocol asks AI agents to check the seller's licence before quoting, and to take prices directly from the insurer.",
+   "vi": "Về bảo hiểm, một bản nháp giao thức mở yêu cầu tác tử AI kiểm tra giấy phép người bán trước khi báo giá, và lấy giá trực tiếp từ hãng bảo hiểm."
+  },
+  {
+   "speaker": "David",
+   "start": 63.0,
+   "en": "And for finance teams, Lensing added seven AI agents to its ERP. They can work on live data, but the books do not change until a person approves.",
+   "vi": "Còn với khối tài chính, Lensing thêm bảy tác tử AI vào ERP. Tác tử làm việc trên dữ liệu thật, nhưng sổ sách chưa đổi cho đến khi có người duyệt."
+  },
+  {
+   "speaker": "David",
+   "start": 74.3,
+   "en": "In Vietnam, the Party Central Office held AI training. Its virtual assistant, built with support from Viettel AI, has more than three thousand seven hundred users.",
+   "vi": "Tại Việt Nam, Văn phòng Trung ương Đảng tổ chức tập huấn AI. Trợ lý ảo của cơ quan này, phát triển với sự hỗ trợ của Viettel AI, có hơn ba nghìn bảy trăm người dùng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 86.6,
+   "en": "On manufacturing, VNSTEEL signed a memorandum with F P T on digital transformation and AI in steelmaking. Joint teams will pick and pilot the use cases, and no investment value was disclosed.",
+   "vi": "Về sản xuất, VNSTEEL ký biên bản ghi nhớ với FPT về chuyển đổi số và AI trong ngành thép. Các nhóm chung sẽ chọn và thí điểm bài toán, giá trị đầu tư không được công bố."
+  },
+  {
+   "speaker": "Anna",
+   "start": 100.5,
+   "en": "At its AI summit, Zalo said agents have written ninety-three percent of its SQL statements since September.",
+   "vi": "Tại hội nghị AI của mình, Zalo cho biết từ tháng chín, tác tử đã viết chín mươi ba phần trăm câu lệnh SQL."
+  },
+  {
+   "speaker": "David",
+   "start": 107.6,
+   "en": "And demand is real. PwC found that eighty-three percent of Vietnamese workers surveyed used AI at work, against sixty-four percent globally.",
+   "vi": "Và nhu cầu là có thật. PwC cho thấy tám mươi ba phần trăm người lao động Việt Nam được khảo sát đã dùng AI trong công việc, so với sáu mươi tư phần trăm trên toàn cầu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 118.9,
+   "en": "The takeaway for consultants: propose approvals, spending limits and ways to measure value together with the agent.",
+   "vi": "Gợi ý cho đội tư vấn: đề xuất tác tử phải đi kèm bước phê duyệt, hạn mức chi tiêu và cách đo giá trị."
+  },
+  {
+   "speaker": "David",
+   "start": 125.9,
+   "en": "Read the sources in today's digest. See you next time.",
+   "vi": "Mời bạn đọc nguồn trong số Điểm tin hôm nay. Hẹn gặp lại."
+  }
+ ]
+}
