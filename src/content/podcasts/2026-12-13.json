@@ -1,0 +1,73 @@
+{
+ "title": "Podcast điểm tin 13/12/2026",
+ "date": "2026-12-13",
+ "duration": 109,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Hello, and welcome to our daily news digest for the thirteenth of December, twenty twenty-six. I'm Anna, here with David.",
+   "vi": "Xin chào, đây là điểm tin ngày 13/12/2026. Tôi là Anna, cùng David."
+  },
+  {
+   "speaker": "David",
+   "start": 7.9,
+   "en": "Banking first. On the tenth of December, the Estonian bank LHV was reported to let customers' AI assistants read accounts and prepare payments. The customer still authorises every one.",
+   "vi": "Trước hết là ngân hàng. Ngày 10/12, ngân hàng LHV của Estonia được công bố cho trợ lý AI của khách đọc tài khoản và chuẩn bị lệnh thanh toán. Khách vẫn phê duyệt từng lệnh."
+  },
+  {
+   "speaker": "Anna",
+   "start": 21.4,
+   "en": "The same day, TrueLayer launched a service that lets users in the United Kingdom connect their bank data to Claude through open banking.",
+   "vi": "Cùng ngày, TrueLayer ra mắt dịch vụ cho người dùng tại Anh kết nối dữ liệu ngân hàng vào Claude qua open banking."
+  },
+  {
+   "speaker": "David",
+   "start": 29.6,
+   "en": "Also on the tenth, European Union lawmakers agreed a political deal on a digital euro. It still needs formal approval, and a pilot is expected in twenty twenty-seven.",
+   "vi": "Cũng ngày 10, các nhà lập pháp EU đạt thỏa thuận chính trị về đồng euro số. Văn bản còn chờ phê chuẩn chính thức, thí điểm dự kiến năm 2027."
+  },
+  {
+   "speaker": "Anna",
+   "start": 41.6,
+   "en": "On money flows, Conduct raised one hundred million dollars to speed up upgrades of enterprise resource planning systems, and Runlayer raised ninety million to govern AI agents.",
+   "vi": "Về dòng vốn, Conduct gọi 100 triệu USD để tăng tốc nâng cấp hệ thống ERP, còn Runlayer gọi 90 triệu USD để quản trị AI agent."
+  },
+  {
+   "speaker": "David",
+   "start": 52.8,
+   "en": "In insurance, Dubai's health authority is piloting AI that flags unusual claims for human auditors, and international supervisors plan a wide review of AI risks.",
+   "vi": "Về bảo hiểm, cơ quan y tế Dubai thí điểm AI đánh dấu hồ sơ bồi thường bất thường cho kiểm toán viên, còn các cơ quan giám sát quốc tế dự kiến rà soát rộng rủi ro AI."
+  },
+  {
+   "speaker": "Anna",
+   "start": 65.3,
+   "en": "In Vietnam, Viettel opened the An Khanh data centre in Hanoi on the eighth of December, designed for sixty megawatts, with thirty in the first phase.",
+   "vi": "Tại Việt Nam, ngày 08/12 Viettel khai trương trung tâm dữ liệu An Khánh ở Hà Nội, công suất thiết kế 60 MW, giai đoạn một là 30 MW."
+  },
+  {
+   "speaker": "David",
+   "start": 75.0,
+   "en": "FPT Smart Cloud specialists, helped by AI models, were credited with three flaws in Microsoft products. And CMC showed its government AI platforms at TechFest.",
+   "vi": "Chuyên gia FPT Smart Cloud, với sự hỗ trợ của mô hình AI, được ghi công ba lỗ hổng trong sản phẩm Microsoft. CMC giới thiệu các nền tảng AI cho khối công tại TECHFEST."
+  },
+  {
+   "speaker": "Anna",
+   "start": 88.0,
+   "en": "One demand signal to watch: the government wants a cooperation model for training the AI workforce finalised this December.",
+   "vi": "Một tín hiệu nhu cầu đáng theo dõi: Chính phủ yêu cầu hoàn thiện mô hình hợp tác đào tạo nhân lực AI ngay trong tháng 12 này."
+  },
+  {
+   "speaker": "David",
+   "start": 96.6,
+   "en": "The takeaway for solution consultants: let AI prepare, keep people approving, and make permissions and logs part of every proposal.",
+   "vi": "Bài học cho tư vấn giải pháp: để AI chuẩn bị, con người phê duyệt, và đưa phân quyền cùng nhật ký vào mọi đề xuất."
+  },
+  {
+   "speaker": "Anna",
+   "start": 106.0,
+   "en": "That's all for today. Thanks for listening.",
+   "vi": "Bản tin hôm nay xin kết thúc. Cảm ơn bạn đã lắng nghe."
+  }
+ ]
+}
