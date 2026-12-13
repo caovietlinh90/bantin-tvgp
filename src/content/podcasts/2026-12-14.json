@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 14/12/2026",
+ "date": "2026-12-14",
+ "duration": 123,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Hello, and welcome to our daily news digest for the fourteenth of December, twenty twenty-six. I'm Anna, here with David.",
+   "vi": "Xin chào, đây là điểm tin ngày 14/12/2026. Tôi là Anna, cùng David."
+  },
+  {
+   "speaker": "David",
+   "start": 7.9,
+   "en": "We start with security. On the eleventh of December, the governor of Maryland declared a state of emergency over cyberattacks on government agencies. Associated Press says the attacks are believed to have been assisted by AI tools.",
+   "vi": "Mở đầu là an ninh mạng. Ngày 11/12, Thống đốc bang Maryland ban bố tình trạng khẩn cấp vì tấn công mạng nhắm vào cơ quan nhà nước. Theo AP, các vụ tấn công được cho là có công cụ AI hỗ trợ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 24.2,
+   "en": "A Harness survey of seven hundred security professionals found that eighty-one percent had an incident linked to AI agents within a year. Fifty-five percent saw an agent take consequential action without human approval.",
+   "vi": "Khảo sát của Harness với bảy trăm người làm an ninh cho thấy 81% đã gặp sự cố liên quan AI agent trong một năm. 55% từng thấy agent làm việc hệ trọng mà không có người phê duyệt."
+  },
+  {
+   "speaker": "David",
+   "start": 38.5,
+   "en": "Banks are adapting. On the tenth of December, Entersekt launched a platform that helps them detect when automation, including AI agents, is acting for a customer.",
+   "vi": "Ngân hàng đang thích ứng. Ngày 10/12, Entersekt ra nền tảng giúp ngân hàng phát hiện khi tự động hóa, gồm cả AI agent, thao tác thay khách hàng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 49.9,
+   "en": "Still, U.S. Bank said on the ninth that agent traffic remains very modest, mostly small purchases on credit cards.",
+   "vi": "Dù vậy, ngày 9/12 U.S. Bank cho biết lượng truy cập từ agent còn rất nhỏ, chủ yếu là các giao dịch mua giá trị thấp bằng thẻ tín dụng."
+  },
+  {
+   "speaker": "David",
+   "start": 57.6,
+   "en": "In insurance, Guidewire introduced Concierge on the seventh of December. Policyholders can report auto and home claims by voice or chat in thirty-five languages, and ask for a person at any time.",
+   "vi": "Về bảo hiểm, ngày 7/12 Guidewire giới thiệu Concierge. Khách hàng khai báo tổn thất xe và nhà bằng giọng nói hoặc chat với ba mươi lăm ngôn ngữ, và có thể yêu cầu gặp người bất cứ lúc nào."
+  },
+  {
+   "speaker": "Anna",
+   "start": 71.8,
+   "en": "In procurement, Coupa says more than five hundred customers run its agents in production. Yet fewer than one percent let an agent create or change transactions.",
+   "vi": "Về mua sắm, Coupa cho biết hơn năm trăm khách hàng đang chạy agent của hãng trong môi trường thật. Nhưng chưa tới 1% cho agent tạo hoặc sửa giao dịch."
+  },
+  {
+   "speaker": "David",
+   "start": 82.5,
+   "en": "In Vietnam, users can now pay for ChatGPT with the MoMo e-wallet, without an international card.",
+   "vi": "Tại Việt Nam, người dùng đã có thể trả phí ChatGPT bằng ví MoMo, không cần thẻ quốc tế."
+  },
+  {
+   "speaker": "Anna",
+   "start": 90.6,
+   "en": "And the national electronic authentication portal is expected from the nineteenth of December, verifying people and businesses through ID cards and VNeID accounts.",
+   "vi": "Cổng xác thực điện tử quốc gia dự kiến triển khai từ ngày 19/12, xác thực cá nhân và doanh nghiệp qua thẻ căn cước và tài khoản VNeID."
+  },
+  {
+   "speaker": "David",
+   "start": 101.6,
+   "en": "Also worth a look: Dubai Customs plans AI checks so arriving passengers can walk through without stopping. It is still in simulation.",
+   "vi": "Cũng đáng chú ý: Hải quan Dubai định dùng AI để hành khách đến đi qua mà không phải dừng. Dự án hiện còn ở giai đoạn mô phỏng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 111.5,
+   "en": "Our takeaway for consultants: before an agent touches payments or purchasing, agree the limits, the approval points and the way to stop it.",
+   "vi": "Gợi ý cho tư vấn: trước khi agent chạm vào thanh toán hay mua sắm, hãy thống nhất hạn mức, điểm phê duyệt và cách dừng nó."
+  },
+  {
+   "speaker": "David",
+   "start": 120.2,
+   "en": "That's all for today. Thanks for listening.",
+   "vi": "Bản tin hôm nay đến đây là hết. Cảm ơn bạn đã lắng nghe."
+  }
+ ]
+}
