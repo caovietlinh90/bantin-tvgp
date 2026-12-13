@@ -1,7 +1,7 @@
 {
  "title": "Podcast điểm tin 14/12/2026",
  "date": "2026-12-14",
- "duration": 123,
+ "duration": 139,
  "lines": [
   {
    "speaker": "Anna",
@@ -48,30 +48,36 @@
   {
    "speaker": "David",
    "start": 82.5,
+   "en": "A key update on Long Thanh airport. According to a report on the thirteenth of December, Vietnam Airlines sees October twenty twenty-seven as the most feasible date for commercial operations. The authorities have not decided yet.",
+   "vi": "Một cập nhật quan trọng về sân bay Long Thành. Theo tin ngày 13/12, Vietnam Airlines cho rằng tháng 10/2027 là mốc khả thi nhất để khai thác thương mại. Cấp có thẩm quyền chưa quyết định."
+  },
+  {
+   "speaker": "Anna",
+   "start": 98.8,
    "en": "In Vietnam, users can now pay for ChatGPT with the MoMo e-wallet, without an international card.",
    "vi": "Tại Việt Nam, người dùng đã có thể trả phí ChatGPT bằng ví MoMo, không cần thẻ quốc tế."
   },
   {
-   "speaker": "Anna",
-   "start": 90.6,
+   "speaker": "David",
+   "start": 105.9,
    "en": "And the national electronic authentication portal is expected from the nineteenth of December, verifying people and businesses through ID cards and VNeID accounts.",
    "vi": "Cổng xác thực điện tử quốc gia dự kiến triển khai từ ngày 19/12, xác thực cá nhân và doanh nghiệp qua thẻ căn cước và tài khoản VNeID."
   },
   {
-   "speaker": "David",
-   "start": 101.6,
+   "speaker": "Anna",
+   "start": 117.8,
    "en": "Also worth a look: Dubai Customs plans AI checks so arriving passengers can walk through without stopping. It is still in simulation.",
    "vi": "Cũng đáng chú ý: Hải quan Dubai định dùng AI để hành khách đến đi qua mà không phải dừng. Dự án hiện còn ở giai đoạn mô phỏng."
   },
   {
-   "speaker": "Anna",
-   "start": 111.5,
+   "speaker": "David",
+   "start": 127.0,
    "en": "Our takeaway for consultants: before an agent touches payments or purchasing, agree the limits, the approval points and the way to stop it.",
    "vi": "Gợi ý cho tư vấn: trước khi agent chạm vào thanh toán hay mua sắm, hãy thống nhất hạn mức, điểm phê duyệt và cách dừng nó."
   },
   {
-   "speaker": "David",
-   "start": 120.2,
+   "speaker": "Anna",
+   "start": 136.5,
    "en": "That's all for today. Thanks for listening.",
    "vi": "Bản tin hôm nay đến đây là hết. Cảm ơn bạn đã lắng nghe."
   }
