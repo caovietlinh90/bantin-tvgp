@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 15/12/2026",
+ "date": "2026-12-15",
+ "duration": 136,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Hello, and welcome to our daily news digest for the fifteenth of December, twenty twenty-six. I'm Anna, here with David.",
+   "vi": "Xin chào, đây là điểm tin ngày 15/12/2026. Tôi là Anna, cùng David."
+  },
+  {
+   "speaker": "David",
+   "start": 7.8,
+   "en": "We start with the cloud. Part of Azure storage was disrupted for about eleven hours from the thirteenth of December, and on the fourteenth Microsoft was also looking into an outage hitting Teams and SharePoint.",
+   "vi": "Mở đầu là đám mây. Một phần dịch vụ lưu trữ Azure gián đoạn khoảng 11 giờ từ ngày 13/12, và ngày 14/12 Microsoft tiếp tục điều tra sự cố ảnh hưởng Teams, SharePoint."
+  },
+  {
+   "speaker": "Anna",
+   "start": 21.4,
+   "en": "In the United States, a memorandum signed on the eleventh of December gives civilian agencies thirty days to list their internet-facing systems and ninety days to assess the risks.",
+   "vi": "Tại Mỹ, bản ghi nhớ ký ngày 11/12 cho cơ quan dân sự 30 ngày để liệt kê hệ thống hướng ra Internet và 90 ngày để đánh giá rủi ro."
+  },
+  {
+   "speaker": "David",
+   "start": 32.4,
+   "en": "On the funding side, Perplexity announced a round at a thirty-five billion dollar valuation, with Nvidia taking part. The amount was not disclosed.",
+   "vi": "Về vốn, Perplexity công bố vòng vốn định giá 35 tỷ đô la, có NVIDIA tham gia. Số tiền không được tiết lộ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 43.4,
+   "en": "Also on the funding side, White Circle announced sixty million dollars on the eighth of December. Its software watches what AI agents do in real time, applies company rules, and steps in when an action looks unsafe.",
+   "vi": "Cũng về vốn, ngày 08/12 White Circle công bố gọi 60 triệu đô la. Phần mềm của hãng theo dõi hành động của AI agent theo thời gian thực, áp quy định của doanh nghiệp và can thiệp khi thấy không an toàn."
+  },
+  {
+   "speaker": "Anna",
+   "start": 57.2,
+   "en": "In Vietnam's banking sector, Techcombank's board approved a data and agentic AI platform contract with One Nexus, expected to cost about three hundred and six billion dong over five years.",
+   "vi": "Trong ngân hàng Việt Nam, Hội đồng quản trị Techcombank thông qua hợp đồng nền tảng dữ liệu và AI agent với One Nexus, dự kiến khoảng 306 tỷ đồng trong 5 năm."
+  },
+  {
+   "speaker": "David",
+   "start": 70.3,
+   "en": "In insurance, DBV launched software that digitises claims for property, engineering and marine policies.",
+   "vi": "Ở mảng bảo hiểm, DBV ra mắt phần mềm số hóa bồi thường cho nghiệp vụ tài sản, kỹ thuật và hàng hải."
+  },
+  {
+   "speaker": "Anna",
+   "start": 78.4,
+   "en": "In Miami, Viettel signed a cooperation agreement with Amazon Web Services, and Vietnam Airlines and its partners announced deals worth over seven billion dollars, including engine maintenance.",
+   "vi": "Tại Miami, Viettel ký hợp tác với Amazon Web Services, còn Vietnam Airlines và đối tác công bố các thỏa thuận hơn 7 tỷ đô la, trong đó có bảo dưỡng động cơ."
+  },
+  {
+   "speaker": "David",
+   "start": 90.8,
+   "en": "Huawei Cloud also said its AgentArts agent platform goes on sale outside China from the thirtieth of December, with an open-source edition that companies can run on their own premises.",
+   "vi": "Huawei Cloud cũng cho biết nền tảng agent AgentArts sẽ bán ngoài Trung Quốc từ ngày 30/12, kèm bản mã nguồn mở để doanh nghiệp chạy tại chỗ."
+  },
+  {
+   "speaker": "David",
+   "start": 104.4,
+   "en": "For airports, the air transport association IATA wants passengers to clear travel checks before they even arrive, using verified digital credentials.",
+   "vi": "Với sân bay, Hiệp hội Vận tải Hàng không Quốc tế IATA muốn hành khách hoàn tất xác minh giấy tờ trước khi đến nơi, bằng giấy tờ số đã xác thực."
+  },
+  {
+   "speaker": "Anna",
+   "start": 115.2,
+   "en": "And a demand signal: in an Insurity survey of more than a thousand US adults, only twenty-one percent were comfortable with AI assessing property damage without a human review.",
+   "vi": "Và một tín hiệu nhu cầu: trong khảo sát của Insurity với hơn 1.000 người Mỹ, chỉ 21% thoải mái để AI đánh giá tổn thất tài sản mà không có người xem lại."
+  },
+  {
+   "speaker": "David",
+   "start": 126.9,
+   "en": "The takeaway for advisers is simple. Plan for outages, and keep people in the loop.",
+   "vi": "Bài học cho người tư vấn khá rõ: chuẩn bị cho sự cố gián đoạn, và giữ con người trong vòng quyết định."
+  },
+  {
+   "speaker": "Anna",
+   "start": 132.7,
+   "en": "That's all for today. Thanks for listening, and see you tomorrow.",
+   "vi": "Đó là điểm tin hôm nay. Cảm ơn bạn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
