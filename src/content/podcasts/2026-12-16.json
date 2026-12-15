@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 16/12/2026",
+ "date": "2026-12-16",
+ "duration": 166,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, I'm Anna. It's Wednesday, the sixteenth of December, twenty twenty-six, and this is the Solution Consulting news digest.",
+   "vi": "Chào buổi sáng, tôi là Anna. Hôm nay là thứ Tư, ngày 16/12/2026, và đây là Bản tin Tư vấn Giải pháp."
+  },
+  {
+   "speaker": "David",
+   "start": 8.8,
+   "en": "And I'm David. We start in the UK. On the fourteenth of December, the competition regulator ordered Meta to let rival AI agents keep messaging British users on WhatsApp while it investigates the company.",
+   "vi": "Còn tôi là David. Chúng ta bắt đầu từ Anh. Ngày 14/12, cơ quan cạnh tranh Anh yêu cầu Meta để AI agent của hãng khác tiếp tục nhắn tin với người dùng Anh trên WhatsApp trong thời gian điều tra."
+  },
+  {
+   "speaker": "Anna",
+   "start": 23.2,
+   "en": "So it's interim, not a finding of guilt. But if you build an assistant on someone else's messaging channel, that's a good reason to plan a fallback channel.",
+   "vi": "Vậy đây là biện pháp tạm thời, chưa phải kết luận vi phạm. Nhưng nếu bạn xây trợ lý AI trên kênh nhắn tin của người khác, đó là lý do tốt để có kênh dự phòng."
+  },
+  {
+   "speaker": "David",
+   "start": 32.3,
+   "en": "Also on the fourteenth, Reuters reported that hackers exploited a flaw in Microsoft's web server software to breach NASA, the Department of Energy and nearly eighty US government agencies.",
+   "vi": "Cũng ngày 14, Reuters đưa tin tin tặc khai thác một lỗi trong phần mềm máy chủ web của Microsoft để xâm nhập NASA, Bộ Năng lượng và gần tám mươi cơ quan chính quyền Mỹ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 45.9,
+   "en": "On the product side, OpenAI launched Skydive, which lets ChatGPT operate a Mac by voice. And DeepSeek released an open-weight model under the MIT license, though running it yourself needs serious hardware.",
+   "vi": "Về sản phẩm, OpenAI ra Skydive, cho ChatGPT thao tác máy Mac bằng giọng nói. Còn DeepSeek phát hành một mô hình trọng số mở theo giấy phép MIT, nhưng tự vận hành thì cần phần cứng rất mạnh."
+  },
+  {
+   "speaker": "David",
+   "start": 59.9,
+   "en": "In funding, ClickHouse raised five hundred million dollars at a twenty-five billion dollar valuation, and a new company called All Purpose launched with a hundred and eighty million to build teams of AI agents.",
+   "vi": "Về gọi vốn, ClickHouse huy động 500 triệu USD với định giá 25 tỷ USD, và một công ty mới tên All Purpose ra mắt với 180 triệu USD để xây các đội AI agent."
+  },
+  {
+   "speaker": "Anna",
+   "start": 74.2,
+   "en": "In Vietnam, Tan Son Nhat airport started trialling new immigration e-gates on the thirteenth of December. People with older passports without a chip can walk through without registering first.",
+   "vi": "Tại Việt Nam, sân bay Tân Sơn Nhất thử cổng nhập cảnh tự động mới từ ngày 13/12. Người dùng hộ chiếu cũ không gắn chip đi qua được mà không cần đăng ký trước."
+  },
+  {
+   "speaker": "David",
+   "start": 86.6,
+   "en": "The same day in Miami, Vietnam's top leader met Boeing and the engine maker CFM. Aircraft maintenance, engine repair and training were all on the table, though these are still discussions.",
+   "vi": "Cùng ngày tại Miami, lãnh đạo cao nhất của Việt Nam gặp Boeing và hãng động cơ CFM. Bảo dưỡng máy bay, sửa chữa động cơ và đào tạo đều được bàn tới, dù đây mới là trao đổi."
+  },
+  {
+   "speaker": "Anna",
+   "start": 100.2,
+   "en": "The aviation story of the week comes from India. An Azure outage hit IndiGo's reservation and check-in systems, and the airline cancelled two hundred and eighty-seven flights on the fourteenth.",
+   "vi": "Chuyện hàng không đáng chú ý trong tuần đến từ Ấn Độ. Sự cố Azure ảnh hưởng hệ thống đặt chỗ và check-in của IndiGo, và hãng hủy 287 chuyến bay trong ngày 14."
+  },
+  {
+   "speaker": "David",
+   "start": 112.4,
+   "en": "And they did have a backup check-in system running within hours. The lesson is that once the schedule unravels, recovering operations takes much longer than recovering the software.",
+   "vi": "Mà hãng đã bật được check-in dự phòng trong vài giờ. Bài học là khi lịch bay đã vỡ, khôi phục điều hành mất nhiều thời gian hơn khôi phục phần mềm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 124.4,
+   "en": "In banking, iFAST Global Bank's assistant now prepares payments, but the customer confirms them. In insurance, Canada's MyChoice uses an AI agent to help finish quotes, then hands over to a licensed broker.",
+   "vi": "Về ngân hàng, trợ lý của iFAST Global Bank soạn lệnh thanh toán còn khách tự xác nhận. Về bảo hiểm, MyChoice của Canada dùng AI agent giúp khách hoàn tất báo giá rồi chuyển cho môi giới có giấy phép."
+  },
+  {
+   "speaker": "David",
+   "start": 138.9,
+   "en": "Two surveys to finish. Gartner says only forty-one percent of organisations have a formal AI governance framework. And KPMG found that only forty-five percent of companies using agentic AI have actually tested shutting an agent down.",
+   "vi": "Cuối cùng là hai khảo sát. Gartner cho biết mới 41% tổ chức có khung quản trị AI chính thức. Còn KPMG thấy chỉ 45% công ty dùng AI dạng agent đã thực sự thử tắt một agent."
+  },
+  {
+   "speaker": "Anna",
+   "start": 156.8,
+   "en": "So the takeaway for your next proposal: add the governance cost, add the stop button, and test it before go-live. That's the digest. Have a good Wednesday.",
+   "vi": "Vậy điều mang theo cho đề xuất tiếp theo: tính cả chi phí quản trị, có nút dừng, và thử nó trước khi chạy thật. Bản tin hôm nay đến đây. Chúc bạn một ngày thứ Tư tốt lành."
+  }
+ ]
+}
