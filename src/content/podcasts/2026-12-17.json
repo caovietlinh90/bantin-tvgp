@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 17/12/2026",
+ "date": "2026-12-17",
+ "duration": 138,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, I'm Anna, and this is the solution advisory news for Thursday, the seventeenth of December, twenty twenty-six.",
+   "vi": "Chào buổi sáng, tôi là Anna, đây là bản tin tư vấn giải pháp ngày thứ Năm, 17 tháng 12 năm 2026."
+  },
+  {
+   "speaker": "David",
+   "start": 7.9,
+   "en": "And I'm David. The big one: on the sixteenth of December, four US states sued OpenAI, Anthropic, Google, Meta and other AI companies over safety risks.",
+   "vi": "Còn tôi là David. Tin lớn nhất: ngày 16 tháng 12, bốn bang của Mỹ kiện OpenAI, Anthropic, Google, Meta và các hãng AI khác vì rủi ro an toàn."
+  },
+  {
+   "speaker": "Anna",
+   "start": 20.0,
+   "en": "They want independent checks on advanced models, and they are not seeking financial penalties. These are allegations for now. For our clients, it means having a plan to switch models.",
+   "vi": "Họ đòi kiểm định độc lập với mô hình tiên tiến và không đòi phạt tiền. Hiện đây mới là cáo buộc. Với khách hàng của chúng ta, điều này nghĩa là cần có phương án đổi mô hình."
+  },
+  {
+   "speaker": "David",
+   "start": 31.4,
+   "en": "On products, NVIDIA released Nemotron three point five Decision on the fifteenth. It is a small open model that doesn't write text. It simply scores the options for an agent's next step.",
+   "vi": "Về sản phẩm, ngày 15 NVIDIA phát hành Nemotron 3.5 Decision. Đây là mô hình mở cỡ nhỏ, không viết văn bản, chỉ chấm điểm các phương án cho bước tiếp theo của agent."
+  },
+  {
+   "speaker": "Anna",
+   "start": 44.7,
+   "en": "That's useful for routing and ticket triage, where a large model is often too slow and too expensive. Any funding news?",
+   "vi": "Loại này hữu ích cho định tuyến và phân loại ticket, nơi mô hình lớn thường vừa chậm vừa đắt. Có tin gọi vốn nào không?"
+  },
+  {
+   "speaker": "David",
+   "start": 52.6,
+   "en": "Yes. Cyera raised one billion dollars at a twenty billion valuation. Its platform decides in real time whether an AI agent is allowed to act on a given piece of data.",
+   "vi": "Có. Cyera gọi một tỷ đô la với định giá hai mươi tỷ. Nền tảng của họ quyết định theo thời gian thực liệu một AI agent có được hành động trên một dữ liệu cụ thể hay không."
+  },
+  {
+   "speaker": "Anna",
+   "start": 65.1,
+   "en": "Here in Vietnam, Viettel AI unveiled VAI one point three, built on an NVIDIA model and further trained on more than eighty billion Vietnamese tokens.",
+   "vi": "Tại Việt Nam, Viettel AI công bố VAI 1.3, phát triển trên một mô hình của NVIDIA và huấn luyện tiếp với hơn tám mươi tỷ token tiếng Việt."
+  },
+  {
+   "speaker": "David",
+   "start": 76.1,
+   "en": "And VNPT signed an MoU with Rakuten Symphony to explore and pilot Open RAN, network operations systems and cloud platforms, with programmes starting in the first quarter of twenty twenty-seven.",
+   "vi": "Còn VNPT ký ghi nhớ với Rakuten Symphony để nghiên cứu và thí điểm Open RAN, hệ thống vận hành mạng và nền tảng đám mây, các chương trình bắt đầu từ quý một năm 2027."
+  },
+  {
+   "speaker": "Anna",
+   "start": 90.4,
+   "en": "In banking, Nubank in Brazil is letting some customers connect AI agents to their accounts. The agent can prepare an instant payment, but the customer approves every one in the app.",
+   "vi": "Ở mảng ngân hàng, Nubank tại Brazil cho một phần khách hàng nối AI agent vào tài khoản. Agent có thể soạn lệnh thanh toán tức thời, nhưng khách duyệt từng lệnh trong ứng dụng."
+  },
+  {
+   "speaker": "David",
+   "start": 101.9,
+   "en": "In aviation, Etihad signed an MoU with Databricks to bring its data onto one governed platform. And in insurance, Guidewire completed its purchase of hyperexponential for a base price of one point seven billion dollars.",
+   "vi": "Ở hàng không, Etihad ký ghi nhớ với Databricks để gom dữ liệu về một nền tảng có quản trị. Còn ở bảo hiểm, Guidewire hoàn tất mua hyperexponential với giá cơ sở một phẩy bảy tỷ đô la."
+  },
+  {
+   "speaker": "Anna",
+   "start": 117.9,
+   "en": "One number to take into meetings: at an event on the fifteenth of December, the data reuse rate across Vietnamese ministries was put at just zero point one eight percent.",
+   "vi": "Một con số nên mang vào các buổi gặp khách: tại hội thảo ngày 15 tháng 12, tỷ lệ tái sử dụng dữ liệu tại các bộ, ngành của Việt Nam được nêu ở mức chỉ không phẩy một tám phần trăm."
+  },
+  {
+   "speaker": "David",
+   "start": 128.8,
+   "en": "So before we pitch another chatbot to a ministry, we should ask whether its data is clean and shared. That's it for today. Have a good day.",
+   "vi": "Vậy nên trước khi chào thêm một chatbot cho một bộ, ta nên hỏi dữ liệu của họ đã sạch và được chia sẻ chưa. Bản tin hôm nay đến đây là hết. Chúc một ngày tốt lành."
+  }
+ ]
+}
