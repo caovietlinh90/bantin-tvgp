@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 18/12/2026",
+ "date": "2026-12-18",
+ "duration": 170,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, I'm Anna, and this is the solution advisory news for Friday, the eighteenth of December, twenty twenty-six.",
+   "vi": "Chào buổi sáng, tôi là Anna, đây là bản tin tư vấn giải pháp ngày thứ Sáu, 18 tháng 12 năm 2026."
+  },
+  {
+   "speaker": "David",
+   "start": 7.7,
+   "en": "And I'm David. Today's issue is short, because we only publish what we could verify. The biggest story is in banking. On the seventeenth of December, J.P. Morgan launched the third generation of its AI assistant for wealth advisers.",
+   "vi": "Còn tôi là David. Số hôm nay ngắn vì chúng tôi chỉ đăng tin đã kiểm chứng. Tin lớn nhất ở lĩnh vực ngân hàng: ngày 17 tháng 12, J.P. Morgan ra thế hệ thứ ba của trợ lý AI cho cố vấn tài sản."
+  },
+  {
+   "speaker": "Anna",
+   "start": 24.2,
+   "en": "It puts more than twenty-five specialised agents behind one interface, for nearly eleven thousand advisers. A coordinator picks the agent for each task, and advisers review and approve the output.",
+   "vi": "Hơn 25 agent chuyên biệt nằm sau một giao diện, phục vụ gần 11.000 cố vấn. Một bộ điều phối chọn agent cho từng tác vụ, và cố vấn xem xét, phê duyệt kết quả."
+  },
+  {
+   "speaker": "David",
+   "start": 37.0,
+   "en": "Compare that with HSBC. On the sixteenth of December, it restated that third-party AI agents may not access customer accounts or transact on its digital platforms, until the risks can be safely managed.",
+   "vi": "So với HSBC thì khác. Ngày 16 tháng 12, HSBC nhắc lại rằng agent AI của bên thứ ba không được truy cập tài khoản hay giao dịch trên nền tảng số, cho đến khi rủi ro được kiểm soát an toàn."
+  },
+  {
+   "speaker": "Anna",
+   "start": 52.5,
+   "en": "So banks are taking different positions. For advisers like us, the useful questions are which agents are allowed, with what rights, and who is accountable.",
+   "vi": "Vậy là các ngân hàng đang chọn lập trường khác nhau. Với người làm tư vấn như chúng ta, câu hỏi hữu ích là agent nào được phép, quyền gì và ai chịu trách nhiệm."
+  },
+  {
+   "speaker": "David",
+   "start": 62.1,
+   "en": "Still in banking, on the fifteenth of December Cognizant completed its acquisition of Ohpen, a Dutch core banking platform, and launched an AI-enabled mortgage service. Rabobank signed an agreement for a minority investment, expected to close in twenty twenty-seven.",
+   "vi": "Vẫn về ngân hàng, ngày 15 tháng 12 Cognizant hoàn tất mua Ohpen, nền tảng ngân hàng lõi của Hà Lan, và ra dịch vụ thế chấp dùng AI. Rabobank ký thỏa thuận đầu tư thiểu số, dự kiến hoàn tất năm 2027."
+  },
+  {
+   "speaker": "Anna",
+   "start": 80.2,
+   "en": "The deal value was not disclosed. The lesson is to compare building, buying, and renting a shared service when advising on lending.",
+   "vi": "Giá trị giao dịch không được công bố. Bài học là khi tư vấn cho vay, hãy so sánh tự xây, mua nền tảng và thuê dịch vụ dùng chung."
+  },
+  {
+   "speaker": "David",
+   "start": 88.3,
+   "en": "On products, Box announced on the seventeenth of December an upgraded plugin for Claude using the Model Context Protocol, so agents can work with Box files. It also added ready-made skills for financial services, life sciences and legal.",
+   "vi": "Về sản phẩm, ngày 17 tháng 12 Box công bố plugin nâng cấp cho Claude dùng Model Context Protocol, để agent làm việc với tệp Box. Box cũng thêm kỹ năng dựng sẵn cho tài chính, khoa học sự sống và pháp lý."
+  },
+  {
+   "speaker": "Anna",
+   "start": 105.3,
+   "en": "And Siemens announced on the fifteenth of December that external AI coding agents can build and edit Mendix apps through a new command line tool. Public beta starts on the eighteenth, which is today, with general availability planned for the first quarter of twenty twenty-seven.",
+   "vi": "Còn Siemens công bố ngày 15 tháng 12 rằng agent lập trình AI bên ngoài có thể xây và sửa ứng dụng Mendix qua công cụ dòng lệnh mới. Bản beta công khai bắt đầu ngày 18, tức hôm nay, và bản chính thức dự kiến quý 1 năm 2027."
+  },
+  {
+   "speaker": "David",
+   "start": 122.5,
+   "en": "Both stories point the same way: agents are getting connected to content and low-code platforms, so permissions and approvals matter more than the model itself.",
+   "vi": "Cả hai tin cùng một hướng: agent đang được nối vào kho nội dung và nền tảng low-code, nên phân quyền và phê duyệt quan trọng hơn bản thân mô hình."
+  },
+  {
+   "speaker": "Anna",
+   "start": 133.1,
+   "en": "Finally, a demand signal from Vietnam. On the seventeenth of December, a representative of the Ministry of Finance said the priorities for twenty twenty-seven are a shared AI platform, a smart operations center, and finishing phase two of the National Finance Database.",
+   "vi": "Cuối cùng là tín hiệu nhu cầu từ Việt Nam. Ngày 17 tháng 12, đại diện Bộ Tài chính nêu ưu tiên năm 2027 là nền tảng AI dùng chung, trung tâm điều hành thông minh và hoàn thành giai đoạn hai của Cơ sở dữ liệu tài chính quốc gia."
+  },
+  {
+   "speaker": "David",
+   "start": 150.9,
+   "en": "The ministry also named obstacles: frequent policy changes, staff shortages, and limited capacity among implementation partners. That last one is a chance for partners who can show real integration experience.",
+   "vi": "Bộ cũng nêu rào cản: chính sách hay thay đổi, thiếu nhân lực và hạn chế năng lực của đối tác triển khai. Điểm cuối là cơ hội cho đối tác chứng minh được kinh nghiệm tích hợp thực tế."
+  },
+  {
+   "speaker": "Anna",
+   "start": 166.2,
+   "en": "That's all for today. Thank you for listening, and see you on the next issue.",
+   "vi": "Hôm nay đến đây thôi. Cảm ơn bạn đã nghe, hẹn gặp lại ở số tiếp theo."
+  }
+ ]
+}
