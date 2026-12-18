@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 19/12/2026",
+ "date": "2026-12-19",
+ "duration": 123,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Welcome to the Solution Consulting news digest for the nineteenth of December. I'm Anna.",
+   "vi": "Chào mừng đến với Điểm tin Tư vấn Giải pháp ngày mười chín tháng Mười hai. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.7,
+   "en": "And I'm David. It's a short issue today, because we only kept the stories we could verify for both date and source.",
+   "vi": "Tôi là David. Số hôm nay ngắn, vì chúng tôi chỉ giữ những tin kiểm chứng được cả ngày lẫn nguồn."
+  },
+  {
+   "speaker": "Anna",
+   "start": 13.8,
+   "en": "Let's start with aviation. On the seventeenth of December, Rocket Software and Lufthansa Systems said NetLine, the crew planning and flight operations suite, now runs on Rocket's remote access platform.",
+   "vi": "Bắt đầu với hàng không. Ngày mười bảy tháng Mười hai, Rocket Software và Lufthansa Systems cho biết NetLine, bộ giải pháp lập kế hoạch phi hành đoàn và khai thác bay, nay chạy trên nền tảng truy cập từ xa của Rocket."
+  },
+  {
+   "speaker": "David",
+   "start": 26.9,
+   "en": "The release says the platform serves more than three hundred and fifty airlines, and that Lufthansa Systems cannot recall an outage in seven years. Those are the companies' own figures.",
+   "vi": "Thông cáo nói nền tảng phục vụ hơn ba trăm năm mươi hãng bay, và Lufthansa Systems không nhớ có sự cố nào trong bảy năm. Đó là số liệu do chính hai công ty công bố."
+  },
+  {
+   "speaker": "Anna",
+   "start": 39.3,
+   "en": "For advisers, remote access and availability deserve their own line in airline requirements.",
+   "vi": "Với người tư vấn, truy cập từ xa và độ sẵn sàng nên có một mục riêng trong yêu cầu của hãng bay."
+  },
+  {
+   "speaker": "David",
+   "start": 45.3,
+   "en": "Next, finance. Warner Bros. Discovery uses seven AI agents to investigate invoice errors in SAP, and an accounts payable employee must approve each fix.",
+   "vi": "Tiếp theo là tài chính. Warner Bros. Discovery dùng bảy agent AI điều tra lỗi hóa đơn trên SAP, và nhân viên kế toán phải trả phải duyệt từng cách sửa."
+  },
+  {
+   "speaker": "Anna",
+   "start": 58.1,
+   "en": "According to a summary of an AWS case study, about twenty percent of the company's invoices used to land in a manual queue, and staff approved ninety-five percent of the agents' recommendations.",
+   "vi": "Theo bản tổng hợp một nghiên cứu điển hình của AWS, khoảng hai mươi phần trăm hóa đơn từng rơi vào hàng đợi thủ công, và nhân viên chấp thuận chín mươi lăm phần trăm đề xuất của agent."
+  },
+  {
+   "speaker": "David",
+   "start": 70.7,
+   "en": "But approval shows reviewers agreed, not that the diagnoses were right. So measure the wrong recommendations that reviewers catch, too.",
+   "vi": "Nhưng chấp thuận chỉ cho thấy người duyệt đồng ý, chưa chứng minh chẩn đoán đúng. Vì vậy hãy đo cả số đề xuất sai mà người duyệt phát hiện."
+  },
+  {
+   "speaker": "Anna",
+   "start": 80.0,
+   "en": "In insurance, Fortune reported on the sixteenth of December that Liberty Mutual used agents to clear an engineering backlog in about five weeks, instead of an estimated six months.",
+   "vi": "Về bảo hiểm, ngày mười sáu tháng Mười hai Fortune đưa tin Liberty Mutual dùng agent xử lý khối việc kỹ thuật tồn đọng trong khoảng năm tuần, thay vì sáu tháng như ước tính."
+  },
+  {
+   "speaker": "David",
+   "start": 91.6,
+   "en": "BCG estimates AI can shorten underwriting by up to forty percent. That's a consultancy estimate, not a measured result at each insurer.",
+   "vi": "BCG ước tính AI có thể rút ngắn khâu định phí tới bốn mươi phần trăm. Đó là ước tính của đơn vị tư vấn, không phải kết quả đo tại từng hãng bảo hiểm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 101.8,
+   "en": "In Vietnam, FPT signed a memorandum with ExperienceFlow on the fifteenth of December, and VNPT signed one with Rakuten Symphony the same day, with trials starting in the first quarter of next year.",
+   "vi": "Tại Việt Nam, ngày mười lăm tháng Mười hai FPT ký ghi nhớ với ExperienceFlow, và cùng ngày VNPT ký ghi nhớ với Rakuten Symphony, với các thử nghiệm bắt đầu từ quý một năm sau."
+  },
+  {
+   "speaker": "David",
+   "start": 114.9,
+   "en": "A memorandum is not a contract, so watch what scope turns into real work. That's all for today. See you tomorrow.",
+   "vi": "Biên bản ghi nhớ chưa phải hợp đồng, nên hãy theo dõi phạm vi nào thành việc thật. Hết số hôm nay. Hẹn gặp lại ngày mai."
+  }
+ ]
+}
