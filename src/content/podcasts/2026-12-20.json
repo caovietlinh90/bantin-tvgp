@@ -1,7 +1,7 @@
 {
  "title": "Podcast điểm tin 20/12/2026",
  "date": "2026-12-20",
- "duration": 130,
+ "duration": 107,
  "lines": [
   {
    "speaker": "Anna",
@@ -12,66 +12,54 @@
   {
    "speaker": "David",
    "start": 7.6,
-   "en": "And I'm David. A short issue today, with six verified stories. First, products: on the seventeenth of December, Mistral released previews of two open-weight models built with NVIDIA.",
-   "vi": "Còn tôi là David. Hôm nay là số ngắn với sáu tin đã kiểm chứng. Trước hết là sản phẩm: ngày 17 tháng 12, Mistral công bố bản xem trước của hai mô hình trọng số mở, phát triển cùng NVIDIA."
+   "en": "And I'm David. A short issue today, with five verified stories. First, products: on the seventeenth of December, Mistral released previews of two open-weight models built with NVIDIA.",
+   "vi": "Còn tôi là David. Hôm nay là số ngắn với năm tin đã kiểm chứng. Trước hết là sản phẩm: ngày 17 tháng 12, Mistral công bố bản xem trước của hai mô hình trọng số mở, phát triển cùng NVIDIA."
   },
   {
    "speaker": "Anna",
-   "start": 20.8,
+   "start": 21.0,
    "en": "Nano has ninety-five billion parameters and runs on a single H100, according to TechCrunch. Flash has four hundred twenty-two billion and needs eight H100s. Mistral's benchmark claims are its own.",
    "vi": "Theo TechCrunch, Nano có 95 tỷ tham số và chạy trên một GPU H100. Flash có 422 tỷ tham số và cần tám H100. Kết quả đánh giá là do Mistral tự công bố."
   },
   {
    "speaker": "David",
-   "start": 35.3,
+   "start": 35.5,
    "en": "Also on the seventeenth, the startup Solid raised six million dollars for AI agents that run business operations. Each agent gets its own accounts and approved budget.",
    "vi": "Cũng ngày 17 tháng 12, startup Solid gọi sáu triệu đô la cho AI agent vận hành nghiệp vụ. Mỗi agent có tài khoản và ngân sách được duyệt riêng."
   },
   {
    "speaker": "Anna",
-   "start": 47.4,
+   "start": 47.6,
    "en": "In aviation, OAG reported on the fifteenth that United Airlines is restricting unauthorised personal AI agents from booking its services.",
    "vi": "Về hàng không, ngày 15 tháng 12, OAG cho biết United Airlines hạn chế các AI agent cá nhân chưa được ủy quyền đặt dịch vụ của hãng."
   },
   {
    "speaker": "David",
-   "start": 57.9,
+   "start": 58.1,
    "en": "In a separate test, Travelport and partners completed an agentic ticket purchase where the airline stayed the seller. The lesson for airlines: decide who may act for the traveller.",
    "vi": "Trong một thử nghiệm khác, Travelport và các đối tác hoàn tất việc mua vé bằng agent mà hãng bay vẫn là bên bán. Bài học cho hãng bay: phải quyết định ai được hành động thay hành khách."
   },
   {
    "speaker": "Anna",
-   "start": 70.3,
-   "en": "In insurance, Fortune reported on the sixteenth that Liberty Mutual's specialised agents cleared an IT backlog in five weeks, work that would have taken people about six months.",
-   "vi": "Về bảo hiểm, ngày 16 tháng 12, Fortune đưa tin các agent chuyên biệt của Liberty Mutual dọn xong lượng tồn đọng CNTT trong năm tuần, việc con người cần khoảng sáu tháng."
-  },
-  {
-   "speaker": "David",
-   "start": 81.7,
-   "en": "A BCG partner estimates quote times could be up to forty percent faster. That is a consultant's estimate, so clients should measure their own baseline first.",
-   "vi": "Một đối tác của BCG ước tính thời gian báo giá có thể nhanh hơn tới bốn mươi phần trăm. Đó là ước tính của một tư vấn, nên khách hàng cần đo số liệu gốc của mình trước."
-  },
-  {
-   "speaker": "Anna",
-   "start": 92.8,
+   "start": 70.5,
    "en": "On the eighteenth, Savitar raised forty-five million dollars for an AI operating system that helps utilities inspect and maintain their infrastructure.",
    "vi": "Ngày 18 tháng 12, Savitar gọi 45 triệu đô la cho hệ điều hành AI giúp các công ty điện, khí kiểm tra và bảo trì hạ tầng."
   },
   {
    "speaker": "David",
-   "start": 102.5,
+   "start": 80.2,
    "en": "Finally, customer demand. An EY survey of five hundred four US decision makers found eighty-five percent see relying on one AI vendor as a significant risk.",
    "vi": "Cuối cùng là nhu cầu khách hàng. Khảo sát của EY với 504 người ra quyết định tại Mỹ cho thấy 85 phần trăm coi việc phụ thuộc một nhà cung cấp AI là rủi ro đáng kể."
   },
   {
    "speaker": "Anna",
-   "start": 115.1,
+   "start": 92.7,
    "en": "Closed-model-first strategies fell from fifty-two percent to twenty-eight percent in two years. It is a US survey, so present it that way to Vietnamese clients.",
    "vi": "Chiến lược ưu tiên mô hình đóng giảm từ 52 phần trăm xuống 28 phần trăm sau hai năm. Đây là khảo sát tại Mỹ, nên cần nói rõ như vậy với khách hàng Việt Nam."
   },
   {
    "speaker": "David",
-   "start": 125.7,
+   "start": 103.4,
    "en": "That's the news. Thanks for listening, and have a good Sunday.",
    "vi": "Đó là toàn bộ bản tin. Cảm ơn bạn đã nghe, chúc bạn một ngày Chủ nhật vui vẻ."
   }
