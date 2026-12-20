@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 21/12/2026",
+ "date": "2026-12-21",
+ "duration": 143,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the news digest for the twenty-first of December. I'm Anna.",
+   "vi": "Chào buổi sáng, đây là Điểm tin ngày 21 tháng 12. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.4,
+   "en": "And I'm David. Today's issue is short, five verified stories, all from the middle of December.",
+   "vi": "Tôi là David. Số hôm nay ngắn, gồm năm tin đã kiểm chứng, đều từ giữa tháng 12."
+  },
+  {
+   "speaker": "Anna",
+   "start": 12.3,
+   "en": "Let's start with security. On the eighteenth of December, The Hacker News reported that ServiceNow patched a critical flaw in its AI Platform, rated nine point three on the CVSS scale.",
+   "vi": "Bắt đầu với bảo mật. Ngày 18 tháng 12, The Hacker News đưa tin ServiceNow vá một lỗ hổng nghiêm trọng trên AI Platform, điểm CVSS là 9,3."
+  },
+  {
+   "speaker": "David",
+   "start": 24.6,
+   "en": "The bug lets an unauthenticated user escape the script sandbox and run arbitrary code, and ServiceNow says it saw limited exploitation before the fix. Self-hosted customers should apply the updates quickly.",
+   "vi": "Lỗi cho phép người dùng chưa xác thực thoát khỏi sandbox của script và chạy mã tùy ý, và ServiceNow cho biết đã thấy khai thác hạn chế trước khi vá. Khách hàng tự vận hành nên cập nhật sớm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 39.5,
+   "en": "Next, models. Google began rolling out Gemini Helium on the eighteenth, replacing Hydrogen at the same price, one dollar fifty per million input tokens.",
+   "vi": "Tiếp theo là mô hình. Ngày 18, Google bắt đầu triển khai Gemini Helium thay Hydrogen với cùng mức giá, 1,50 USD cho mỗi triệu token đầu vào."
+  },
+  {
+   "speaker": "David",
+   "start": 50.0,
+   "en": "Google says it uses over forty percent fewer output tokens at the default setting. That's a company claim, so budgets should be re-measured on real workloads.",
+   "vi": "Google nói mô hình dùng ít hơn trên 40% token đầu ra ở cấu hình mặc định. Đây là số do hãng công bố, nên cần đo lại chi phí trên khối lượng thật."
+  },
+  {
+   "speaker": "Anna",
+   "start": 61.2,
+   "en": "Also on the eighteenth, Meta released Muse Glimmer one point five, a thirty-billion-parameter multimodal model under the Apache two license.",
+   "vi": "Cũng trong ngày 18, Meta phát hành Muse Glimmer 1.5, mô hình đa phương thức 30 tỷ tham số, giấy phép Apache 2.0."
+  },
+  {
+   "speaker": "David",
+   "start": 70.5,
+   "en": "The quantized build runs on a twenty-four gigabyte graphics card, which makes on-premises use realistic. But the benchmark score is Meta's own.",
+   "vi": "Bản lượng tử hóa chạy được trên card đồ họa 24 GB, nên việc chạy tại chỗ khá thực tế. Nhưng điểm benchmark là do chính Meta công bố."
+  },
+  {
+   "speaker": "Anna",
+   "start": 81.1,
+   "en": "Now to aviation. NPR reported on the eighteenth that an FAA employee sent a whistleblower letter saying the SMART AI routing tool was rushed into nationwide use on the tenth of November.",
+   "vi": "Sang hàng không. Ngày 18, NPR đưa tin một nhân viên FAA gửi thư tố cáo rằng công cụ AI định tuyến SMART được đưa vào dùng toàn quốc một cách vội vã từ ngày 10 tháng 11."
+  },
+  {
+   "speaker": "David",
+   "start": 94.4,
+   "en": "The FAA says it investigates all reports, and the transportation secretary says humans remain in charge. So this is an allegation, not a finding, but it shows why AI recommendations need human review and logged overrides.",
+   "vi": "FAA nói sẽ điều tra mọi báo cáo, và Bộ trưởng Giao thông nói con người vẫn quyết định. Đây là lời tố cáo chứ chưa phải kết luận, nhưng nó cho thấy vì sao đề xuất của AI cần người duyệt và ghi lại các lần bác bỏ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 111.3,
+   "en": "Last, banking in Vietnam. A fourteenth of December article says Circular fifty-three of twenty twenty-six, in force since the fifteenth of November, requires banks to classify AI systems by risk.",
+   "vi": "Cuối cùng là ngân hàng Việt Nam. Một bài ngày 14 tháng 12 cho biết Thông tư 53 năm 2026, có hiệu lực từ ngày 15 tháng 11, yêu cầu ngân hàng phân loại rủi ro hệ thống AI."
+  },
+  {
+   "speaker": "David",
+   "start": 124.5,
+   "en": "Automated payments above ten million dong per transaction for individuals count as high risk. For consultants, that means building human confirmation and decision logs into the design from day one.",
+   "vi": "Thanh toán tự động trên 10 triệu đồng mỗi giao dịch với cá nhân được coi là rủi ro cao. Với tư vấn giải pháp, điều đó nghĩa là phải đưa bước người xác nhận và nhật ký quyết định vào thiết kế ngay từ đầu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 138.9,
+   "en": "That's all for today. Thanks for listening, and see you tomorrow.",
+   "vi": "Hết số hôm nay. Cảm ơn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
