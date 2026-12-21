@@ -8,6 +8,11 @@ Mỗi sáng làm BA việc: (A) số Điểm tin, (B) tối đa 3 bài phân tí
 - Lần đầu nhắc công ty phải giải thích ngắn (who). Nêu người chơi Việt Nam khi có nguồn xác nhận.
 - Mở nguồn bằng WebFetch để xác minh ngày và nội dung. Nếu WebFetch lỗi, dùng WebSearch kiểm tra chéo; nếu vẫn không xác minh được thì bỏ tin hoặc ghi rõ "theo bản tổng hợp".
 
+## Ngôn từ
+- Viết tiếng Việt như người thật nói và viết: câu ngắn, rõ ý, từ phổ thông. Không dịch word-by-word từ tiếng Anh, không dùng biệt ngữ nội bộ hay ẩn dụ khó hiểu (ví dụ "chào" khách, "lớp", "hạng mục", "nửa bài toán", "bỏ sót một phần"). Muốn nói bán hàng thì viết "đề xuất giải pháp cho khách".
+- Tiêu đề bài và tiêu đề tin chỉ một ý chính, người ngoài ngành đọc một lần là hiểu. Thuật ngữ tiếng Anh phải giải thích ngay lần đầu (ví dụ RTO, RPO, token).
+- Trước khi đăng, đọc lại từng tiêu đề, dek, headline và câu mở đầu; câu nào đọc lên thấy gượng hoặc phải đoán nghĩa thì viết lại.
+
 ## (A) Điểm tin: src/content/briefs/<YYYY-MM-DD>.md
 Quét 1–3 ngày gần nhất (tối đa 7). Mục (key): the-gioi, san-pham, startup, viet-nam, giai-phap (mỗi tin BẮT BUỘC có `field` trong 10 lĩnh vực: hang-khong, ngan-hang, bao-hiem, erp-tai-chinh, hop-dong-mua-sam, san-xuat, kho-van, do-thi-thong-minh, crm-ban-hang, du-lieu-ai), nhu-cau. Mỗi mục 1–4 tin (giai-phap 3–5 nếu có), cố gắng có tin hàng không, ngân hàng, bảo hiểm. Mỗi tin: headline(+_en), who(+_en), summary(+_en), why(+_en), date, field (giai-phap), source, url, channel. Tiêu đề số bắt đầu "Điểm tin dd/mm:" kèm title_en, intro, intro_en. Mạng xã hội chỉ dùng bài công khai đọc được.
 
