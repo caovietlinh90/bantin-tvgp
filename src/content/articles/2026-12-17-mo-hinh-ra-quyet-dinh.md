@@ -1,12 +1,12 @@
 ---
-title: "Mô hình chỉ chuyên ra quyết định đang tách thành một lớp riêng trong kiến trúc AI agent"
+title: "Mô hình nhỏ chuyên đưa ra quyết định đang trở thành một thành phần riêng trong hệ thống AI agent"
 dek: "Ngày 15/12/2026, NVIDIA và Google cùng phát hành mô hình không viết văn bản, chỉ chấm điểm các phương án cho sẵn. Với dự án agent, đây là cách mới để chia việc giữa mô hình rẻ, mô hình lớn và con người."
 category: xu-huong
 publishedAt: 2026-12-17T06:30:00+07:00
 readMinutes: 6
 tags: ["AI agent", "Mô hình ra quyết định", "NVIDIA", "Google", "Kiến trúc AI"]
 en:
-  title: "Models that only make decisions are becoming a separate layer in AI agent architecture"
+  title: "Small decision-only models are becoming a separate component in AI agent systems"
   dek: "On 15 December 2026 both NVIDIA and Google released models that write no text and only score supplied options. For agent projects, it is a new way to split work between a cheap model, a large model and a person."
   keyPoints:
     - "A decision model takes a context and a set of options and returns a score or probability for each, without generating prose."

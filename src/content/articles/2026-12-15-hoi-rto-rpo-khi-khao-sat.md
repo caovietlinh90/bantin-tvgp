@@ -1,12 +1,12 @@
 ---
-title: "Khi khảo sát khách hàng, chốt RTO và RPO theo hậu quả kinh doanh trước khi chọn kiến trúc dự phòng"
+title: "Khi khảo sát khách hàng, hỏi rõ thời gian ngừng và lượng dữ liệu mất chấp nhận được (RTO, RPO) trước khi chọn kiến trúc dự phòng"
 dek: "Sự cố lưu trữ Azure khoảng 11 giờ ngày 13–14/12/2026 là dịp tốt để hỏi lại khách hàng chịu ngừng được bao lâu, mất được bao nhiêu dữ liệu và chịu chi đến đâu."
 category: ky-nang
 publishedAt: 2026-12-15T06:30:00+07:00
 readMinutes: 6
 tags: ["RTO/RPO", "Khảo sát yêu cầu", "Dự phòng thảm họa", "Presale"]
 en:
-  title: "In discovery, agree RTO and RPO from business consequences before choosing a recovery architecture"
+  title: "In discovery, ask how much downtime and data loss is acceptable (RTO, RPO) before choosing a recovery architecture"
   dek: "The roughly 11-hour Azure storage disruption of 13–14 December 2026 is a good moment to ask clients again how long they can be down, how much data they can lose and what they will pay."
   keyPoints:
     - "RTO is how fast a system must be restored; RPO is how much data loss is acceptable."

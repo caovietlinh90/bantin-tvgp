@@ -1,5 +1,5 @@
 ---
-title: "Sổ nhật ký kỹ thuật điện tử là bước dọn dữ liệu phải làm trước khi nói đến bảo dưỡng dự đoán"
+title: "Phải số hóa sổ nhật ký kỹ thuật tàu bay trước khi làm bảo dưỡng dự đoán"
 dek: "Emirates đã dùng eTechlog tự phát triển trên 79 máy bay, Condor chuyển cả đội bay sang giải pháp đóng gói. Hai lựa chọn khác nhau cho cùng một bài toán."
 category: giai-phap
 field: hang-khong
@@ -7,7 +7,7 @@ publishedAt: 2026-12-12T06:30:00+07:00
 readMinutes: 6
 tags: ["Hàng không", "eTechlog", "MRO", "Bảo dưỡng dự đoán"]
 en:
-  title: "The electronic technical log is the data clean-up that has to come before predictive maintenance"
+  title: "Aircraft technical logs must be digitised before predictive maintenance can work"
   dek: "Emirates runs its in-house eTechlog on 79 aircraft, while Condor moved its whole fleet to a packaged product. Two different answers to the same problem."
   keyPoints:
     - "The electronic technical log replaces the paper page where crews record defects and engineers sign off."

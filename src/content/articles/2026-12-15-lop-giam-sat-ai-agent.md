@@ -1,12 +1,12 @@
 ---
-title: "Lớp giám sát độc lập cho AI agent đang tách thành một hạng mục mua sắm riêng"
+title: "Công cụ giám sát AI agent độc lập đang trở thành khoản mua sắm riêng của doanh nghiệp"
 dek: "Khi agent được quyền truy cập dữ liệu và thực hiện thao tác, doanh nghiệp cần một lớp theo dõi và chặn đứng ngoài chính agent. Gartner và các startup đang định hình lớp này."
 category: xu-huong
 publishedAt: 2026-12-15T06:30:00+07:00
 readMinutes: 6
 tags: ["AI agent", "Guardian agent", "Quản trị AI", "An toàn thông tin"]
 en:
-  title: "An independent oversight layer for AI agents is becoming a purchase of its own"
+  title: "Independent AI agent monitoring tools are becoming a separate purchase for enterprises"
   dek: "Once agents can reach data and take actions, companies need a layer that watches and blocks from outside the agent itself. Gartner and startups are shaping that layer."
   keyPoints:
     - "In a Harness survey, 81% of organisations had an agent-related security incident in a year and 55% saw an agent take consequential action without approval."

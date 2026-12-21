@@ -1,5 +1,5 @@
 ---
-title: "Cơ sở dữ liệu vector: tìm theo nghĩa nhanh hơn bằng cách chấp nhận bỏ sót một phần"
+title: "Cơ sở dữ liệu vector tìm theo nghĩa nhanh hơn, đổi lại có thể bỏ sót một số kết quả"
 dek: "Đây là phần lõi của bước truy xuất trong RAG. Hiểu đánh đổi giữa độ chính xác, tốc độ và bộ nhớ giúp người tư vấn đặt đúng câu hỏi trước khi chọn công nghệ."
 category: kien-thuc
 publishedAt: 2026-12-08T06:30:00+07:00

@@ -1,12 +1,12 @@
 ---
-title: "Chi phí chạy mô hình ngôn ngữ lớn do bộ nhớ và cách xếp hàng yêu cầu quyết định nhiều hơn do phép tính"
+title: "Chi phí chạy mô hình ngôn ngữ lớn phụ thuộc vào bộ nhớ và cách xếp hàng yêu cầu nhiều hơn vào khối lượng tính toán"
 dek: "Vì sao hai hệ thống dùng cùng một mô hình lại có hóa đơn khác hẳn nhau. Bài giải thích từ gốc: prefill, decode, KV cache, batching, lượng tử hóa và prompt caching."
 category: kien-thuc
 publishedAt: 2026-12-17T06:30:00+07:00
 readMinutes: 8
 tags: ["Chi phí suy luận", "LLM", "KV cache", "Prompt caching", "Hạ tầng AI"]
 en:
-  title: "The cost of running a large language model depends more on memory and request scheduling than on raw computation"
+  title: "Running a large language model costs more because of memory and request queuing than because of raw computation"
   dek: "Why two systems using the same model can have very different bills. An explanation from first principles: prefill, decode, KV cache, batching, quantization and prompt caching."
   keyPoints:
     - "A request has two phases: prefill reads the prompt in parallel, decode writes the answer one token at a time and is limited by memory bandwidth."

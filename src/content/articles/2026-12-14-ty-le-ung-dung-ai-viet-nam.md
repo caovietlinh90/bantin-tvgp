@@ -1,12 +1,12 @@
 ---
-title: "Tỷ lệ ứng dụng AI ở Việt Nam chênh từ 7% đến 83% tùy cách đo, nên phân khúc khách hàng trước khi chào"
+title: "Tỷ lệ doanh nghiệp Việt Nam dùng AI dao động từ 7% đến 83% vì mỗi khảo sát đo một thứ khác nhau"
 dek: "Bốn khảo sát công bố trong quý 4/2026 đo bốn thứ khác nhau. Đọc đúng từng con số giúp đội bán hàng chọn đúng đề bài cho từng nhóm khách."
 category: thi-truong
 publishedAt: 2026-12-14T06:30:00+07:00
 readMinutes: 5
 tags: ["Thị trường Việt Nam", "Ứng dụng AI", "Khảo sát 2026", "Phân khúc khách hàng"]
 en:
-  title: "Vietnam's AI adoption ranges from 7% to 83% depending on the measure, so segment clients before pitching"
+  title: "Share of Vietnamese firms using AI ranges from 7% to 83% because each survey measures something different"
   dek: "Four surveys released in the fourth quarter of 2026 measure four different things. Reading each figure correctly helps sales teams match the offer to the client."
   keyPoints:
     - "Workers using AI is not the same as firms embedding AI in processes."

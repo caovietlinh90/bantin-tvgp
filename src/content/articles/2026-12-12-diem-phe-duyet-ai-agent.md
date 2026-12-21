@@ -1,12 +1,12 @@
 ---
-title: "Điểm phê duyệt của con người đang trở thành tính năng có sẵn trong sản phẩm AI agent"
+title: "Các sản phẩm AI agent đang tích hợp sẵn bước chờ con người phê duyệt"
 dek: "Trong các ngày 08–09/12/2026, ba công bố về bộ ứng dụng văn phòng, xác thực sinh trắc và ERP cùng đặt người vào trước thao tác rủi ro. Hồ sơ giải pháp nên coi đây là yêu cầu chức năng."
 category: xu-huong
 publishedAt: 2026-12-12T06:30:00+07:00
 readMinutes: 5
 tags: ["AI agent", "Human-in-the-loop", "Quản trị AI", "ERP"]
 en:
-  title: "Human approval points are becoming a built-in feature of AI agent products"
+  title: "AI agent products are building in a step that waits for human approval"
   dek: "On 8 and 9 December 2026, three announcements spanning office suites, biometrics and ERP all put a person in front of risky actions. Proposals should treat this as a functional requirement."
   keyPoints:
     - "Google's Gemini agent waits for approval before external actions go out."

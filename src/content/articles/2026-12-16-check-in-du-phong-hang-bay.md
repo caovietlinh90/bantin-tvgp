@@ -1,5 +1,5 @@
 ---
-title: "Sự cố IndiGo cho thấy check-in dự phòng mới là nửa bài toán, nửa còn lại là điều hành gián đoạn"
+title: "Sự cố IndiGo: check-in dự phòng chưa đủ, hãng bay còn cần điều hành chuyến bay khi gián đoạn"
 dek: "IndiGo bật được check-in dự phòng trong đêm 13/12/2026 nhưng vẫn hủy 287 chuyến ngày 14/12. Với hãng bay và sân bay, đề bài tư vấn cần gồm quy trình thủ công, phụ thuộc bên thứ ba và khôi phục lịch bay."
 category: giai-phap
 field: hang-khong
@@ -7,7 +7,7 @@ publishedAt: 2026-12-16T06:30:00+07:00
 readMinutes: 6
 tags: ["Hàng không", "Liên tục kinh doanh", "Điều hành khai thác", "Azure", "Check-in"]
 en:
-  title: "The IndiGo outage shows backup check-in is only half the job; disruption management is the other half"
+  title: "IndiGo outage: backup check-in is not enough, airlines also need to manage disrupted flights"
   dek: "IndiGo had backup check-in running overnight on 13 December 2026 and still cancelled 287 flights on 14 December. For airlines and airports, the advisory scope has to include manual procedures, third-party dependencies and schedule recovery."
   keyPoints:
     - "IndiGo cancelled 287 of 2,253 scheduled flights on 14 December 2026; 51,264 passengers were affected."

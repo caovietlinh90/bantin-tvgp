@@ -1,12 +1,12 @@
 ---
-title: "Mô hình suy luận đổi thời gian và token lấy độ chính xác, nên chỉ bật ở bước cần nghĩ"
+title: "Mô hình suy luận mất thêm thời gian và token để chính xác hơn, nên chỉ bật ở bước cần suy nghĩ kỹ"
 dek: "Mô hình suy luận viết ra một chuỗi bước trung gian trước khi trả lời. Bài giải thích cơ chế từ chain-of-thought đến huấn luyện bằng học tăng cường, phần chi phí bị ẩn và vì sao không nên coi lời giải thích của mô hình là bằng chứng."
 category: kien-thuc
 publishedAt: 2026-12-16T06:30:00+07:00
 readMinutes: 8
 tags: ["Reasoning model", "Chain-of-thought", "Học tăng cường", "Chi phí suy luận"]
 en:
-  title: "Reasoning models trade time and tokens for accuracy, so switch them on only where thinking is needed"
+  title: "Reasoning models spend extra time and tokens to be more accurate, so switch them on only for steps that need careful thought"
   dek: "A reasoning model writes out intermediate steps before it answers. This piece explains the mechanism from chain-of-thought to reinforcement learning, the hidden cost, and why a model's explanation should not be treated as evidence."
   keyPoints:
     - "Chain-of-thought showed in 2022 that asking a large model to write intermediate steps improves multi-step problem solving."

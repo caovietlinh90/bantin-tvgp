@@ -1,12 +1,12 @@
 ---
-title: "19 nhiệm vụ công nghệ chiến lược đã được duyệt 6.629,6 tỷ đồng, cơ hội tiếp theo nằm ở khâu chọn đơn vị chủ trì"
+title: "Chính phủ duyệt 19 nhiệm vụ công nghệ chiến lược với 6.629,6 tỷ đồng, doanh nghiệp có thể tham gia ở khâu chọn đơn vị chủ trì"
 dek: "Tại họp báo ngày 07/12/2026, Bộ Khoa học và Công nghệ công bố 19 nhiệm vụ đã được phê duyệt và bước tiếp theo là chọn đơn vị chủ trì, giao vốn, ký hợp đồng. Đây là giai đoạn doanh nghiệp công nghệ cần chuẩn bị hồ sơ liên danh."
 category: thi-truong
 publishedAt: 2026-12-16T06:30:00+07:00
 readMinutes: 5
 tags: ["Công nghệ chiến lược", "Nghị quyết 57", "Đầu tư công", "Liên danh"]
 en:
-  title: "Vietnam has approved VND 6,629.6 billion for 19 strategic technology tasks; the next opening is selecting lead organisations"
+  title: "Vietnam approves 19 strategic technology tasks worth VND 6,629.6 billion; firms can get involved when lead organisations are selected"
   dek: "At a 7 December 2026 press briefing, the Ministry of Science and Technology said 19 tasks have been approved and that next come selecting lead organisations, allocating funds and signing contracts. This is when technology companies should be preparing consortium bids."
   keyPoints:
     - "Of 42 proposals from 10 ministries and agencies, 38 were appraised, 24 qualified and 19 had been approved as of 11 November 2026."
