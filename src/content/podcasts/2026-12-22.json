@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 22/12/2026",
+ "date": "2026-12-22",
+ "duration": 115,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Welcome to the Solution Consulting news digest for the twenty-second of December. I'm Anna.",
+   "vi": "Chào mừng đến Bản tin Tư vấn Giải pháp ngày 22 tháng 12. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.9,
+   "en": "And I'm David. Today is a short issue with four verified stories, two from the AI labs and two from Vietnam.",
+   "vi": "Tôi là David. Hôm nay là số ngắn với bốn tin đã kiểm chứng, hai tin từ các hãng AI và hai tin từ Việt Nam."
+  },
+  {
+   "speaker": "Anna",
+   "start": 14.3,
+   "en": "First, on the twenty-first of December, TNW reported that Anthropic released Claude Opus five point six and Sonnet five point six.",
+   "vi": "Đầu tiên, ngày 21 tháng 12, TNW đưa tin Anthropic phát hành Claude Opus 5.6 và Sonnet 5.6."
+  },
+  {
+   "speaker": "David",
+   "start": 23.5,
+   "en": "The prices stay the same as the five point five models. Opus is four dollars per million input tokens and twenty dollars per million output tokens.",
+   "vi": "Giá giữ nguyên như bản 5.5. Opus là bốn đô la cho mỗi triệu token đầu vào và hai mươi đô la cho mỗi triệu token đầu ra."
+  },
+  {
+   "speaker": "Anna",
+   "start": 34.4,
+   "en": "The article also says some biology, cybersecurity and cryptography requests are routed to older models. Anthropic says each restricted area affects under half a percent of test sessions.",
+   "vi": "Bài cũng nói một số yêu cầu về sinh học, an ninh mạng và mật mã được chuyển sang mô hình cũ. Anthropic cho biết mỗi nhóm bị hạn chế ảnh hưởng dưới nửa phần trăm phiên thử nghiệm."
+  },
+  {
+   "speaker": "David",
+   "start": 47.2,
+   "en": "For consultants, the price is stable, but you should re-test on the client's own data, and ask what is blocked before promising anything.",
+   "vi": "Với tư vấn viên, giá ổn định nhưng nên thử lại trên dữ liệu thật của khách và hỏi rõ phần nào bị chặn trước khi cam kết."
+  },
+  {
+   "speaker": "Anna",
+   "start": 56.1,
+   "en": "Second, also on the twenty-first, Reuters reported that OpenAI announced a programme called Voyager.",
+   "vi": "Tin thứ hai, cũng ngày 21, Reuters đưa tin OpenAI công bố chương trình Voyager."
+  },
+  {
+   "speaker": "David",
+   "start": 62.9,
+   "en": "It gives a small number of partners access to internal models, starting with one called GPT-Ada. OpenAI itself rates it critical for cybersecurity risk.",
+   "vi": "Chương trình cho một số ít đối tác truy cập mô hình nội bộ, bắt đầu với GPT-Ada. Chính OpenAI đánh giá nó ở mức nghiêm trọng về rủi ro an ninh mạng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 74.4,
+   "en": "So vendors are starting to sell early access. Separate what a client can use now from what is only announced.",
+   "vi": "Như vậy các hãng bắt đầu bán quyền dùng sớm. Hãy tách rõ phần khách dùng được ngay với phần mới chỉ là công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 80.9,
+   "en": "Now Vietnam. On the twenty-first of December, G-Group broke ground on G-Campus at the Hoa Lac High-Tech Park in Hanoi.",
+   "vi": "Giờ đến Việt Nam. Ngày 21 tháng 12, G-Group khởi công G-Campus tại Khu công nghệ cao Hòa Lạc, Hà Nội."
+  },
+  {
+   "speaker": "Anna",
+   "start": 89.5,
+   "en": "Total investment is nearly seven thousand six hundred billion dong. It includes two Tier Three data centers, starting at twenty megawatts of IT load and planned to reach thirty.",
+   "vi": "Tổng vốn gần bảy nghìn sáu trăm tỷ đồng. Tổ hợp có hai trung tâm dữ liệu chuẩn Tier Three, công suất ban đầu hai mươi megawatt và dự kiến lên ba mươi."
+  },
+  {
+   "speaker": "David",
+   "start": 100.6,
+   "en": "And on the twentieth, Viettel's Metfone broke ground on a data center in Cambodia. No size or budget was given, so treat it as a market signal only.",
+   "vi": "Và ngày 20, Metfone của Viettel khởi công một trung tâm dữ liệu tại Campuchia. Bài không nêu quy mô hay vốn, nên chỉ xem là tín hiệu thị trường."
+  },
+  {
+   "speaker": "Anna",
+   "start": 111.8,
+   "en": "That's the digest. Thanks for listening, and see you tomorrow.",
+   "vi": "Đó là toàn bộ bản tin. Cảm ơn bạn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
