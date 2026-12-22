@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 23/12/2026",
+ "date": "2026-12-23",
+ "duration": 122,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the news digest for the twenty-third of December. It is a short issue today, with three stories.",
+   "vi": "Chào buổi sáng, đây là Điểm tin ngày 23 tháng 12. Hôm nay là số ngắn, chỉ có ba tin."
+  },
+  {
+   "speaker": "David",
+   "start": 7.5,
+   "en": "Let's start with Microsoft. On the twenty-first of December, its CEO Satya Nadella published an essay on his personal blog about cybersecurity.",
+   "vi": "Bắt đầu với Microsoft. Ngày 21 tháng 12, CEO Satya Nadella đăng một bài trên blog cá nhân về an ninh mạng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 18.0,
+   "en": "What is his main point?",
+   "vi": "Ý chính của ông là gì?"
+  },
+  {
+   "speaker": "David",
+   "start": 19.6,
+   "en": "He argues that AI models have become very capable attackers, and that AI labs both created the problem and profit from selling the defence. He cited Jamie Dimon, who compared it to buying a fire extinguisher from the arsonists.",
+   "vi": "Ông cho rằng các mô hình AI đã trở thành công cụ tấn công rất mạnh, và các hãng AI vừa gây ra vấn đề vừa thu lợi từ việc bán giải pháp phòng thủ. Ông dẫn lời Jamie Dimon, so sánh với việc mua bình chữa cháy từ kẻ đốt nhà."
+  },
+  {
+   "speaker": "Anna",
+   "start": 35.9,
+   "en": "Does he suggest a fix?",
+   "vi": "Ông có đề xuất cách giải quyết không?"
+  },
+  {
+   "speaker": "David",
+   "start": 37.6,
+   "en": "Yes. He wants software that can be verified by design, more cooperation between infrastructure providers, and a cyber model system priced at compute cost. TechCrunch notes that Microsoft earns substantial revenue from OpenAI, so this is one executive's view, not an industry standard.",
+   "vi": "Có. Ông muốn phần mềm có thể kiểm chứng ngay từ thiết kế, các nhà cung cấp hạ tầng phối hợp nhiều hơn, và một hệ thống mô hình an ninh mạng tính giá theo chi phí tính toán. TechCrunch lưu ý Microsoft thu khá nhiều từ OpenAI, nên đây là quan điểm của một lãnh đạo, chưa phải chuẩn ngành."
+  },
+  {
+   "speaker": "Anna",
+   "start": 58.5,
+   "en": "Next, the United States. On the twentieth of December, the Senate passed a package of laws on AI chip exports.",
+   "vi": "Tin tiếp theo ở Mỹ. Ngày 20 tháng 12, Thượng viện thông qua một gói luật về xuất khẩu chip AI."
+  },
+  {
+   "speaker": "David",
+   "start": 65.7,
+   "en": "The package would bar exports of the most powerful AI chips to adversaries such as China, require location checks on advanced chips sold abroad, and block sales of chipmaking machines to companies in adversary countries.",
+   "vi": "Gói luật cấm xuất chip AI mạnh nhất sang các nước đối thủ như Trung Quốc, yêu cầu kiểm tra vị trí chip tiên tiến bán ra nước ngoài, và chặn bán máy sản xuất chip cho công ty ở các nước đối thủ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 81.0,
+   "en": "What about the House?",
+   "vi": "Còn Hạ viện thì sao?"
+  },
+  {
+   "speaker": "David",
+   "start": 82.4,
+   "en": "The first report we could open was written before the House vote. A news aggregator says the House passed it on the twenty-first of December, but we could not check the original article, so treat that part with care.",
+   "vi": "Bài đầu tiên mà chúng tôi mở được đăng trước khi Hạ viện biểu quyết. Một trang tổng hợp tin nói Hạ viện đã thông qua ngày 21 tháng 12, nhưng chúng tôi chưa kiểm tra được bài gốc, nên phần này cần thận trọng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 96.0,
+   "en": "Finally, Vietnam. Today, the twenty-third of December, the newspaper Dân trí holds a forum in Hanoi on AI, data centers and energy.",
+   "vi": "Cuối cùng là Việt Nam. Hôm nay, ngày 23 tháng 12, báo Dân trí tổ chức hội thảo tại Hà Nội về AI, trung tâm dữ liệu và năng lượng."
+  },
+  {
+   "speaker": "David",
+   "start": 105.4,
+   "en": "Speakers include a head of cloud technology from FPT Smart Cloud. The announcement gives no figures, so it is a signal that power and digital infrastructure are now discussed together with AI. That is all for today. Thank you for listening.",
+   "vi": "Diễn giả có đại diện bộ phận công nghệ đám mây của FPT Smart Cloud. Thông báo không nêu số liệu, nên đây chỉ là tín hiệu cho thấy điện và hạ tầng số đang được bàn chung với AI. Hôm nay đến đây thôi. Cảm ơn quý vị đã nghe."
+  }
+ ]
+}
