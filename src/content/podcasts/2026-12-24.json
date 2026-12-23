@@ -1,0 +1,91 @@
+{
+ "title": "Podcast điểm tin 24/12/2026",
+ "date": "2026-12-24",
+ "duration": 126,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Hello and welcome to the Solution Consulting Brief. I'm Anna.",
+   "vi": "Xin chào và chào mừng đến Bản tin Tư vấn Giải pháp. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 4.0,
+   "en": "And I'm David. Today's digest is short, with three world stories, all from the twenty-first of December.",
+   "vi": "Còn tôi là David. Số hôm nay ngắn, gồm ba tin thế giới, đều từ ngày hai mươi mốt tháng Mười hai."
+  },
+  {
+   "speaker": "Anna",
+   "start": 11.6,
+   "en": "First, Nvidia. Four American senators wrote to the Justice Department about Nvidia's plan to buy Hugging Face.",
+   "vi": "Trước hết là Nvidia. Bốn thượng nghị sĩ Mỹ đã gửi thư tới Bộ Tư pháp về kế hoạch Nvidia mua Hugging Face."
+  },
+  {
+   "speaker": "David",
+   "start": 19.6,
+   "en": "Hugging Face is the platform where many developers share and host open AI models. The deal is worth about thirteen billion dollars.",
+   "vi": "Hugging Face là nền tảng nơi nhiều nhà phát triển chia sẻ và lưu trữ mô hình AI mở. Thương vụ trị giá khoảng mười ba tỷ đô la."
+  },
+  {
+   "speaker": "Anna",
+   "start": 29.3,
+   "en": "The senators asked regulators to look beyond whether rival chips still work there, and to check whether developers would find it harder to switch platforms.",
+   "vi": "Các thượng nghị sĩ đề nghị cơ quan quản lý không chỉ xét chip của hãng khác còn chạy được hay không, mà còn xét việc nhà phát triển có khó chuyển sang nền tảng khác hơn không."
+  },
+  {
+   "speaker": "David",
+   "start": 38.1,
+   "en": "Important point: this is a request from senators. The Justice Department has not made a decision.",
+   "vi": "Điểm cần nhớ: đây mới là đề nghị của các thượng nghị sĩ. Bộ Tư pháp chưa đưa ra quyết định."
+  },
+  {
+   "speaker": "Anna",
+   "start": 44.7,
+   "en": "For consultants, the lesson is simple. If a client's project pulls models from one platform, write down how to move them elsewhere.",
+   "vi": "Với người làm tư vấn, bài học khá đơn giản. Nếu dự án của khách lấy mô hình từ một nền tảng, hãy ghi rõ cách chuyển sang nơi khác."
+  },
+  {
+   "speaker": "David",
+   "start": 52.8,
+   "en": "Second story. Meta launched Muse Network. A person's Muse assistant can now talk to the assistants of friends or colleagues to arrange plans.",
+   "vi": "Tin thứ hai. Meta ra mắt Muse Network. Trợ lý Muse của một người giờ có thể trao đổi với trợ lý của bạn bè hoặc đồng nghiệp để sắp xếp kế hoạch."
+  },
+  {
+   "speaker": "Anna",
+   "start": 62.6,
+   "en": "The assistants talk over an encrypted channel, and users can follow the whole conversation as it happens. By default, Muse asks its owner before sharing anything beyond what was allowed.",
+   "vi": "Các trợ lý trao đổi qua kênh mã hóa, và người dùng xem được toàn bộ cuộc trò chuyện ngay khi nó diễn ra. Mặc định, Muse hỏi lại chủ trước khi chia sẻ thứ vượt quá mức đã cho phép."
+  },
+  {
+   "speaker": "David",
+   "start": 74.3,
+   "en": "Meta says Muse had more than ten million users in the United States and Canada by October. For now, it is a consumer product, not a business one.",
+   "vi": "Meta cho biết Muse có hơn mười triệu người dùng ở Mỹ và Canada tính đến tháng Mười. Hiện đây là sản phẩm cho người dùng cá nhân, chưa phải cho doanh nghiệp."
+  },
+  {
+   "speaker": "Anna",
+   "start": 85.2,
+   "en": "Still, it shows the pattern. When clients ask about agents that deal with partners, discuss early what an agent may share and who can see the log.",
+   "vi": "Dù vậy, nó cho thấy một mô hình rõ ràng. Khi khách hỏi về agent làm việc với đối tác, hãy bàn sớm agent được chia sẻ gì và ai xem được nhật ký."
+  },
+  {
+   "speaker": "David",
+   "start": 94.0,
+   "en": "Third story. Anthropic revised the principles that guide its Claude models, with new rules for AI agents that work on their own.",
+   "vi": "Tin thứ ba. Anthropic sửa bộ nguyên tắc định hướng các mô hình Claude, thêm quy định cho AI agent làm việc độc lập."
+  },
+  {
+   "speaker": "Anna",
+   "start": 103.4,
+   "en": "According to Reuters, agents should flag suspicious instructions from other AI systems, report misconduct, and ask a human before actions that could cause harm. That is what the company itself published.",
+   "vi": "Theo Reuters, agent cần báo các chỉ dẫn đáng ngờ từ hệ thống AI khác, báo hành vi sai trái, và hỏi người trước những hành động có thể gây hại. Đó là điều chính hãng công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 116.6,
+   "en": "A useful pattern for requirements: ask for human approval before actions that are hard to undo. That's all for today. Thanks for listening.",
+   "vi": "Một mẫu hữu ích khi viết yêu cầu: xin người duyệt trước những hành động khó hoàn tác. Hôm nay đến đây thôi. Cảm ơn bạn đã nghe."
+  }
+ ]
+}
