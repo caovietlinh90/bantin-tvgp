@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 26/12/2026",
+ "date": "2026-12-26",
+ "duration": 137,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the Solutions Brief for the twenty-sixth of December. I'm Anna.",
+   "vi": "Chào buổi sáng, chào mừng bạn đến với Bản tin Giải pháp ngày hai mươi sáu tháng Mười Hai. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.5,
+   "en": "And I'm David. We have six stories today, all from the sixteenth to the twenty-fourth of December.",
+   "vi": "Còn tôi là David. Hôm nay có sáu tin, đều từ ngày mười sáu đến hai mươi bốn tháng Mười Hai."
+  },
+  {
+   "speaker": "Anna",
+   "start": 12.0,
+   "en": "Let's start with banking in Bangladesh. Between the twentieth and twenty-third of December, the central bank said at least thirty-four banks paused or limited online banking.",
+   "vi": "Bắt đầu với ngân hàng ở Bangladesh. Từ ngày hai mươi đến hai mươi ba tháng Mười Hai, ngân hàng trung ương cho biết ít nhất ba mươi tư ngân hàng tạm dừng hoặc hạn chế ngân hàng trực tuyến."
+  },
+  {
+   "speaker": "David",
+   "start": 21.8,
+   "en": "The central bank described the attacks as a coordinated operation assisted by AI, aimed at fourteen financial institutions. That is the regulator's initial assessment, and no detailed technical report was given.",
+   "vi": "Ngân hàng trung ương mô tả đây là chiến dịch phối hợp có AI hỗ trợ, nhắm vào mười bốn tổ chức tài chính. Đó là đánh giá ban đầu của cơ quan quản lý, chưa có báo cáo kỹ thuật chi tiết."
+  },
+  {
+   "speaker": "Anna",
+   "start": 37.6,
+   "en": "The largest reported loss was at Bangladesh Krishi Bank, about twenty-seven crore taka. The central bank says deposits are safe and told banks to refund affected customers.",
+   "vi": "Khoản mất lớn nhất là ở Ngân hàng Nông nghiệp Bangladesh, khoảng hai mươi bảy crore taka. Ngân hàng trung ương nói tiền gửi an toàn và yêu cầu hoàn tiền cho khách bị ảnh hưởng."
+  },
+  {
+   "speaker": "David",
+   "start": 49.3,
+   "en": "For bank clients, it is a real case for planning how to shut digital channels in a controlled way, and how to tell customers.",
+   "vi": "Với khách ngân hàng, đây là tình huống thật để lên kế hoạch tắt kênh số có kiểm soát và cách báo cho khách."
+  },
+  {
+   "speaker": "Anna",
+   "start": 57.7,
+   "en": "Next, security. On the twenty-third of December, Palo Alto Networks announced it will buy Terra Security, which uses AI agents and people to simulate attacks and find weak points.",
+   "vi": "Tiếp theo là an ninh mạng. Ngày hai mươi ba tháng Mười Hai, Palo Alto Networks công bố mua Terra Security, công ty dùng AI agent và con người để giả lập tấn công và tìm điểm yếu."
+  },
+  {
+   "speaker": "David",
+   "start": 69.7,
+   "en": "The price was not disclosed. TechCrunch cites a press report of about five hundred fifty million dollars, which the companies have not confirmed.",
+   "vi": "Giá không được công bố. TechCrunch dẫn một báo cáo nói khoảng năm trăm năm mươi triệu đô la, hai hãng chưa xác nhận."
+  },
+  {
+   "speaker": "Anna",
+   "start": 79.5,
+   "en": "Now, back to banks and AI agents. In a December twenty-second summary, The Paypers compared three banks: HSBC, Wells Fargo and BBVA.",
+   "vi": "Quay lại chuyện ngân hàng và AI agent. Trong bài tổng hợp ngày hai mươi hai tháng Mười Hai, The Paypers so sánh ba ngân hàng: HSBC, Wells Fargo và BBVA."
+  },
+  {
+   "speaker": "David",
+   "start": 89.8,
+   "en": "HSBC does not allow outside AI agents to access accounts. Wells Fargo and BBVA put responsibility on the customer, with terms taking effect on the twenty-fourth of November and the twenty-fourth of February.",
+   "vi": "HSBC không cho AI agent bên ngoài truy cập tài khoản. Wells Fargo và BBVA đặt trách nhiệm lên khách, với điều khoản có hiệu lực từ ngày hai mươi bốn tháng Mười Một và ngày hai mươi bốn tháng Hai."
+  },
+  {
+   "speaker": "Anna",
+   "start": 105.6,
+   "en": "Finally, Vietnam. On the twenty-fourth of December, VNPT said its group pre-tax profit for twenty twenty-six was seven thousand two hundred seventy-seven billion dong, up ten point eight percent.",
+   "vi": "Cuối cùng là Việt Nam. Ngày hai mươi bốn tháng Mười Hai, VNPT nêu lợi nhuận trước thuế toàn tập đoàn năm hai nghìn không trăm hai mươi sáu là bảy nghìn hai trăm bảy mươi bảy tỷ đồng, tăng mười phẩy tám phần trăm."
+  },
+  {
+   "speaker": "David",
+   "start": 118.9,
+   "en": "At the same conference, VNPT showed an AI laptop that runs some AI apps without internet. No price or sales date was given. Its AI hackathon also drew eighteen hundred teams.",
+   "vi": "Tại cùng hội nghị, VNPT giới thiệu laptop AI chạy được một số ứng dụng AI khi không có Internet. Chưa có giá hay ngày bán. Cuộc thi AI của VNPT cũng có một nghìn tám trăm đội đăng ký."
+  },
+  {
+   "speaker": "Anna",
+   "start": 133.2,
+   "en": "That's all for today. Thank you for listening, and see you tomorrow.",
+   "vi": "Hết bản tin hôm nay. Cảm ơn bạn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
