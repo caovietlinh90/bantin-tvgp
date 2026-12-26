@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 27/12/2026",
+ "date": "2026-12-27",
+ "duration": 104,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the news digest for the twenty-seventh of December. I'm Anna.",
+   "vi": "Chào buổi sáng, chào mừng bạn đến với Điểm tin ngày 27 tháng 12. Mình là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.6,
+   "en": "And I'm David. It's a short issue today, four stories, all checked at the source.",
+   "vi": "Còn mình là David. Hôm nay là số ngắn, bốn tin, đều đã kiểm tra tại nguồn."
+  },
+  {
+   "speaker": "Anna",
+   "start": 11.0,
+   "en": "Let's start with India. On the twenty-fourth of December, the IT ministry released a consultation paper on artificial intelligence.",
+   "vi": "Bắt đầu với Ấn Độ. Ngày 24 tháng 12, Bộ Công nghệ thông tin Ấn Độ công bố văn bản lấy ý kiến về trí tuệ nhân tạo."
+  },
+  {
+   "speaker": "David",
+   "start": 19.4,
+   "en": "The key question is who is responsible when an AI agent makes a payment, shares data, or gives consent on a user's behalf.",
+   "vi": "Câu hỏi chính là ai chịu trách nhiệm khi AI agent thanh toán, chia sẻ dữ liệu hoặc đồng ý thay người dùng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 28.0,
+   "en": "The paper suggests verifiable agent identities, limited and revocable permissions, action logs, and human approval for important actions.",
+   "vi": "Văn bản đề xuất danh tính agent có thể xác minh, quyền hạn giới hạn và thu hồi được, nhật ký hành động, và người duyệt với việc quan trọng."
+  },
+  {
+   "speaker": "David",
+   "start": 37.3,
+   "en": "Comments are open until the thirty-first of January, and it is not a final decision yet.",
+   "vi": "Góp ý nhận đến ngày 31 tháng 1, và đây chưa phải quyết định cuối cùng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 43.6,
+   "en": "Next, startups. On the twenty-fifth of December, TechCrunch counted fifty-seven new unicorns in Europe this year.",
+   "vi": "Tiếp theo là startup. Ngày 25 tháng 12, TechCrunch đếm được 57 kỳ lân mới ở châu Âu trong năm nay."
+  },
+  {
+   "speaker": "David",
+   "start": 50.7,
+   "en": "That is more than one a week. A unicorn is a startup valued at one billion dollars or more.",
+   "vi": "Tức là hơn một công ty mỗi tuần. Kỳ lân là công ty khởi nghiệp được định giá từ một tỷ đô la trở lên."
+  },
+  {
+   "speaker": "Anna",
+   "start": 57.2,
+   "en": "Now Vietnam. On the twenty-fifth of December, the ICT Press Club named the top ten ICT events of the year.",
+   "vi": "Giờ đến Việt Nam. Ngày 25 tháng 12, ICT Press Club công bố mười sự kiện ICT tiêu biểu của năm."
+  },
+  {
+   "speaker": "David",
+   "start": 64.7,
+   "en": "They include the start of construction of Viettel's chip plant in January, FPT's chip testing plant in Bac Ninh, and a new submarine cable linking Vietnam, Thailand and Singapore.",
+   "vi": "Trong đó có việc Viettel khởi công nhà máy chip hồi tháng 1, nhà máy kiểm thử chip của FPT ở Bắc Ninh, và tuyến cáp biển mới nối Việt Nam, Thái Lan và Singapore."
+  },
+  {
+   "speaker": "Anna",
+   "start": 77.5,
+   "en": "Those plant capacities are design figures, not chips actually produced.",
+   "vi": "Công suất các nhà máy là số thiết kế, chưa phải số chip đã sản xuất."
+  },
+  {
+   "speaker": "David",
+   "start": 82.1,
+   "en": "Last, banking. A news summary on the twenty-sixth of December covers Circular fifty-three from the State Bank on AI risk management.",
+   "vi": "Cuối cùng là ngân hàng. Một bài tổng hợp ngày 26 tháng 12 nói về Thông tư 53 của Ngân hàng Nhà nước về quản trị rủi ro AI."
+  },
+  {
+   "speaker": "Anna",
+   "start": 91.4,
+   "en": "Banks must sort AI systems into three risk levels, keep a human able to override, and cap automated daily transactions. Please read the original text before quoting it. Thanks for listening.",
+   "vi": "Ngân hàng phải phân loại hệ thống AI thành ba mức rủi ro, luôn có người can thiệp được, và giới hạn giao dịch tự động mỗi ngày. Hãy đọc văn bản gốc trước khi trích dẫn. Cảm ơn bạn đã nghe."
+  }
+ ]
+}
