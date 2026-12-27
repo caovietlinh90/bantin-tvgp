@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 28/12/2026",
+ "date": "2026-12-28",
+ "duration": 124,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the Solutions Brief for the twenty-eighth of December. I'm Anna.",
+   "vi": "Chào buổi sáng, đây là Điểm tin Tư vấn Giải pháp ngày hai mươi tám tháng Mười hai. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.5,
+   "en": "And I'm David. We have five verified stories today, so let's start with AI models.",
+   "vi": "Tôi là David. Hôm nay có năm tin đã kiểm chứng, ta bắt đầu với các mô hình AI."
+  },
+  {
+   "speaker": "Anna",
+   "start": 11.9,
+   "en": "On the twenty-first of December, Anthropic introduced Claude Opus five point six and Sonnet five point six, aimed at coding, analysis and visual work.",
+   "vi": "Ngày hai mươi mốt tháng Mười hai, Anthropic giới thiệu Claude Opus năm chấm sáu và Sonnet năm chấm sáu, hướng tới lập trình, phân tích và công việc có hình ảnh."
+  },
+  {
+   "speaker": "David",
+   "start": 21.9,
+   "en": "Right. Opus targets complex coding and knowledge work, while Sonnet targets everyday reports and bug fixes. No pricing was given in what we read.",
+   "vi": "Đúng. Opus nhắm tới lập trình phức tạp và công việc tri thức, còn Sonnet nhắm tới báo cáo và sửa lỗi hằng ngày. Phần chúng tôi đọc không nêu giá."
+  },
+  {
+   "speaker": "Anna",
+   "start": 32.4,
+   "en": "The lesson for consultants is not to hard-wire one model version into a proposal. Design it so the model can be swapped.",
+   "vi": "Bài học cho tư vấn là đừng gắn cứng một phiên bản mô hình vào đề xuất. Hãy thiết kế để đổi được mô hình."
+  },
+  {
+   "speaker": "David",
+   "start": 40.1,
+   "en": "Next, security. According to The Hacker News on the twenty-second of December, OpenAI released GPT six point two Cyber, for finding and patching security flaws.",
+   "vi": "Tiếp theo là an ninh mạng. Theo The Hacker News ngày hai mươi hai tháng Mười hai, OpenAI ra GPT sáu chấm hai Cyber, dùng để tìm và vá lỗi bảo mật."
+  },
+  {
+   "speaker": "Anna",
+   "start": 52.4,
+   "en": "It is limited to selected customers, and the benchmark numbers are OpenAI's own, not checked independently.",
+   "vi": "Mô hình chỉ mở cho một số khách hàng được chọn, và số liệu đánh giá là do OpenAI tự công bố, chưa có bên độc lập kiểm tra."
+  },
+  {
+   "speaker": "David",
+   "start": 59.8,
+   "en": "Now Vietnam. On the twenty-sixth of December, VietTimes reported that VNPT made over seven thousand two hundred billion dong in pre-tax profit in twenty twenty-six, up nearly eleven percent.",
+   "vi": "Sang Việt Nam. Ngày hai mươi sáu tháng Mười hai, VietTimes đưa tin VNPT lãi trước thuế hơn bảy nghìn hai trăm tỷ đồng năm hai nghìn không trăm hai mươi sáu, tăng gần mười một phần trăm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 74.1,
+   "en": "VNPT also showed an AI laptop that runs some AI tasks on the device itself. These are the company's own figures.",
+   "vi": "VNPT cũng giới thiệu một máy tính tích hợp AI, chạy một số tác vụ AI ngay trên máy. Đây là số liệu do công ty tự công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 82.8,
+   "en": "On aviation, Dan Tri reported on the twenty-sixth that Long Thanh airport missed its twenty-fourth of December date.",
+   "vi": "Về hàng không, ngày hai mươi sáu Dân trí đưa tin sân bay Long Thành lỡ mốc hai mươi bốn tháng Mười hai."
+  },
+  {
+   "speaker": "Anna",
+   "start": 90.7,
+   "en": "ACV proposes domestic flights from October twenty twenty-seven. The reason: integration testing would have been only about three months, against six to twelve in international practice.",
+   "vi": "ACV đề xuất khai thác chuyến nội địa từ tháng Mười năm hai nghìn không trăm hai mươi bảy. Lý do là thời gian thử tích hợp chỉ khoảng ba tháng, trong khi thông lệ quốc tế là sáu đến mười hai tháng."
+  },
+  {
+   "speaker": "David",
+   "start": 103.1,
+   "en": "Last, insurance. On the twenty-second of December, Bao Dau thau wrote that insurers struggle to price risk when AI acts on its own, with cyber insurance hit hardest.",
+   "vi": "Cuối cùng là bảo hiểm. Ngày hai mươi hai tháng Mười hai, Báo Đấu thầu viết rằng các hãng bảo hiểm khó định giá rủi ro khi AI tự hành động, và bảo hiểm an ninh mạng chịu tác động nặng nhất."
+  },
+  {
+   "speaker": "Anna",
+   "start": 115.2,
+   "en": "So proposals for insurers should cover agent permissions, action logs and human approval. That's all for today. Thanks for listening.",
+   "vi": "Vì vậy đề xuất cho bảo hiểm nên có quyền hạn của agent, nhật ký hành động và người duyệt. Hết tin hôm nay, cảm ơn quý vị đã nghe."
+  }
+ ]
+}
