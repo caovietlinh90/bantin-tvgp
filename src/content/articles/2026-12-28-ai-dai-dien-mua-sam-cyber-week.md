@@ -41,7 +41,7 @@ visuals:
       - { label: "Doanh số trực tuyến chịu ảnh hưởng của AI (Salesforce, gần 1/4)", label_en: "Online sales influenced by AI (Salesforce, nearly a quarter)", value: 25 }
       - { label: "Giao dịch do agent hoàn tất, mức trần theo Accertify", label_en: "Agent-completed transactions, ceiling per Accertify", value: 1 }
       - { label: "Giao dịch do agent hoàn tất, mức trần theo Adyen", label_en: "Agent-completed transactions, ceiling per Adyen", value: 0.5 }
-    source: "Salesforce 3/12/2026 (nêu "gần 1 trên 4 đô la"); Adyen và Accertify theo DigiCreates 5/12/2026. Đây là ba cách đo khác nhau, không phải cùng một chỉ số."
+    source: "Salesforce 3/12/2026 (nêu gần 1 trên 4 đô la); Adyen và Accertify theo DigiCreates 5/12/2026. Đây là ba cách đo khác nhau, không phải cùng một chỉ số."
   - type: cards
     title: "Ba vai trò của AI trong mua sắm theo báo cáo của Salesforce"
     title_en: "Three roles of AI in shopping per Salesforce's report"
