@@ -1,0 +1,85 @@
+{
+ "title": "Podcast điểm tin 29/12/2026",
+ "date": "2026-12-29",
+ "duration": 129,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Welcome to the Solutions Digest for the twenty-ninth of December. I'm Anna.",
+   "vi": "Chào mừng đến Điểm tin Tư vấn Giải pháp ngày 29 tháng 12. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 4.8,
+   "en": "And I'm David. Today's issue is short, five stories, each checked at the source. Let's start with SAP.",
+   "vi": "Tôi là David. Số hôm nay ngắn, năm tin, đều đã kiểm tra tại nguồn. Bắt đầu với SAP."
+  },
+  {
+   "speaker": "Anna",
+   "start": 12.6,
+   "en": "On the twenty-second of December, SAP announced exclusive talks to buy Pigment, a French company that makes planning software for finance and operations.",
+   "vi": "Ngày 22 tháng 12, SAP công bố đàm phán độc quyền để mua Pigment, công ty Pháp làm phần mềm lập kế hoạch tài chính và vận hành."
+  },
+  {
+   "speaker": "David",
+   "start": 22.3,
+   "en": "Pigment says its annual recurring revenue passed one hundred million dollars this year. The article gives no price, and closing is expected in the first half of next year.",
+   "vi": "Pigment cho biết doanh thu định kỳ hằng năm vượt một trăm triệu đô la trong năm nay. Bài không nêu giá, và dự kiến hoàn tất trong nửa đầu năm sau."
+  },
+  {
+   "speaker": "Anna",
+   "start": 33.7,
+   "en": "For consultants, the lesson is simple. Ask SAP customers which tools they use for planning and budgeting, because that answer may change after this deal.",
+   "vi": "Với tư vấn viên, bài học khá đơn giản. Hãy hỏi khách dùng SAP họ lập kế hoạch và ngân sách bằng công cụ nào, vì câu trả lời có thể thay đổi sau thương vụ này."
+  },
+  {
+   "speaker": "David",
+   "start": 43.3,
+   "en": "Next, a startup story. On the twenty-first of December, Desert Ant Labs raised twenty-one million euros to build small AI models that run on phones and laptops.",
+   "vi": "Tiếp theo là một startup. Ngày 21 tháng 12, Desert Ant Labs gọi hai mươi mốt triệu euro để làm mô hình AI nhỏ chạy trên điện thoại và laptop."
+  },
+  {
+   "speaker": "Anna",
+   "start": 55.0,
+   "en": "The company says its engine runs up to three times faster and uses up to seventy-five percent less memory. These are its own numbers, not independently checked.",
+   "vi": "Công ty nói bộ máy của họ chạy nhanh hơn tới ba lần và dùng ít hơn tới bảy mươi lăm phần trăm bộ nhớ. Đây là số liệu của chính công ty, chưa có bên độc lập kiểm tra."
+  },
+  {
+   "speaker": "David",
+   "start": 65.3,
+   "en": "Now Vietnam. On the twenty-eighth of December, the Make in Vietnam awards were held in Da Nang. Sixty digital products made the top ten across eight categories.",
+   "vi": "Giờ đến Việt Nam. Ngày 28 tháng 12, giải Make in Vietnam được trao tại Đà Nẵng. Sáu mươi sản phẩm số vào top mười của tám nhóm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 76.9,
+   "en": "It is the first year with an AI category. Gold winners include FPT Play, MISA Lending, a smart home platform from Viettel, and VNPT Smart Urban.",
+   "vi": "Đây là năm đầu tiên có nhóm AI. Giải vàng có FPT Play, MISA Lending, nền tảng nhà thông minh của Viettel và VNPT Smart Urban."
+  },
+  {
+   "speaker": "David",
+   "start": 88.1,
+   "en": "On banking, on the twenty-third of December the State Bank of Vietnam said it will review customers who open many accounts.",
+   "vi": "Về ngân hàng, ngày 23 tháng 12 Ngân hàng Nhà nước cho biết sẽ rà soát khách hàng mở nhiều tài khoản."
+  },
+  {
+   "speaker": "Anna",
+   "start": 96.3,
+   "en": "Customers with fraud signs must verify again at a branch. By the twentieth of December, the SIMO system had helped suspend or cancel about three point six million transactions, worth over eleven thousand nine hundred billion dong.",
+   "vi": "Khách có dấu hiệu gian lận phải ra quầy xác minh lại. Đến ngày 20 tháng 12, hệ thống SIMO đã giúp tạm dừng hoặc hủy khoảng ba triệu sáu trăm nghìn giao dịch, tổng hơn mười một nghìn chín trăm tỷ đồng."
+  },
+  {
+   "speaker": "David",
+   "start": 111.3,
+   "en": "Last, healthcare. On the twenty-second of December, Dutch startup OASYS NOW raised three million euros so hospitals can use patient-record data while names and ID numbers stay inside the hospital.",
+   "vi": "Cuối cùng là y tế. Ngày 22 tháng 12, startup Hà Lan OASYS NOW gọi ba triệu euro để bệnh viện dùng được dữ liệu bệnh án trong khi tên và số định danh vẫn ở lại bệnh viện."
+  },
+  {
+   "speaker": "Anna",
+   "start": 125.3,
+   "en": "That's all for today. Thanks for listening, and see you tomorrow.",
+   "vi": "Hết số hôm nay. Cảm ơn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
