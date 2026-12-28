@@ -18,6 +18,13 @@ const DESC: Record<string, string> = {
   'do-thi-thong-minh': 'Trung tâm điều hành thông minh (IOC/OCC), giao thông, an ninh, dịch vụ công số.',
   'crm-ban-hang': 'Quản lý khách hàng, bán hàng, chăm sóc và trải nghiệm khách hàng.',
   'du-lieu-ai': 'Kho dữ liệu, nền tảng dữ liệu, phân tích và ứng dụng AI cho doanh nghiệp.',
+  'duoc-y-te': 'Dược phẩm, bệnh viện, hồ sơ sức khỏe điện tử, quản lý chuỗi cung ứng thuốc, thử nghiệm lâm sàng và tuân thủ (GMP, GDP).',
+  'lap-rap-co-khi': 'Dây chuyền lắp ráp, cơ khí chế tạo, quản lý cấu hình sản phẩm (PLM), chuỗi cung ứng linh kiện và kiểm soát chất lượng.',
+  'ban-le-thuong-mai': 'Bán lẻ, thương mại điện tử, quản lý chuỗi cửa hàng, tồn kho, khuyến mãi, khách hàng thân thiết và thanh toán.',
+  'du-lich-khach-san': 'Khách sạn, lữ hành, đặt phòng và đặt tour, quản lý doanh thu, trải nghiệm khách và điểm đến thông minh.',
+  'chung-khoan': 'Công ty chứng khoán, giao dịch và thanh toán bù trừ, quản lý quỹ, tư vấn đầu tư số, giám sát thị trường và tuân thủ.',
+  'tai-chinh-fintech': 'Ví điện tử, thanh toán, cho vay số, công ty tài chính tiêu dùng, chấm điểm tín dụng và công nghệ cho ngành tài chính.',
+  'giai-tri-truyen-thong': 'Truyền thông, phát hành nội dung, trò chơi, sự kiện và bản quyền, đo lường khán giả và cá nhân hóa nội dung.',
 };
 const { field } = Astro.params as { field: keyof typeof FIELDS };
 const all = (await allArticles()).filter((a) => a.data.category === 'giai-phap');

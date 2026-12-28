@@ -22,11 +22,22 @@ export const FIELDS = {
   'do-thi-thong-minh': 'Đô thị thông minh & điều hành (IOC)',
   'crm-ban-hang': 'CRM & bán hàng',
   'du-lieu-ai': 'Nền tảng dữ liệu & AI',
+  'duoc-y-te': 'Dược & y tế',
+  'lap-rap-co-khi': 'Lắp ráp & cơ khí chế tạo',
+  'ban-le-thuong-mai': 'Bán lẻ & thương mại',
+  'du-lich-khach-san': 'Du lịch & khách sạn',
+  'giai-tri-truyen-thong': 'Giải trí & truyền thông',
+  'chung-khoan': 'Chứng khoán & đầu tư',
+  'tai-chinh-fintech': 'Tài chính & fintech',
 } as const;
+const FIELD_KEYS = Object.keys(FIELDS) as [keyof typeof FIELDS, ...(keyof typeof FIELDS)[]];
 export const FIELDS_EN: Record<string, string> = {
   'hang-khong': 'Aviation', 'ngan-hang': 'Banking', 'bao-hiem': 'Insurance', 'erp-tai-chinh': 'ERP & finance', 'hop-dong-mua-sam': 'Contracts, investment & procurement',
   'san-xuat': 'Manufacturing (MES)', 'kho-van': 'Warehousing & logistics', 'do-thi-thong-minh': 'Smart city & operations (IOC)',
   'crm-ban-hang': 'CRM & sales', 'du-lieu-ai': 'Data & AI platforms',
+  'duoc-y-te': 'Pharma & healthcare', 'lap-rap-co-khi': 'Assembly & machinery', 'ban-le-thuong-mai': 'Retail & commerce',
+  'du-lich-khach-san': 'Travel & hospitality', 'giai-tri-truyen-thong': 'Entertainment & media',
+  'chung-khoan': 'Securities & investment', 'tai-chinh-fintech': 'Finance & fintech',
 };
 
 const visual = z.discriminatedUnion('type', [
@@ -73,7 +84,7 @@ const articles = defineCollection({
     title: z.string(),
     dek: z.string(),
     category: z.enum(['xu-huong', 'giai-phap', 'ky-nang', 'thi-truong', 'kien-thuc']),
-    field: z.enum(['hang-khong', 'ngan-hang', 'bao-hiem', 'erp-tai-chinh', 'hop-dong-mua-sam', 'san-xuat', 'kho-van', 'do-thi-thong-minh', 'crm-ban-hang', 'du-lieu-ai']).optional(),
+    field: z.enum(FIELD_KEYS).optional(),
     publishedAt: z.coerce.date(),
     readMinutes: z.number().int().positive(),
     tags: z.array(z.string()).default([]),
@@ -129,7 +140,7 @@ const briefs = defineCollection({
         date: z.string().optional(),         // ngày sự kiện/đăng tin, dạng dd/mm/yyyy
         source: z.string(),
         url: z.string().url(),
-        field: z.enum(['hang-khong', 'ngan-hang', 'bao-hiem', 'erp-tai-chinh', 'hop-dong-mua-sam', 'san-xuat', 'kho-van', 'do-thi-thong-minh', 'crm-ban-hang', 'du-lieu-ai']).optional(), // bắt buộc với mục giai-phap
+        field: z.enum(FIELD_KEYS).optional(), // bắt buộc với mục giai-phap
         channel: z.enum(['web', 'bao', 'facebook', 'linkedin', 'tiktok', 'youtube', 'khac']).default('web'),
       })).min(1),
     })).min(1),
