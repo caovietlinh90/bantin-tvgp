@@ -18,19 +18,19 @@ en:
     - "If a lake is proposed, include governance in the scope: ownership, quality checks and lineage, or it risks becoming a data swamp."
     - "Price the extra engineering effort of a lakehouse as its own line, and check which open table format the client's tools support."
 keyPoints:
-  - "Kho dữ liệu áp lược đồ khi ghi dữ liệu (schema-on-write); hồ dữ liệu áp lược đồ khi đọc (schema-on-read). Khác biệt này quyết định phần lớn các đánh đổi còn lại."
-  - "Lakehouse giữ dữ liệu ở tệp mở trên kho lưu trữ rẻ rồi thêm một lớp bảng, để báo cáo, học máy và dữ liệu luồng dùng chung một bản sao."
-  - "Các nguồn đều cho rằng đáp án tốt nhất thường là kết hợp, và lakehouse đòi nhiều phán đoán kỹ thuật hơn vì được lắp từ nhiều thành phần."
+  - "Kho dữ liệu bắt dữ liệu phải gọn gàng, đúng khuôn trước khi lưu. Hồ dữ liệu cứ lưu nguyên bản trước, khi nào dùng mới sắp xếp. Chỗ khác nhau này kéo theo hầu hết ưu và nhược điểm của hai cách."
+  - "Lakehouse lưu dữ liệu như hồ dữ liệu (rẻ, dùng tệp định dạng mở) nhưng thêm lớp quản lý như bảng của kho. Nhờ vậy báo cáo, học máy và dữ liệu chảy liên tục cùng dùng một bản dữ liệu, không phải sao ra nhiều bản."
+  - "Các nguồn đều nói cách tốt nhất thường là kết hợp nhiều kiểu. Lakehouse cần đội kỹ thuật có kinh nghiệm hơn, vì phải tự ghép từ nhiều phần mềm."
 stats:
-  - { value: "2", label: "cách áp lược đồ: khi ghi (kho) và khi đọc (hồ)", label_en: "ways to apply a schema: on write (warehouse) and on read (lake)" }
-  - { value: "3", label: "định dạng bảng mở được Apache Hudi nêu: Hudi, Iceberg, Delta Lake", label_en: "open table formats named by Apache Hudi: Hudi, Iceberg, Delta Lake" }
+  - { value: "2", label: "cách sắp xếp dữ liệu: trước khi lưu (kho) hoặc khi cần dùng (hồ)", label_en: "ways to apply a schema: on write (warehouse) and on read (lake)" }
+  - { value: "3", label: "định dạng bảng mở được Apache Hudi nêu tên: Hudi, Iceberg, Delta Lake", label_en: "open table formats named by Apache Hudi: Hudi, Iceberg, Delta Lake" }
 visuals:
   - type: cards
     title: "Ba kiểu lưu trữ dữ liệu phân tích"
     title_en: "Three kinds of analytical data storage"
     items:
-      - { tag: "Có cấu trúc", tag_en: "Structured", title: "Kho dữ liệu", title_en: "Data warehouse", text: "Dữ liệu đã làm sạch, theo lược đồ định trước; mạnh về báo cáo và BI", text_en: "Cleaned data under a predefined schema; strong for reporting and BI" }
-      - { tag: "Dữ liệu thô", tag_en: "Raw data", title: "Hồ dữ liệu", title_en: "Data lake", text: "Lưu mọi loại dữ liệu ở dạng gốc trên kho lưu trữ rẻ; áp lược đồ khi đọc", text_en: "Any data type in native form on cheap storage; schema applied on read" }
+      - { tag: "Có cấu trúc", tag_en: "Structured", title: "Kho dữ liệu", title_en: "Data warehouse", text: "Dữ liệu đã làm sạch, sắp xếp theo khuôn định trước; mạnh về báo cáo và BI", text_en: "Cleaned data under a predefined schema; strong for reporting and BI" }
+      - { tag: "Dữ liệu thô", tag_en: "Raw data", title: "Hồ dữ liệu", title_en: "Data lake", text: "Lưu mọi loại dữ liệu ở dạng gốc trên kho lưu trữ rẻ; khi cần dùng mới sắp xếp", text_en: "Any data type in native form on cheap storage; schema applied on read" }
       - { tag: "Kết hợp", tag_en: "Hybrid", title: "Lakehouse", title_en: "Lakehouse", text: "Hồ dữ liệu thêm lớp bảng có giao dịch, phục vụ cả BI và AI", text_en: "A lake plus a transactional table layer, serving both BI and AI" }
   - type: flow
     title: "Cách lấy dữ liệu đi qua mỗi kiểu"
