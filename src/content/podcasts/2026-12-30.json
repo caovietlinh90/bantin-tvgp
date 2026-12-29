@@ -1,0 +1,91 @@
+{
+ "title": "Podcast điểm tin 30/12/2026",
+ "date": "2026-12-30",
+ "duration": 131,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the news digest for the thirtieth of December. I'm Anna.",
+   "vi": "Chào buổi sáng, đây là điểm tin ngày ba mươi tháng Mười hai. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.2,
+   "en": "And I'm David. We have six verified stories today, so let's start with a security story from China.",
+   "vi": "Còn tôi là David. Hôm nay có sáu tin đã kiểm chứng, và ta bắt đầu bằng một tin an ninh mạng từ Trung Quốc."
+  },
+  {
+   "speaker": "Anna",
+   "start": 12.6,
+   "en": "On the twenty-seventh of December, Reuters, citing Caixin, reported that hackers used AI against the settlement accounts of more than fifty third-party payment firms.",
+   "vi": "Ngày hai mươi bảy tháng Mười hai, Reuters dẫn Caixin đưa tin tin tặc dùng AI tấn công tài khoản thanh toán của hơn năm mươi công ty thanh toán bên thứ ba."
+  },
+  {
+   "speaker": "David",
+   "start": 23.0,
+   "en": "They exploited weaknesses in internal management systems, changed the code, and sent transfer orders to banks. One company lost millions of yuan.",
+   "vi": "Chúng khai thác điểm yếu trong hệ thống quản lý nội bộ, sửa mã rồi gửi lệnh chuyển tiền tới ngân hàng. Một công ty mất hàng triệu nhân dân tệ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 33.4,
+   "en": "The lesson for consultants is that the risk sits where business software connects to banks. Independent confirmation of payment orders matters.",
+   "vi": "Bài học cho người tư vấn là rủi ro nằm ở chỗ phần mềm doanh nghiệp nối với ngân hàng. Việc xác nhận độc lập lệnh chuyển tiền rất quan trọng."
+  },
+  {
+   "speaker": "David",
+   "start": 42.1,
+   "en": "A similar pattern appeared at Electrolux. On the same day, it said about eighteen thousand customers of five Australian online stores may be affected.",
+   "vi": "Electrolux cũng có một mô hình tương tự. Cùng ngày, hãng cho biết khoảng mười tám nghìn khách của năm cửa hàng trực tuyến ở Úc có thể bị ảnh hưởng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 52.9,
+   "en": "Malicious code was placed through a third-party supplier's access and sent customers to a fake form. The company says it fixed the issue on the twenty-sixth of December.",
+   "vi": "Mã độc được cài qua quyền truy cập của một nhà cung cấp bên thứ ba và chuyển khách sang biểu mẫu giả. Hãng cho biết đã xử lý xong vào ngày hai mươi sáu tháng Mười hai."
+  },
+  {
+   "speaker": "David",
+   "start": 63.5,
+   "en": "Now to chips. SK hynix said it has started producing eight-layer HBM4E memory chips for AI servers.",
+   "vi": "Sang chuyện chip. SK hynix cho biết đã bắt đầu sản xuất chip nhớ HBM4E tám lớp cho máy chủ AI."
+  },
+  {
+   "speaker": "Anna",
+   "start": 72.0,
+   "en": "An Omdia analyst thinks this run is aimed at samples, and that full mass production depends on Nvidia's next platform, possibly in the second half of next year.",
+   "vi": "Một chuyên gia của Omdia cho rằng đợt này nhằm làm hàng mẫu, còn sản xuất đại trà tùy vào nền tảng kế tiếp của Nvidia, có thể vào nửa cuối năm sau."
+  },
+  {
+   "speaker": "David",
+   "start": 82.3,
+   "en": "In Vietnam, VNPT reported group revenue of sixty-seven thousand five hundred and forty-two billion dong for twenty twenty-six.",
+   "vi": "Ở Việt Nam, VNPT báo doanh thu toàn tập đoàn năm hai nghìn không trăm hai mươi sáu là sáu mươi bảy nghìn năm trăm bốn mươi hai tỷ đồng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 92.2,
+   "en": "Pre-tax profit was seven thousand two hundred and seventy-seven billion dong, up ten point eight percent. These are the company's own figures.",
+   "vi": "Lợi nhuận trước thuế là bảy nghìn hai trăm bảy mươi bảy tỷ đồng, tăng mười phẩy tám phần trăm. Đây là số liệu do doanh nghiệp tự công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 101.4,
+   "en": "Also on the twenty-ninth, VINASA launched a board on electronic transactions with ten founding companies, including VNPT, Viettel, FPT and MISA, to promote e-contracts and trust services.",
+   "vi": "Cũng trong ngày hai mươi chín, VINASA ra mắt hội đồng về giao dịch điện tử với mười doanh nghiệp sáng lập, gồm VNPT, Viettel, FPT và MISA, để thúc đẩy hợp đồng điện tử và dịch vụ tin cậy."
+  },
+  {
+   "speaker": "Anna",
+   "start": 116.4,
+   "en": "And SCEX, the first licensed crypto-asset exchange in Vietnam, named sixteen assets it plans to trade. The start date has not been announced.",
+   "vi": "Và SCEX, sàn tài sản mã hóa đầu tiên được cấp phép ở Việt Nam, công bố mười sáu tài sản dự kiến giao dịch. Ngày bắt đầu chưa được công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 126.0,
+   "en": "That's the digest for today. Thanks for listening, and see you tomorrow.",
+   "vi": "Đó là điểm tin hôm nay. Cảm ơn các bạn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
