@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 31/12/2026",
+ "date": "2026-12-31",
+ "duration": 114,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the news digest for the thirty-first of December, twenty twenty-six. I'm Anna.",
+   "vi": "Chào buổi sáng, đây là điểm tin ngày 31 tháng 12 năm 2026. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 6.8,
+   "en": "And I'm David. Today's issue is short, five stories, all checked against their sources.",
+   "vi": "Tôi là David. Số hôm nay ngắn, năm tin, đều đã đối chiếu với nguồn."
+  },
+  {
+   "speaker": "Anna",
+   "start": 12.9,
+   "en": "Let's start with chips. On the twenty-ninth of December, Reuters reported that Google expects contract chipmakers to build nearly as many AI chips for Google in twenty twenty-seven as for NVIDIA.",
+   "vi": "Bắt đầu với chip. Ngày 29 tháng 12, Reuters đưa tin Google dự kiến năm 2027 các nhà máy chip làm cho Google số chip AI gần bằng số làm cho NVIDIA."
+  },
+  {
+   "speaker": "David",
+   "start": 25.4,
+   "en": "Reuters gave no figure, but two banks did. UBS expects about nine million Google chips against about eight point eight million for NVIDIA. JPMorgan sees nine point five million against ten point three million.",
+   "vi": "Reuters không nêu con số, nhưng hai ngân hàng có. UBS dự báo khoảng chín triệu chip của Google so với khoảng tám phẩy tám triệu của NVIDIA. JPMorgan dự báo chín phẩy năm triệu so với mười phẩy ba triệu."
+  },
+  {
+   "speaker": "Anna",
+   "start": 41.5,
+   "en": "The banks count differently, so these are estimates, not numbers from Google.",
+   "vi": "Hai ngân hàng đếm theo cách khác nhau, nên đây là ước tính, không phải số liệu của Google."
+  },
+  {
+   "speaker": "David",
+   "start": 46.1,
+   "en": "Now to Vietnam. On the twenty-ninth of December, the Ministry of Science and Technology named eight landmark events of twenty twenty-six.",
+   "vi": "Sang Việt Nam. Ngày 29 tháng 12, Bộ Khoa học và Công nghệ công bố tám sự kiện tiêu biểu năm 2026."
+  },
+  {
+   "speaker": "Anna",
+   "start": 55.8,
+   "en": "They include twenty thousand new five G stations, and a National Public Service Portal connecting forty-eight systems. It had received more than thirty-four million applications by the twenty-eighth of October.",
+   "vi": "Trong đó có hai mươi nghìn trạm 5G mới, và Cổng Dịch vụ công Quốc gia kết nối bốn mươi tám hệ thống. Đến ngày 28 tháng 10 cổng đã nhận hơn ba mươi bốn triệu hồ sơ."
+  },
+  {
+   "speaker": "David",
+   "start": 68.7,
+   "en": "Semiconductors are on the list too. Viettel broke ground on a chip plant on the sixteenth of January, with trial production expected at the end of twenty twenty-seven.",
+   "vi": "Bán dẫn cũng có trong danh sách. Viettel khởi công nhà máy chip ngày 16 tháng 1, dự kiến sản xuất thử cuối năm 2027."
+  },
+  {
+   "speaker": "Anna",
+   "start": 79.9,
+   "en": "In aviation, Viettimes reported on the twenty-sixth of December that jet fuel peaked above two hundred thirty dollars a barrel this year.",
+   "vi": "Về hàng không, ngày 26 tháng 12 Viettimes cho biết giá nhiên liệu bay năm nay có lúc vượt hai trăm ba mươi đô la một thùng."
+  },
+  {
+   "speaker": "David",
+   "start": 88.5,
+   "en": "In the third quarter, Vietjet had a gross loss of one thousand two hundred ten billion dong in air transport, while operating costs rose twenty-four point five percent.",
+   "vi": "Quý ba, Vietjet lỗ gộp một nghìn hai trăm mười tỷ đồng ở mảng vận tải hàng không, trong khi chi phí hoạt động tăng hai mươi bốn phẩy năm phần trăm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 100.1,
+   "en": "And in e-commerce, Vatgia dot com confirmed on the twenty-eighth of December that it has stopped operating, after nearly twenty years.",
+   "vi": "Về thương mại điện tử, ngày 28 tháng 12 Vatgia.com xác nhận đã ngừng hoạt động sau gần hai mươi năm."
+  },
+  {
+   "speaker": "David",
+   "start": 108.2,
+   "en": "The report gives no reason. That's all for today. Thanks for listening, and happy New Year.",
+   "vi": "Bài báo không nêu lý do. Hết tin hôm nay. Cảm ơn quý vị đã nghe, chúc mừng năm mới."
+  }
+ ]
+}
