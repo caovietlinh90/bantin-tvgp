@@ -1,0 +1,79 @@
+{
+ "title": "Podcast điểm tin 01/01/2027",
+ "date": "2027-01-01",
+ "duration": 117,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Good morning, and welcome to the first news digest of twenty twenty-seven. I'm Anna.",
+   "vi": "Chào buổi sáng, và chào mừng đến số điểm tin đầu tiên của năm hai nghìn không trăm hai mươi bảy. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 5.3,
+   "en": "And I'm David. Today we have five verified stories. Let's start with Google.",
+   "vi": "Còn tôi là David. Hôm nay có năm tin đã kiểm chứng. Bắt đầu với Google."
+  },
+  {
+   "speaker": "Anna",
+   "start": 11.0,
+   "en": "On the twenty-ninth of December, Google said an attacker broke into an isolated cloud testing environment on the twenty-fourth and twenty-fifth of December.",
+   "vi": "Ngày hai mươi chín tháng Mười hai, Google cho biết kẻ tấn công đã xâm nhập một môi trường thử nghiệm cloud độc lập vào ngày hai mươi bốn và hai mươi lăm tháng Mười hai."
+  },
+  {
+   "speaker": "David",
+   "start": 20.2,
+   "en": "The attacker used a flaw tied to an employee's credentials and copied the code of two models, Gemini four Hydrogen and Gemini four Carbon.",
+   "vi": "Kẻ tấn công khai thác lỗ hổng liên quan đến thông tin đăng nhập của một nhân viên và sao chép mã của hai mô hình, Gemini bốn Hydrogen và Gemini bốn Carbon."
+  },
+  {
+   "speaker": "Anna",
+   "start": 30.6,
+   "en": "Google says it has seen no sign of tampering with the models, or of access to customer, user or training data. It did not say whether model weights were included.",
+   "vi": "Google nói chưa thấy dấu hiệu mô hình bị can thiệp hay dữ liệu khách hàng, người dùng, dữ liệu huấn luyện bị truy cập. Google không nói rõ có gồm trọng số mô hình hay không."
+  },
+  {
+   "speaker": "David",
+   "start": 40.9,
+   "en": "For advisers, the lesson is simple. When you propose AI to a client, explain how test environments and credentials are protected.",
+   "vi": "Với người tư vấn, bài học khá đơn giản. Khi đề xuất AI cho khách, hãy giải thích cách bảo vệ môi trường thử nghiệm và thông tin đăng nhập."
+  },
+  {
+   "speaker": "Anna",
+   "start": 50.3,
+   "en": "Now to Vietnam. From the first of January, twenty twenty-seven, value-added tax returns to ten percent, because the eight percent rate has expired.",
+   "vi": "Giờ sang Việt Nam. Từ ngày mồng một tháng Một năm hai nghìn không trăm hai mươi bảy, thuế giá trị gia tăng trở lại mức mười phần trăm vì mức tám phần trăm đã hết hạn."
+  },
+  {
+   "speaker": "David",
+   "start": 60.3,
+   "en": "A decree on tracing goods also takes effect. For high-risk goods, identification and traceability in the digital environment become mandatory. Businesses get up to six months to connect after the national platform goes live.",
+   "vi": "Một nghị định về truy xuất nguồn gốc cũng có hiệu lực. Với hàng hóa rủi ro cao, việc định danh và truy xuất trên môi trường số là bắt buộc. Doanh nghiệp có tối đa sáu tháng để kết nối sau khi nền tảng quốc gia vận hành."
+  },
+  {
+   "speaker": "Anna",
+   "start": 76.5,
+   "en": "In banking, the State Bank said on the twenty-third of December that about three point six million risky transactions were paused or cancelled after alerts from the SIMO system.",
+   "vi": "Về ngân hàng, ngày hai mươi ba tháng Mười hai, Ngân hàng Nhà nước cho biết khoảng ba phẩy sáu triệu lượt giao dịch rủi ro đã được tạm dừng hoặc hủy sau cảnh báo từ hệ thống SIMO."
+  },
+  {
+   "speaker": "David",
+   "start": 87.4,
+   "en": "The total value is over eleven thousand nine hundred billion dong. From March twenty twenty-seven, a minimum twenty-four-hour delay before funds can be used is expected.",
+   "vi": "Tổng giá trị hơn mười một nghìn chín trăm tỷ đồng. Từ tháng Ba năm hai nghìn không trăm hai mươi bảy, dự kiến có cơ chế trì hoãn hưởng dụng tối thiểu hai mươi bốn giờ."
+  },
+  {
+   "speaker": "Anna",
+   "start": 99.2,
+   "en": "And VNPT reported that its twenty twenty-six pre-tax profit was above seven thousand two hundred billion dong, with digital services revenue up over forty-eight percent. These are the company's own figures.",
+   "vi": "Còn VNPT báo lợi nhuận trước thuế năm hai nghìn không trăm hai mươi sáu hơn bảy nghìn hai trăm tỷ đồng, doanh thu dịch vụ số tăng hơn bốn mươi tám phần trăm. Đây là số liệu do công ty tự công bố."
+  },
+  {
+   "speaker": "David",
+   "start": 112.5,
+   "en": "That's all for today. Thanks for listening, and happy new year.",
+   "vi": "Hôm nay đến đây thôi. Cảm ơn đã nghe, và chúc mừng năm mới."
+  }
+ ]
+}
