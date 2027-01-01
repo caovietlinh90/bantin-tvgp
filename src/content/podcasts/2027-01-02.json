@@ -1,0 +1,91 @@
+{
+ "title": "Podcast điểm tin 02/01/2027",
+ "date": "2027-01-02",
+ "duration": 151,
+ "lines": [
+  {
+   "speaker": "Anna",
+   "start": 0.0,
+   "en": "Hello, and welcome to the news digest for the second of January, twenty twenty-seven. I'm Anna.",
+   "vi": "Xin chào, đây là Điểm tin ngày hai tháng một năm hai nghìn không trăm hai mươi bảy. Tôi là Anna."
+  },
+  {
+   "speaker": "David",
+   "start": 6.5,
+   "en": "And I'm David. We have nine verified stories today. Let's start with Anthropic.",
+   "vi": "Và tôi là David. Hôm nay có chín tin đã kiểm chứng. Mở đầu là Anthropic."
+  },
+  {
+   "speaker": "Anna",
+   "start": 12.5,
+   "en": "According to The Next Web, on the thirty-first of December, the American securities regulator was reported to have sent Anthropic six letters before its share sale. All of them asked about its computing contracts.",
+   "vi": "Theo The Next Web, ngày ba mươi mốt tháng mười hai, cơ quan chứng khoán Mỹ đã gửi Anthropic sáu thư trước đợt chào bán cổ phiếu. Tất cả đều hỏi về các hợp đồng điện toán."
+  },
+  {
+   "speaker": "David",
+   "start": 25.1,
+   "en": "The article says minimum payments to Google, Amazon and Microsoft add up to two hundred seventy-eight and a half billion dollars, owed whether or not the capacity is used. It also says such letters are a normal step and do not imply wrongdoing.",
+   "vi": "Bài báo nói các khoản thanh toán tối thiểu cho Google, Amazon và Microsoft tổng cộng hai trăm bảy mươi tám phẩy năm tỷ đô la, phải trả dù có dùng hay không. Bài cũng nói thư như vậy là bước thông thường và không hàm ý sai phạm."
+  },
+  {
+   "speaker": "Anna",
+   "start": 42.4,
+   "en": "For advisors, the lesson is simple. Ask AI providers about their long-term contracts, and plan for switching providers.",
+   "vi": "Với người tư vấn, bài học khá đơn giản: hãy hỏi nhà cung cấp AI về các hợp đồng dài hạn và có phương án chuyển nhà cung cấp."
+  },
+  {
+   "speaker": "David",
+   "start": 50.5,
+   "en": "Next, in South Korea. On the thirtieth of December, the Fair Trade Commission blocked Naver's purchase of Dunamu, the company behind the Upbit crypto exchange. The deal was worth about eleven billion dollars.",
+   "vi": "Tiếp theo là Hàn Quốc. Ngày ba mươi tháng mười hai, Ủy ban Thương mại Công bằng đã chặn việc Naver mua Dunamu, công ty đứng sau sàn tiền mã hóa Upbit. Thương vụ trị giá khoảng mười một tỷ đô la."
+  },
+  {
+   "speaker": "Anna",
+   "start": 65.4,
+   "en": "The commission feared the group would favor its own services and treat rivals unfairly. It said promises about behavior were not enough.",
+   "vi": "Ủy ban lo tập đoàn sẽ ưu ái dịch vụ của mình và đối xử không công bằng với đối thủ. Ủy ban cho rằng các cam kết về hành vi là chưa đủ."
+  },
+  {
+   "speaker": "David",
+   "start": 73.7,
+   "en": "Now to banking. Three Dutch banks, NIBC, Ayvens and BNG, shut down systems around the end of December because of cyber threats. BNG confirmed a security incident on Monday evening, the twenty-eighth.",
+   "vi": "Giờ sang ngân hàng. Ba ngân hàng Hà Lan là NIBC, Ayvens và BNG đã ngắt hệ thống vào cuối tháng mười hai vì đe dọa mạng. BNG xác nhận có sự cố an ninh vào tối thứ Hai, ngày hai mươi tám."
+  },
+  {
+   "speaker": "Anna",
+   "start": 89.2,
+   "en": "Some cities, including Oss, warned that benefit payments would be late. The article does not say what caused the incidents.",
+   "vi": "Một số thành phố, trong đó có Oss, cảnh báo trợ cấp sẽ bị trả chậm. Bài báo không nói nguyên nhân của các sự cố."
+  },
+  {
+   "speaker": "David",
+   "start": 96.7,
+   "en": "In Vietnam, the Ministry of Finance issued the first licence for a crypto-asset exchange on the twenty-fourth of December. The exchange is called SCEX, with charter capital of ten thousand billion dong.",
+   "vi": "Tại Việt Nam, Bộ Tài chính đã cấp giấy phép đầu tiên cho một sàn tài sản mã hóa vào ngày hai mươi bốn tháng mười hai. Sàn có tên SCEX, vốn điều lệ mười nghìn tỷ đồng."
+  },
+  {
+   "speaker": "Anna",
+   "start": 110.9,
+   "en": "Also in Vietnam, on the thirtieth of December, work began in Can Tho on a digital technology complex worth over two thousand one hundred billion dong. It aims to train three thousand engineers in the first phase.",
+   "vi": "Cũng tại Việt Nam, ngày ba mươi tháng mười hai, tại Cần Thơ đã khởi công một tổ hợp công nghệ số trị giá hơn hai nghìn một trăm tỷ đồng. Tổ hợp đặt mục tiêu đào tạo ba nghìn kỹ sư ở giai đoạn đầu."
+  },
+  {
+   "speaker": "David",
+   "start": 124.6,
+   "en": "And for aviation, Vietnam passed one million flights in a year for the first time in twenty twenty-six. The article does not name the agency behind these figures.",
+   "vi": "Về hàng không, năm hai nghìn không trăm hai mươi sáu lần đầu tiên Việt Nam vượt một triệu chuyến bay trong một năm. Bài báo không nêu cơ quan công bố các số liệu này."
+  },
+  {
+   "speaker": "Anna",
+   "start": 135.9,
+   "en": "One more for customers: from the first of January, e-commerce platforms must verify sellers and livestreamers. That is a clear need for identity and compliance solutions.",
+   "vi": "Thêm một tin cho khách hàng: từ ngày mùng một tháng một, các sàn thương mại điện tử phải xác thực người bán và người livestream. Đây là nhu cầu rõ ràng về giải pháp định danh và tuân thủ."
+  },
+  {
+   "speaker": "David",
+   "start": 147.0,
+   "en": "That's all for today. Thanks for listening, and see you tomorrow.",
+   "vi": "Hết tin hôm nay. Cảm ơn bạn đã nghe, hẹn gặp lại ngày mai."
+  }
+ ]
+}
